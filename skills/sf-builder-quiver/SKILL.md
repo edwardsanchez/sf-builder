@@ -1,11 +1,13 @@
 ---
 name: sf-builder-quiver
-description: Draw or revise SF Symbols and icon families with Quiver, including follow-up edits and matching additions to a Quiver design. Use QuiverAI MCP by default, return the original vector and validate the adapted recipe with SF Builder.
+description: Use when the user asks for Quiver, says “sfbuilder-quiver”, or follows up on a Quiver design. Help connect QuiverAI on first use, draw or revise SF Symbols and icon families, return the original vector and validate the adapted recipe with SF Builder.
 ---
 
 Use an Apple silicon Mac with macOS 27 or later and full Xcode. Use the compiled `bin/sfbuilder` at the root of this repository. Follow [setup](../../guide/MANUAL.md#run) in a separate writable client workspace.
 
 ## Start here
+
+When a request needs Quiver, [check access](#check-access) first. Keep installation, direct drawing, GPT Image and local edits free of Quiver setup.
 
 1. Read the [shared workflow](../sf-builder/workflow.md) whole. It is short, and it names the file to open at each later step. Open each one in full when you reach it.
 2. Complete the destination, coverage, peer, original and base checks.
@@ -19,13 +21,22 @@ Keep the requested model and effort throughout unless the user says otherwise. U
 
 ## Check access
 
-Require QuiverAI MCP for the default route. Call `list_models` and choose an accessible icon model. Check reference support and account usage. If MCP is missing, disconnected, locked or fails, tell the user what failed and whether a generation may already have started. Offer both connection or account help and the option to use the separately metered Quiver API. Stop and wait for explicit approval before switching to the API. A cancellation ends the run. This applies even if an API key is already configured. Never silently retry through another route, substitute another artist or bypass a reference restriction.
+Require QuiverAI MCP for the default route. Look for an existing Quiver connection, including one registered under another name. Call its `list_models` when available. If an icon model is accessible, check reference support and account usage and continue without repeating setup. Never send a drawing or upload a reference to test the connection.
 
-For connection help, check `codex mcp get quiverai`. If the server is missing, offer `codex mcp add quiverai --url https://app.quiver.ai/mcp`. For a sign-in issue, offer `codex mcp login quiverai`. Recheck model access. For a locked model or exhausted usage, explain the account issue and offer to help check access. For an uncertain submission, recover the original turn before considering a new charge.
+If the connection is missing or signed out, keep the original request and explain what is needed. For example, “I can help connect your Quiver account to draw the frog. You’ll sign in through your browser. Drawing uses your Quiver allowance.” Ask before adding a connection to the user's settings. With permission, guide them through the [Quiver sign-in](https://docs.quiver.ai/app/mcp#manual-setup) in the client they are using. Preserve existing connections and project files. Never request credentials in chat.
+
+- **Codex.** Check `codex mcp get quiverai`. If missing, run `codex mcp add quiverai --url https://app.quiver.ai/mcp`. Let the user complete the browser sign-in. If the server is configured but still needs authentication, use `codex mcp login quiverai`.
+- **Claude Code.** Check `claude mcp get quiverai`. If missing, run `claude mcp add --transport http --scope user quiverai https://app.quiver.ai/mcp`. Ask the user to open `/mcp` in Claude Code, select Quiver and authenticate in the browser.
+
+Use the actual connection name for an existing server. If the host manages connections, guide the user through its settings instead. If the new tools are not visible yet, give the user the original prompt to resume in a fresh session. Recheck `list_models` before continuing the drawing. For a locked model or exhausted usage, explain the account issue and offer help without reinstalling.
+
+If MCP is unavailable or fails, explain what failed and whether generation may already have started. Offer connection or account help and the separately metered Quiver API as an option. Stop and wait for explicit approval before switching to the API, even with a configured key. A cancellation ends the run. Never silently retry through another route, substitute another artist or bypass a reference restriction. Recover an uncertain submission before considering another charge.
 
 ## Keep one Quiver chat per icon
 
-Treat follow-ups about a Quiver drawing as part of this skill, even when the user omits “Quiver”. Respect explicit artist changes. For MCP, run `sfbuilder quiver list` from your drawing workspace before choosing a chat. It reads only this Codex conversation's records for this workspace under `~/Library/Application Support/SFBuilder/Quiver/`. These contain briefs, styles and chat IDs. Use the current `CODEX_THREAD_ID`. If the environment lacks that ID, generate a UUID once and pass it as CODEX_THREAD_ID for this conversation only. Never guess from the most recent file or search other threads.
+Treat follow-ups about a Quiver drawing as part of this skill, even when the user omits “Quiver”. Respect explicit artist changes. If `CODEX_THREAD_ID` is missing, as in Claude Code, generate a UUID once and pass it as `CODEX_THREAD_ID` to every helper command in this conversation only. Never guess from the most recent file or search other threads.
+
+For MCP, run `sfbuilder quiver list` from your drawing workspace before choosing a chat. It reads only this conversation's records for this workspace under `~/Library/Application Support/SFBuilder/Quiver/`. These contain briefs, styles and chat IDs. Use the current `CODEX_THREAD_ID`.
 
 - **One icon, one chat.** The outline request starts the chat and the fill request continues it. Use one helper key per icon, and one per candidate when you draw two (`elephant.a`, `elephant.b`). A set stays consistent because every member uses the same style sentence and the same reference sheets, each in its own chat.
 - **Continue** an icon's chat for its fill, its revisions (“soften the petals”) and another cut. Identify the target by name, even after switching away. A rose → hamburger → rose sequence uses chats A → B → A.
