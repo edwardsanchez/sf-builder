@@ -1,0 +1,1171 @@
+{
+  "status": {
+    "title": "Status and alerts",
+    "terms": ["alert", "status", "warning", "bell", "alarm", "progress", "notification", "indicator"],
+    "peers": {"exclamationmark.triangle": "alert outline and mark size", "bell": "body and clapper", "checkmark.circle": "small mark in a round field"},
+    "compare": "Compare the weight of the alert mark with its container. Keep the main shape recognizable before adding state.",
+    "ask": "Does the alert read at a glance without filling in the counter?"
+  },
+  "windows": {
+    "title": "Windows and layout",
+    "terms": ["window", "layout", "pane", "sidebar", "split view", "grid", "door", "sliding door", "doorway"],
+    "peers": {"macwindow": "header and outer corners", "sidebar.left": "inset pane", "rectangle.split.2x1": "shared divider"},
+    "compare": "Anchor the window corners and header depth to a window peer. Use split rectangles for rails and pane ratios.",
+    "ask": "Do shared dividers meet the frame once, with no doubled wall?",
+    "views": {
+      "Architectural openings": {
+        "terms": ["door", "sliding door", "doorway"],
+        "peers": {"door.left.hand.closed": "door panel and bottom", "door.sliding.left.hand.closed": "track and overlap", "window.awning": "frame and movable section"},
+        "compare": "Plan the hinge or sliding axis before dividing the panel. Keep the handle distinct from the frame.",
+        "ask": "Does the opening direction agree with the hardware?"
+      }
+    }
+  },
+  "arrows": {
+    "title": "Arrows",
+    "terms": ["arrow", "chevron", "turn arrow", "redirect", "rotate", "clockwise"],
+    "peers": {"arrow.right": "point and shaft", "arrow.turn.up.right": "inside of the bend", "arrow.clockwise": "radius and terminal spacing"},
+    "compare": "Use the closest native head and shaft. Compare elbow radii and the breathing room before the arrowhead.",
+    "ask": "Does the tip land on the right axis through the weights?"
+  },
+  "shapes": {
+    "title": "Shapes and geometry",
+    "terms": ["shape", "geometry", "geometric", "polygon", "facet", "solid", "hexagon", "triangle", "diamond", "cube", "rectangle", "circle", "ellipse", "square", "capsule", "star", "gear", "cog", "sprocket", "pinwheel"],
+    "peers": {"square": "frame and counter", "hexagon": "regular vertices", "cube": "edges receding in depth"},
+    "compare": "Choose by construction. Use an outer frame for corner behavior, a polygon for vertex treatment and a solid for depth cues.",
+    "ask": "Which edges are folds, crossings or continuous bends? Are regular shapes actually symmetric?",
+    "views": {
+      "Radial construction": {
+        "terms": ["gear", "cog", "sprocket", "pinwheel"],
+        "peers": {"gearshape": "tooth rhythm and bore", "gear": "spokes and rim", "fanblades": "blade angle around the hub"},
+        "compare": "Place the center and outer reach first. Space the roots around the hub. Keep the notches open and the bore concentric as the stroke grows.",
+        "ask": "Does the rhythm survive in the heaviest cut?",
+        "relationships": ["radial", "opening"]
+      }
+    },
+    "refine": ["frames", "solids"]
+  },
+  "indices": {
+    "title": "Letters and indices",
+    "terms": ["index", "indices", "letter", "number", "numeral", "digit", "numbered", "circled letter"],
+    "peers": {"a.circle": "single letter height", "2.square": "figure in a square", "10.circle": "two-digit spacing"},
+    "compare": "Compare optical baselines, bearings and relative glyph size. Use a matching native character where one exists.",
+    "ask": "Do a narrow and a wide glyph feel equally centered?"
+  },
+  "keyboard": {
+    "title": "Keyboard",
+    "terms": ["keyboard", "keycap", "shortcut", "modifier key", "command key"],
+    "peers": {"keyboard": "key pitch", "command": "paired loops", "return": "offset arrow"},
+    "compare": "Match the key profile and compare the optical centering of asymmetric modifier marks.",
+    "ask": "Are the key gaps and letter counters distinct at text size?"
+  },
+  "accessibility": {
+    "title": "Accessibility",
+    "terms": ["accessibility", "accessible", "wheelchair", "mobility aid", "hearing aid", "braille", "in a wheelchair", "pushing a wheelchair", "wheelchair user", "push wheelchair", "wheelchair athlete", "wheelchair racing", "assisted mobility", "figure roll", "on a wheelchair"],
+    "peers": {"accessibility": "human figure", "figure.roll": "hand and wheel contact", "ear": "ear shape"},
+    "compare": "Select human and device references separately. Preserve contact at hand rims and seats, and choose a specific sensory cue.",
+    "ask": "Is the action legible from posture and contact, with the intended assistive device intact?",
+    "views": {
+      "Wheelchair and rider": {
+        "terms": ["wheelchair", "wheelchair user", "figure roll", "assisted mobility", "wheelchair assistance"],
+        "peers": {"figure.roll": "torso to seat", "figure.hand.cycling": "reach above the wheels", "figure.and.figure.roll": "relationship to companion"},
+        "compare": "Set the hub, seat and shoulder before placing the arm. Keep the wheel visibly round through its interruption. Compare the thickness of the person and the rim separately.",
+        "ask": "Does the chair support the rider, with movement clear at the push rim?"
+      }
+    }
+  },
+  "privacyandsecurity": {
+    "title": "Privacy and security",
+    "terms": ["privacy", "security", "shield", "lock", "key", "padlock", "password"],
+    "peers": {"shield": "taper to the lower point", "lock": "shackle and counter", "key": "shaft and teeth"},
+    "compare": "Compare shackle thickness, shield taper and negative space around identification marks.",
+    "ask": "Does the locked or unlocked state survive at the smallest size?"
+  },
+  "communication": {
+    "title": "Communication",
+    "terms": ["communication", "speech bubble", "bubble", "chat", "message", "mail", "envelope", "telephone", "phone"],
+    "peers": {"bubble.left": "body and tail", "envelope": "flap and folds", "phone": "handset ends"},
+    "compare": "Use the bubble's attachment angle, envelope flap overlap or handset terminals as appropriate.",
+    "ask": "Does the secondary mark crowd the tail or obscure how the object works?"
+  },
+  "documents": {
+    "title": "Documents and books",
+    "terms": ["document", "paper", "page", "office", "book", "folder", "notebook", "magazine", "clipboard", "archive", "file", "reader"],
+    "peers": {"document": "folded corner", "book": "center gutter", "book.closed": "spine and covers", "folder": "tab height"},
+    "compare": "Distinguish a page fold from a book spine. Compare the page block, gutter, cover overlap and where the ink stops at the edge.",
+    "ask": "Does it still read as the right object with all text marks removed?",
+    "refine": ["books", "paper"]
+  },
+  "editing": {
+    "title": "Drawing and editing tools",
+    "terms": ["drawing tool", "writing tool", "edit", "editing", "drawing", "pen", "pencil", "eraser", "highlighter", "brush", "paint", "ruler", "nib", "sketch", "stylus"],
+    "peers": {"pencil": "shaft axis", "paintbrush": "ferrule and bristles", "pencil.tip": "taper and point", "ruler": "tick spacing"},
+    "compare": "Match the tool axis and the length of the nib relative to the shaft. Check where metal, wood and bristles meet.",
+    "ask": "Do the joints describe a real implement? Is the working end clear?",
+    "refine": ["pens", "blades"]
+  },
+  "textformatting": {
+    "title": "Typography and text",
+    "terms": ["text", "typography", "paragraph", "font", "bold", "italic", "underline", "text formatting", "baseline", "typesetting"],
+    "peers": {"textformat": "cap height", "bold": "letter weight and counters", "text.alignleft": "ragged line endings"},
+    "compare": "Compare cap height, optical side bearings, line rhythm and ragged edges using actual type and text peers.",
+    "ask": "Will a paragraph read as text rather than a stack of bars?",
+    "refine": ["type"]
+  },
+  "charts": {
+    "title": "Charts and data",
+    "terms": ["chart", "graph", "histogram", "data", "plot", "trend", "pie chart"],
+    "peers": {"chart.bar": "column pitch", "chart.pie": "radial cuts", "chart.line.uptrend.xyaxis": "axis contact"},
+    "compare": "Compare axis weight, column pitch and how the plotted marks touch the axes.",
+    "ask": "Does the pattern communicate the intended trend without merging marks?"
+  },
+  "math": {
+    "title": "Math",
+    "terms": ["math", "mathematics", "operator", "equation", "fraction", "sum", "plus", "minus", "divide"],
+    "peers": {"plus": "bar crossing", "divide": "dot alignment", "sum": "optical axis"},
+    "compare": "Align marks to the mathematical axis, comparing abbreviated operators and long constructions separately.",
+    "ask": "Does the operator keep its meaning and visual center in Black?"
+  },
+  "cameraandphotos": {
+    "title": "Photography",
+    "terms": ["photography", "camera", "lens", "aperture", "photo", "picture", "viewfinder", "shutter"],
+    "peers": {"camera": "body and lens", "camera.aperture": "interlocking blades", "photo": "landscape in frame"},
+    "compare": "Match lens placement to the housing and compare the spacing of aperture blades or landscape layers.",
+    "ask": "Is the lens concentric? Do the blades read as overlapping?",
+    "refine": ["optics"]
+  },
+  "media": {
+    "title": "Media",
+    "terms": ["media", "video", "playback", "film", "play", "pause", "screen recording"],
+    "peers": {"play": "optical center", "video": "viewfinder and body", "film": "perforation spacing"},
+    "compare": "Match triangle overshoot and optical centering, or the spacing of the reel and frame openings.",
+    "ask": "Does the play mark look centered despite its uneven mass?"
+  },
+  "audio": {
+    "title": "Music and sound",
+    "terms": ["audio", "music", "sound", "instrument", "note", "microphone", "guitar", "speaker", "volume"],
+    "peers": {"music.note": "head and stem", "guitars": "instrument proportions", "mic": "grille and support", "speaker.wave.2": "wave spacing"},
+    "compare": "Select a physical or abstract sound reference. Compare note heads, grille divisions or the radius and pitch of waves.",
+    "ask": "Do sound waves fit their source without reading as an unrelated signal?",
+    "refine": ["music"]
+  },
+  "devices": {
+    "title": "Devices",
+    "terms": ["device", "computer", "laptop", "desktop", "display", "screen", "tablet", "iphone", "headphone", "hardware", "monitor"],
+    "peers": {"iphone": "bezel and sensor", "laptopcomputer": "screen and hinge", "headphones": "arc and earpieces"},
+    "compare": "Choose the right view and preserve the bezel, hinge, camera or headband proportions that distinguish the device.",
+    "ask": "Would this still identify the correct object without its screen content?"
+  },
+  "connectivity": {
+    "title": "Connectivity",
+    "terms": ["connectivity", "wifi", "network", "antenna", "radio wave", "cable", "connection", "link", "bluetooth", "satellite dish"],
+    "peers": {"wifi": "concentric arcs", "antenna.radiowaves.left.and.right": "mast and signal", "link": "crossing order"},
+    "compare": "Use one center for concentric waves, or compare the front and rear layers at a cable crossing.",
+    "ask": "Do the open interruptions show what crosses what?",
+    "views": {
+      "Directional receivers": {
+        "terms": ["satellite dish", "radio telescope", "dish antenna"],
+        "peers": {"antenna.radiowaves.left.and.right": "mast and separation", "lamp.desk": "pivot angle and support", "iphone.tripod": "leg spacing below the mount"},
+        "compare": "Place the receiver on a stable support. Align the signal with its receiving axis and hold the opening clear of the mount.",
+        "ask": "Does the implied signal meet the center of the receiver?",
+        "local": ["antenna.radiowaves.left.and.right", "lamp.desk", "iphone.tripod"]
+      }
+    }
+  },
+  "power": {
+    "title": "Power and energy",
+    "terms": ["power", "energy", "plug", "charger", "lightning", "battery", "electricity", "bolt", "turbine"],
+    "peers": {"battery.100": "body and terminal", "bolt": "inner turns", "powerplug": "pin spacing"},
+    "compare": "Match terminal protrusion, plug-pin spacing and scale of a charge mark. For large structures compare the building silhouette separately.",
+    "ask": "Are the terminals countable? Has the largest structure outgrown its neighbors?"
+  },
+  "developer": {
+    "title": "Developer tools",
+    "terms": ["developer", "programming", "code", "terminal", "bracket", "brace", "syntax"],
+    "peers": {"terminal": "prompt and baseline", "chevron.left.forwardslash.chevron.right": "chevrons and slash", "curlybraces": "inner turns"},
+    "compare": "Compare punctuation width, baseline, diagonal pitch and terminal margins.",
+    "ask": "Does the syntax remain legible beside real type?"
+  },
+  "gaming": {
+    "title": "Games",
+    "terms": ["gaming", "game", "controller", "dice", "die", "card", "playing card", "chess"],
+    "peers": {"gamecontroller": "grip and buttons", "die.face.5": "pip rhythm", "suit.heart": "suit proportions"},
+    "compare": "Use the controller body for grip curvature and button spacing. Match suit and pip shapes to printed marks.",
+    "ask": "Are the buttons, pips and suit count unambiguous?",
+    "refine": ["playingcards"]
+  },
+  "human": {
+    "title": "People and body parts",
+    "terms": ["human", "people", "person", "body", "portrait", "bust", "head", "figure", "gesture", "hand", "crowd"],
+    "peers": {"person": "head and shoulders", "person.bust": "torso proportions", "figure.walk": "joint angles", "hand.raised": "digit scale"},
+    "compare": "Branch by anatomical region and pose. Measure joints, thumb attachment, palm taper, head scale, shoulder span or overlap across figures.",
+    "ask": "Could this be the same person in a different pose? Is the supporting limb carrying weight?",
+    "refine": ["hands", "receiving", "figures", "portrait", "anatomy", "fingerposes", "riders"]
+  },
+  "emoji": {
+    "title": "Emoji and expressions",
+    "terms": ["emoji", "emoticon", "face", "smile", "expression", "smiley", "angry face"],
+    "peers": {"face.smiling": "feature spacing", "emoji.face.eyeglasses": "glasses bridge", "emoji.face.grinning": "eyes and mouth"},
+    "compare": "Use the expression family for face contour, eye line and mouth curvature. For objects, confirm the requested emoji style before borrowing proportions.",
+    "ask": "Does the expression survive a small size without exaggerating the features?",
+    "views": {
+      "Infant face": {
+        "terms": ["baby", "newborn", "infant"],
+        "peers": {"face.smiling": "expression and clear forehead", "emoji.face.grinning": "mouth and eye spacing", "baby.face": "ears and curl placement"},
+        "compare": "Place the eye line and mouth in a round face. Let the ears and one small curl distinguish the age. Compare the space above and below the features in both cuts.",
+        "ask": "Would the face still read as a baby at text size without extra marks?"
+      }
+    }
+  },
+  "health": {
+    "title": "Anatomy and health",
+    "terms": ["health", "medical", "anatomy", "body part", "heart", "lung", "brain", "organ", "pill", "medicine", "stethoscope", "bone", "tooth", "kidney"],
+    "peers": {"heart": "emblem contour", "lungs": "paired lobes", "brain": "folds and seams", "stethoscope": "instrument joints"},
+    "compare": "Choose anatomical or emblematic construction deliberately. Compare bilateral structure, openings and instrument joints.",
+    "ask": "Is the diagnostic feature readable without inventing anatomical details?",
+    "refine": ["anatomy"]
+  },
+  "fitness": {
+    "title": "Sports and fitness",
+    "terms": ["sport", "fitness", "exercise", "athlete", "ball", "racket", "workout", "weightlifting"],
+    "peers": {"figure.run": "stance and balance", "basketball": "panel rhythm", "volleyball": "band overlap", "tennisball": "curved seam"},
+    "compare": "Separate athlete construction from equipment. Compare load-bearing feet, ball seam curvature, panel counts and racket proportions.",
+    "ask": "Can the sport be identified from the characteristic movement or seam pattern?",
+    "refine": ["figures", "sportsball", "equipment", "riders"]
+  },
+  "clothing": {
+    "title": "Clothing and bags",
+    "terms": ["clothing", "clothes", "apparel", "garment", "jacket", "shirt", "tshirt", "skirt", "dress", "pants", "hat", "footwear", "shoe", "bag", "backpack", "towel", "folded fabric", "bath linen", "hanging cloth"],
+    "peers": {"tshirt": "sleeve angle and neck", "shoe": "sole and heel", "bag": "strap contact", "backpack": "pockets and seams"},
+    "compare": "Compare neckline depth, sleeve and shoulder slope, sole contour, strap attachment and folding fabric.",
+    "ask": "Do the seams follow the fabric or flatten the garment?",
+    "refine": ["garments", "bags", "headgear"],
+    "views": {
+      "Folded fabric": {
+        "terms": ["towel", "folded fabric", "bath linen", "hanging cloth"],
+        "peers": {"tshirt": "fabric weight", "shower": "fixture scale", "bathtub": "rounded ends", "rectangle.stack": "overlapping planes"},
+        "compare": "Decide which surface hangs in front. Follow the fold through the change in direction. Use an offset hem and only as many bands as survive a heavier weight.",
+        "ask": "Do the edges explain the thickness and fall of the fabric without a texture pattern?"
+      }
+    }
+  },
+  "home": {
+    "title": "Home and furnishings",
+    "terms": ["home", "house", "building", "furniture", "sofa", "chair", "bed", "fixture", "light", "lamp", "room"],
+    "peers": {"house": "roof and walls", "building": "facade rhythm", "sofa": "soft upholstery", "washer": "door inset"},
+    "compare": "Choose a facade, furnishing or appliance reference. Compare roof pitch and floor rhythm, cushion seams or the door-to-body ratio.",
+    "ask": "Would the silhouette read without windows or control details?",
+    "refine": ["buildings", "appliances", "furniture", "lighting"]
+  },
+  "foodanddrinks": {
+    "title": "Food and drink",
+    "terms": ["food", "drink", "fruit", "vegetable", "snack", "produce", "meal", "dish", "beverage", "kitchen", "cooking", "utensil", "cutlery", "cup", "bottle"],
+    "peers": {"carrot": "texture cuts", "popcorn": "grouped kernels", "mug": "rim and handle", "fork.knife": "tine spacing"},
+    "compare": "Use the specific food's silhouette, a vessel's rim and handle, or a utensil's tines. Keep garnish subordinate.",
+    "ask": "Are the defining folds, cuts or handles readable before adding texture?",
+    "refine": ["vessels", "produce", "baking"]
+  },
+  "tools": {
+    "title": "Tools and objects",
+    "terms": ["tool", "object", "implement", "mechanism", "hammer", "screwdriver", "wrench", "scissors", "hardware tool"],
+    "peers": {"hammer": "handle taper", "screwdriver": "tool axis", "wrench.adjustable": "jaw opening", "scissors": "pivot and overlap"},
+    "compare": "Compare length and taper of the handle, pivot placement and the working edge separately.",
+    "ask": "Do the two halves appear mechanically connected and usable?",
+    "refine": ["pens", "blades", "optics"]
+  },
+  "toys": {
+    "title": "Toys and crafts",
+    "terms": ["toy", "celebration", "craft", "gift", "party", "balloon", "decoration", "ribbon", "plush"],
+    "peers": {"balloon": "knot and string", "gift": "ribbon crossing", "teddybear": "soft form"},
+    "compare": "Study the round volume, soft material, folds or ribbon crossing before adding ornamental marks.",
+    "ask": "Is there a materially plausible attachment for every string, seam and knot?",
+    "refine": ["fiber"]
+  },
+  "time": {
+    "title": "Time",
+    "terms": ["time", "clock", "calendar", "hourglass", "timer", "date", "watch"],
+    "peers": {"clock": "dial and hands", "timer": "suspension loop", "calendar": "binding pitch", "hourglass": "waist width"},
+    "compare": "Compare the hands and dial, suspension loop, calendar binding or the transition into the neck.",
+    "ask": "Do the time marks share a center and stay distinguishable?"
+  },
+  "commerce": {
+    "title": "Commerce",
+    "terms": ["commerce", "payment", "cart", "store", "shopping", "basket", "shop", "credit card"],
+    "peers": {"cart": "wheel centers", "basket": "weave spacing", "storefront": "awning rhythm", "creditcard": "corner radius"},
+    "compare": "Anchor the cart wheels and handle angle, the weave, awning rhythm or card aspect to a matching peer.",
+    "ask": "Is the trading object recognizable before a secondary mark is added?"
+  },
+  "currency": {
+    "title": "Currency",
+    "terms": ["money", "currency", "coin", "dollar", "banknote", "cash", "bill"],
+    "peers": {"dollarsign": "axis through glyph", "banknote": "engraving and border", "centsign": "small currency glyph"},
+    "compare": "Use typographic references for signs and object references for currency. Compare the numeral axis, engraved insert and border spacing.",
+    "ask": "Is a coin distinct from a generic circle? Does the mark retain its correct proportions?"
+  },
+  "nature": {
+    "title": "Animals, plants and nature",
+    "terms": ["nature", "animal", "creature", "plant", "foliage", "leaf", "landscape", "mountain", "tree", "flower", "wildlife"],
+    "peers": {"hare": "animal stance", "bird": "wing attachment", "tortoise": "shell height", "leaf": "tip and vein"},
+    "compare": "Select the species group and view. Compare leg rhythm, beak, shell or petal overlap using different peers as needed.",
+    "ask": "Is the species or flower legible from its defining features without a label?",
+    "refine": ["quadrupeds", "birds", "waterlife", "insects", "reptiles", "flowers", "trees", "hoofed", "amphibians", "blooms"]
+  },
+  "weather": {
+    "title": "Weather",
+    "terms": ["weather", "cloud", "rain", "sun", "snow", "moon", "wind", "temperature", "storm", "forecast"],
+    "peers": {"cloud": "lobe rhythm", "sun.max": "ray length", "cloud.rain": "precipitation angle", "wind": "return curve"},
+    "compare": "Compare cloud lobe rhythm, ray length, angle of rain and where the wind stroke terminates.",
+    "ask": "Does the phenomenon read from spacing even in a heavy fill?"
+  },
+  "science": {
+    "title": "Science",
+    "terms": ["science", "lab", "laboratory", "atom", "instrumentation", "chemical", "flask", "molecule", "experiment"],
+    "peers": {"flask": "shoulder and liquid line", "atom": "orbit crossings", "testtube.2": "neck and rim"},
+    "compare": "Use instrument silhouettes and liquid surfaces for lab work, or orbit crossings and node spacing for diagrams.",
+    "ask": "Can the apparatus be distinguished from a household vessel?"
+  },
+  "maps": {
+    "title": "Places and buildings",
+    "terms": ["map", "place", "building", "landmark", "tower", "facade", "monument", "architecture", "bridge", "castle", "pin", "parking sign", "no parking", "parking"],
+    "peers": {"map": "fold sequence", "mappin": "tip profile", "building.columns": "column rhythm", "tent": "roof silhouette"},
+    "compare": "Compare structural bays, opening rhythm, roof or arch construction, and the one feature that identifies the place.",
+    "ask": "Does the landmark survive removal of decorative masonry?",
+    "views": {
+      "Road signs": {
+        "terms": ["parking", "parking sign", "no parking", "road sign"],
+        "peers": {"parkingsign": "letter weight and sign width", "nosign": "diagonal clearance", "signpost.right": "post and panel"},
+        "compare": "Keep the main mark legible before adding a restriction. Use the native composition for a slash where available.",
+        "ask": "Can you distinguish the action and its restriction at text size?"
+      }
+    },
+    "refine": ["buildings"]
+  },
+  "transportation": {
+    "title": "Transport",
+    "terms": ["transport", "transportation", "vehicle", "car", "bus", "train", "bicycle", "bike", "plane", "airplane", "boat", "ship", "truck", "aircraft", "jet", "aeroplane", "airliner", "seaplane", "floatplane", "glider", "hang glider", "delta wing", "wing of an airplane", "airplane wing"],
+    "peers": {"car.side": "wheelbase and ride height", "bus": "window pitch", "ferry": "hull at the waterline", "airplane": "wing span"},
+    "compare": "Match viewpoint before measuring wheelbase, axle height, window rhythm, hull or wing span.",
+    "ask": "Do the wheels share a ground line and the windows fit the implied perspective?",
+    "views": {
+      "Gliding wing": {
+        "terms": ["glider", "hang glider", "delta wing"],
+        "peers": {"airplane": "swept wing and aligned center", "paperplane": "oblique leading edges", "sailboat": "thin bracing against a broad span"},
+        "compare": "Follow the leading edge from the crown to each tip through all three weights. The frame can hang below the wing without pulling the canopy inward.",
+        "ask": "Does the rig look suspended from the wing in the intended view?",
+        "relationships": ["axis", "attachment"]
+      },
+      "Fixed-wing aircraft": {
+        "terms": ["airplane", "aeroplane", "aircraft", "plane", "airliner", "jet", "seaplane", "floatplane", "wing of an airplane", "airplane wing"],
+        "peers": {"airplane": "wing roots in plan view", "airplane.up.right": "sweep and taper from above", "airplane.up.forward": "orientation of the nose", "airplane.landed": "side silhouette"},
+        "compare": "Decide on a plan or side view first. Set the nose, the long wing roots and the smaller tailplane on that axis. Keep the wedge between wings and tail open.",
+        "ask": "Does one consistent view explain all the wings?",
+        "relationships": ["axis", "attachment"],
+        "local": ["airplane.landed"]
+      },
+      "Aircraft in profile": {
+        "terms": ["jet in profile", "airplane in profile", "plane in profile", "aircraft in profile", "plane side", "airplane side", "airplane landed", "airplane arrival", "airplane departure", "side view airplane", "side view plane", "jet from the side", "plane from the side", "airplane from the side", "side view of a jet", "side view of a plane", "side view of an airplane", "airplane seen from the side"],
+        "peers": {"airplane.landed": "level fuselage and tail", "airplane.departure": "climb and bar clearance", "airplane.arrival": "descending angle and rear taper"},
+        "compare": "Build the wing and smaller tail as one swept silhouette. Keep the nose round and adjust the inclination against a consistent horizon.",
+        "ask": "Is there a clear wedge between the wing and the tail even in Black?",
+        "relationships": ["axis", "attachment"]
+      }
+    },
+    "refine": ["cars", "cycles", "boats", "rotorcraft"]
+  },
+  "automotive": {
+    "title": "Automotive",
+    "terms": ["automotive", "car control", "steering", "dashboard", "fuel", "speedometer", "automobile"],
+    "peers": {"car.front.waves.up": "signal position", "steeringwheel": "hub and spokes", "fuelpump": "hose and nozzle"},
+    "compare": "Use the corresponding car view or instrument. Compare rim thickness, hub position and the angle of emitted signals.",
+    "ask": "Does a status mark preserve the car or control beneath it?"
+  },
+  "logos": {
+    "title": "Logos and marks",
+    "terms": ["logo", "brand", "wordmark", "trademark"],
+    "peers": {"apple.logo": "optical scale", "playstation.logo": "asymmetric bearings", "xbox.logo": "enclosed mark"},
+    "compare": "Work from an authorized source for the actual mark. Use other symbols only for optical scale and spacing.",
+    "ask": "Are recognizable features, counters and aspect unchanged at the intended size?"
+  },
+  "hands": {
+    "title": "Hands and gestures",
+    "refine": ["fingerposes", "receiving"],
+    "refine_pose": true,
+    "terms": ["hand", "hands", "palm", "gesture", "finger", "thumb", "handshake", "knuckle", "wrist", "fist", "pointing", "peace sign", "horns sign", "open palm", "hand wave", "thumbs up", "thumbs down", "clapping", "clap", "waving hand", "fist bump", "clapping hands", "hands clapping", "high five", "highfive", "finger heart", "fingerheart", "palm facing", "palm forward", "palm facing up", "raised thumb", "thumb raised"],
+    "peers": {"hand.raised": "spacing and heel", "hand.point.up": "curled knuckles", "hand.thumbsup": "thumb web and cuff", "hand.wave": "oblique fingertips"},
+    "compare": "Match the view first. Compare finger thickness across each shaft, the gaps between them, where they join, the thumb web and the lower palm as one contour. A folded digit shortens without swelling. Check both sides of the wrist.",
+    "ask": "Could the same hand make both gestures? Does the thumb emerge from a joint or a bulge? Would matching the cuts make the fingers drift apart?",
+    "views": {
+      "Open palm": {
+        "terms": ["open", "raised", "wave", "waving", "spread", "palm facing"],
+        "peers": {"hand.raised": "shaft widths and palm heel", "hand.raised.palm.facing": "thumb crease", "hand.raised.fingers.spread": "fan from the finger roots"},
+        "compare": "Start with the palm heel and both side tangents. Place the finger roots along a shallow arc before setting the tips. Separate finger pitch from finger width. Let the thumb leave a wider web and keep the palm mostly open.",
+        "ask": "Can you follow both sides of the palm into the heel without an abrupt flare?"
+      },
+      "Folded hand": {
+        "terms": ["fist", "folded", "clenched", "thumbs up", "thumbs down", "thumbsup", "thumbsdown", "raised thumb", "thumb raised"],
+        "peers": {"hand.thumbsup": "thumb root and heel", "hand.point.up": "curled knuckle steps", "hand.thumbsdown": "wrist turn", "hand.point.up.left": "oblique row of folded knuckles"},
+        "compare": "Fit the knuckles to one palm and turn the thumb across them. A bent finger projects less length. Use shallow dividers at the folds and keep a distinct thumb root.",
+        "ask": "Do the divisions read as bent fingers belonging to one hand?",
+        "local": ["hand.thumbsdown"]
+      },
+      "Contact": {
+        "terms": ["clapping", "clap", "fist bump", "handshake", "high five", "highfive", "holding hands"],
+        "peers": {"hands.clap": "depth between the palms", "hands.praying": "shared edge at contact", "hand.palm.facing": "thumb return and heel", "hand.pinch": "small gap at contact"},
+        "compare": "Lay in the nearer hand in full first. Follow its edge with just enough separation to reveal where the second hand crosses behind. Keep the offset of the fingertips even if a small rear opening closes in Black.",
+        "ask": "Does the visible edge of the far hand point to the same contact?",
+        "local": ["hand.pinch"]
+      }
+    }
+  },
+  "receiving": {
+    "title": "Hands holding or offering",
+    "terms": ["hand holding", "hand and", "cupped hand", "palm up", "offering", "receiving", "hand supporting", "hand carrying", "hand gripping", "hand offering", "palm holding", "gripping hand", "pinching fingers", "pinch", "pinching", "hand grasping", "hand pinching", "pinching hand", "pinching gesture", "palm facing up", "open palm in profile", "upturned palm", "upturned open palm", "palm side view", "sideways palm", "palm in side view", "hand helping"],
+    "peers": {"hand.palm.facing": "open palm and thumb web", "hand.point.right": "horizontal reach and heel", "hand.thumbsup": "thumb bend and cuff"},
+    "compare": "Compare the hand alone before adding an object. A side view foreshortens the cuff. Decide whether the fingers rest under a surface, curve up to receive or grip in front. The object must appear supported.",
+    "ask": "Is there contact at the right point and a believable path from wrist to fingertip? Could the object fall through the grip?",
+    "views": {
+      "Upturned palm in profile": {
+        "terms": ["palm up", "palm facing up", "open palm in profile", "upturned palm", "upturned open palm", "palm side view", "sideways palm", "palm in side view", "hand helping"],
+        "peers": {"hand.point.right": "wrist and horizontal reach", "hand.thumbsup": "thumb root and web", "hands.clap": "overlap and near edge", "hand.raised": "finger and palm mass"},
+        "compare": "Trace the lower contour from wrist through heel to relaxed fingertips. Start the thumb at a joint in the palm. Compare its reach and thickness with the fingers. Let the far digits overlap in projection. A small rising tip can carry the gesture.",
+        "ask": "Do the palm and fingers turn upward as one open, supporting surface? Does the thumb read separately without a crowded comb of fingers?"
+      },
+      "Grip": {
+        "terms": ["holding", "gripping", "pinch", "pinching", "grasping", "carrying"],
+        "peers": {"hand.pinch": "contact and thumb return", "hand.draw": "leading finger and nearby mark", "hand.thumbsup": "curl into the palm"},
+        "compare": "Block in the object and the opening that receives it first. Fix the thumb opposite the fingers. Preserve one near edge at the crossing so the object sits inside the grip.",
+        "ask": "Can the thumb reach its contact without stretching the base of the palm?"
+      }
+    }
+  },
+  "figures": {
+    "title": "Figures in motion",
+    "terms": ["figure", "runner", "dancer", "yoga", "squat", "athlete", "skater", "standing person", "sprinter", "swimmer", "skier", "gymnast", "walker", "climber", "surfer", "rower", "hiker", "player", "weightlifter", "standing figure", "whole body", "full length person", "full length teacher", "rider on a windsurf board", "rider on a sailboard", "man", "woman", "child", "somebody", "girl", "boy", "figure 2", "person walking", "person running", "archer", "angler", "boxer", "cricketer", "snowboarder", "wrestler", "golfer", "bodybuilder", "two adults", "two figures", "two children", "full body", "swimming figure", "person standing", "basketball player", "tennis player", "football player", "sports player", "goalkeeper", "ball player", "pitcher throwing", "player serving", "gardener", "ball carrier", "martial artist", "windsurfer", "paraglider pilot", "person paragliding", "paragliding pilot", "person windsurfing", "teacher pointing", "ball pitcher", "batter", "combat athlete", "footballer", "goalie", "fencer", "gymnastics"],
+    "peers": {"figure.stand": "head and limb scale", "figure.walk": "near and far limbs", "figure.run": "weight transfer", "figure.dance": "extended pose"},
+    "compare": "Block in the round head, torso lean, hips and the points of support. Bend each limb around its joint, then give the trunk more mass than the limbs. Keep the head gap and the spaces that explain the action through Black. Many plain action figures use a single solid cut.",
+    "ask": "Can you trace every visible limb back to a joint? Where does the weight land?",
+    "actors": ["figure", "person", "athlete", "someone", "player", "man", "woman", "child", "boy", "girl", "dancer", "runner", "skater", "skier", "gymnast", "swimmer", "walker", "rider", "hiker", "archer", "angler", "boxer", "golfer", "wrestler", "snowboarder"],
+    "movement": ["playing", "dribbling", "shooting", "catching", "kicking", "throwing", "serving", "bouncing", "batting", "pitching", "dunking"],
+    "actions": ["run", "running", "jog", "jogging", "sprint", "sprinting", "walk", "walking", "hiking", "marching", "jump", "jumping", "leap", "leaping", "seated", "sitting", "climb", "climbing", "swimming", "kicking", "swinging", "dance", "dancing", "balancing", "reaching", "waving", "holding", "carrying", "lifting", "throwing", "crouching", "bending", "skating", "stretching", "kneeling", "rowing", "skiing", "leaning", "pushing", "pulling", "standing", "cycling", "pointing", "stretch", "throw", "paddling", "ski", "shooting", "playing", "stepping", "spinning", "dribbling", "catching", "passing", "serving", "bouncing", "striking", "punching", "batting", "pitching", "blocking", "bracing", "lunging", "crouched", "squatting", "dunking", "biking", "pedaling", "bicycling"],
+    "views": {
+      "Stride": {
+        "terms": ["run", "running", "runner", "sprint", "sprinter", "jog", "jogging", "sprinting", "walking", "walk", "walker", "marching", "hiking", "hiker", "highintensity intervaltraining"],
+        "peers": {"figure.run": "lean and raised knee", "figure.walk": "far arm and rear leg breaks", "figure.taichi": "opposed arm and lifted leg", "figure.hiking": "reach and ground contact"},
+        "compare": "Place the head ahead of the hips for forward motion. Draw the loaded leg and opposite arm as a pair. Follow the hidden limb through its break. Keep the bent knee clear of the other leg in Black.",
+        "ask": "Do the lean and the openings between limbs still describe this particular stride at text size?",
+        "local": ["figure.hiking"]
+      },
+      "Steps and climbing": {
+        "terms": ["up stairs", "down stairs", "climbing stairs", "climb stairs", "stairs", "steps", "step", "climbing", "climber", "climb", "staircase"],
+        "peers": {"figure.stairs": "clearance above the steps", "figure.run": "opposed bends", "figure.walk": "near and far legs", "figure.climbing": "reach from the hip"},
+        "compare": "Decide which hand or foot carries the body and where the next one lands. Let the stair or slope support the action with less ink. Leave room beneath the raised foot.",
+        "ask": "Does the pose imply the right direction of travel even without the steps?",
+        "relationships": ["support", "gesture"],
+        "local": ["figure.climbing"]
+      },
+      "Seated or crouching": {
+        "terms": ["seated", "sitting", "sits", "squat", "squatting", "crouch", "crouching", "kneeling", "bending", "bent knees", "curling"],
+        "peers": {"figure.seated.side": "hip and knee turns", "figure.squat": "balance over the feet", "figure.strengthtraining.functional": "support under bent knees", "figure.roll": "seated torso and support"},
+        "compare": "Set the seat, feet and knee heights before the arms. Preserve a turn at the hip and an open wedge behind a folded knee. A side view can merge the far limb when its outline adds nothing.",
+        "ask": "Can you trace the weight from the torso to the seat or feet?",
+        "relationships": ["support", "gesture"],
+        "local": ["figure.roll"]
+      },
+      "Balance and extension": {
+        "terms": ["balancing", "one foot", "one leg", "dancer", "dance", "dancing", "ballet", "yoga", "reaching", "stretching", "leap", "leaping", "jump", "jumping", "gymnast", "gymnastics", "barre", "flexibility", "cooldown", "stretch", "social dance", "socialdance", "tai chi", "taichi", "lunging", "play", "fall"],
+        "peers": {"figure.yoga": "single support and lifted foot", "figure.dance": "unequal reaches", "figure.gymnastics": "direction through the torso"},
+        "compare": "Place the planted foot or the arc of flight first. Keep the head offset, shoulder tilt and long reach that distinguish the pose. Check the wedge between a bent limb and the torso as the weight grows.",
+        "ask": "What leads the action, and is the body balancing or airborne?"
+      },
+      "Hand and equipment": {
+        "terms": ["holding", "carrying", "pushing", "pulling", "lifting", "player", "equipment", "carrying a bag"],
+        "peers": {"figure.walk": "forearm offset on a moving body", "figure.arms.open": "grip clearance from the trunk", "figure.walk.suitcase.rolling": "hand to handle contact", "figure.strengthtraining.traditional": "grip at a crossing"},
+        "compare": "Sketch the body without the object. Add the handle or ball at the contact implied by the hand. Leave a narrow break when it explains an overlap. Check whether the object needs less weight than the person.",
+        "ask": "Would the hand still meet its load if you followed the forearm through the overlap?",
+        "local": ["figure.walk.suitcase.rolling", "figure.strengthtraining.traditional"]
+      },
+      "Frontal pose": {
+        "terms": ["front view", "front facing", "facing forward", "standing", "waving", "wave", "arms open", "arms raised", "standing person", "stand", "jump rope", "jumprope", "child", "teen", "mixed cardio", "jumping jack"],
+        "peers": {"figure.stand": "head and shoulder width", "figure.arms.open": "arm and waist clearance", "figure.wave": "raised arm and head gap"},
+        "compare": "Set the head over the trunk and leave a clean gap at the shoulders. Start with paired hips and knees, then break symmetry only where the action needs it. Preserve the gap between a lifted hand and the head.",
+        "ask": "Are the arms separate from the trunk and the feet convincing beneath the hips?"
+      },
+      "Skating": {
+        "terms": ["skater", "skating", "roller skating", "ice skating"],
+        "peers": {"figure.skating": "glide and trailing leg", "figure.ice.skating": "direction through the arms", "figure.run": "negative space behind the lifted foot"},
+        "compare": "Align the supporting leg with the blade. Lift the other foot clear and check the opposing reach of the arms as the torso leans.",
+        "ask": "Do the foot and blade share an angle of travel?"
+      },
+      "Skiing": {
+        "terms": ["skier", "ski", "skiing", "on skis", "downhill skiing", "cross country skiing", "crosscountry", "downhill"],
+        "peers": {"figure.skiing.downhill": "low stance above the skis", "figure.skiing.crosscountry": "pole angle and stride", "figure.squat": "bent knees over the feet", "figure.snowboarding": "crouch over a moving edge"},
+        "compare": "Set the position of the hips above the skis and follow the line of the poles from the grips. Compare the movement of the legs in a stride to their position in a turn.",
+        "ask": "Does the direction of the skis agree with the angle of the torso?",
+        "local": ["figure.squat"]
+      },
+      "Water sports": {
+        "terms": ["rowing", "rower", "paddling", "windsurfer", "windsurfing", "rowing a boat", "canoeing", "kayaking", "windsurf board", "sailboard"],
+        "peers": {"figure.outdoor.rowing": "body and oar contact", "figure.rower": "seated pull and bent knee", "figure.surfing": "support on a moving base", "figure.seated.side": "fold at the hip and knee"},
+        "compare": "Set the waterline below the equipment. Connect the person to the seat or board and place the hands in line with the load. Check the lean against the direction of travel.",
+        "ask": "Do the seat or feet give the body support above the waterline?",
+        "local": ["figure.surfing"]
+      },
+      "Swimming": {
+        "terms": ["open water", "pool swim", "swimmer", "swimming", "front crawl", "waterpolo", "water polo", "water fitness", "swim"],
+        "peers": {"figure.open.water.swim": "arm above the waterline", "figure.pool.swim": "head and edge clearance", "figure.water.fitness": "torso breaking the surface", "figure.waterpolo": "clearance between raised hand, ball and head"},
+        "compare": "Keep the head and working arm clear of the water. Use a lighter waterline and continue the torso behind it.",
+        "ask": "Does the pose still read where the water hides the body?",
+        "local": ["figure.waterpolo"]
+      },
+      "Reach and release": {
+        "terms": ["archer", "archery", "fencing", "fencer", "reach", "drawing a bow", "shooting an arrow", "bow and arrow"],
+        "peers": {"figure.fencing": "reach over the front knee", "figure.taichi": "opposed arms and balance", "figure.strengthtraining.functional": "stance through the hips", "figure.archery": "arm along the line of tension"},
+        "compare": "Follow the line from the ground contact through the shoulders to the hand. Add equipment on the same axis as the grip. Separate the head from the forearm and preserve space under the elbow.",
+        "ask": "Does the tension in the gesture reach the hand and the object?",
+        "relationships": ["gesture", "attachment"],
+        "local": ["figure.archery", "figure.fencing"]
+      },
+      "Group in motion": {
+        "terms": ["figure 2", "holding hands", "two figures", "side by side", "two adults", "two children", "two people standing", "parent and child"],
+        "peers": {"figure.2": "shared arm line", "figure.2.and.child.holdinghands": "smaller central figure", "figure.2.ascending": "different heights on one baseline"},
+        "compare": "Use one height reference across the group. Place the shoulders and heads separately, then join the hands at a plausible reach. Keep space between legs even where two people touch.",
+        "ask": "Can you assign each head and each supporting leg to its owner at text size?"
+      },
+      "Ball handling and release": {
+        "terms": ["basketball", "handball", "volleyball", "bowling", "ball player", "throwing a ball", "dribbling", "catching a ball", "passing a ball", "shooting a ball", "basketball player", "volleyball player", "bouncing a ball", "free throw", "dunking", "overhand throw"],
+        "peers": {"figure.basketball": "low dribble and bent stance", "figure.handball": "raised ball and airborne reach", "figure.volleyball": "space between the ball and open hand", "figure.bowling": "low release and trailing foot"},
+        "compare": "Place the ball on the intended path before bending the arm. Use the shoulder and opposite leg to balance the reach. Separate the ball from the head even at the highest point.",
+        "ask": "Can you tell whether the ball is held, released or bouncing from its distance to the hand?"
+      },
+      "Racket and paddle sports": {
+        "terms": ["racket", "racquet", "paddle", "tennis", "table tennis", "tennis player", "badminton", "pickleball", "racquetball", "squash", "ping pong", "pingpong", "backhand", "forehand"],
+        "peers": {"figure.tennis": "elbow bend and open racket", "figure.badminton": "high contact and opposing reach", "figure.racquetball": "low forward lunge", "figure.squash": "backswing and lifted heel"},
+        "compare": "Follow the swing through the wrist. Compare the space between racket and head, the reach of the free arm and the angle of the planted leg.",
+        "ask": "Does the racket read as a light extension of the grip through Black?"
+      },
+      "Footwork and kicking": {
+        "terms": ["kick", "kicking", "soccer", "football", "goalkeeper", "football player", "soccer player"],
+        "peers": {"figure.soccer": "foot and ball contact", "figure.outdoor.soccer": "follow-through and free arm", "figure.run": "support and raised knee"},
+        "compare": "Place the supporting foot under the weight. Check the gap beneath the active leg and keep the ball on its intended side of the foot.",
+        "ask": "Do the hip and knee lead the kick toward the ball?"
+      },
+      "Lifting and resistance": {
+        "terms": ["weightlifter", "weightlifting", "strength training", "barbell", "dumbbell", "lifting weights", "deadlift", "bodybuilding", "strengthtraining"],
+        "peers": {"figure.strengthtraining.traditional": "bar through the hands", "figure.strengthtraining.functional": "bent knee and planted leg", "figure.squat": "hip depth and heel position"},
+        "compare": "Mark the line of force between load, grip and supporting feet. Keep the torso, knees and bar distinct as the stroke grows.",
+        "ask": "Do the feet support the load without closing the space between limbs?"
+      },
+      "Balance on a board": {
+        "terms": ["surf", "surfing", "surfer", "snowboard", "snowboarding", "snowboarder", "skateboarding", "skateboarder"],
+        "peers": {"figure.surfing": "lateral reach and balance", "figure.skateboarding": "trailing leg and deck", "figure.snowboarding": "bent knees and tilted base"},
+        "compare": "Place the feet along the board and turn the torso against the travel direction. Keep the visible length of the board clear of the feet.",
+        "ask": "Is the weight over the board throughout the turn?"
+      },
+      "Two-handed swing": {
+        "terms": ["golf", "golfer", "golf swing", "cricket", "baseball", "softball", "hockey", "batting", "swinging a bat", "lacrosse", "batter", "hockey stick", "golf club", "cricket bat"],
+        "peers": {"figure.baseball": "weight shift between feet", "figure.golf": "clearance behind the head", "figure.cricket": "two hands on the shaft", "figure.hockey": "low grip and stance"},
+        "compare": "Follow the long axis from both hands to the tip. Turn the hips and upper body together and leave room for the swing.",
+        "ask": "Would the grip transmit force through the object?"
+      },
+      "Striking and defending": {
+        "terms": ["boxing", "boxer", "punching", "martial arts", "martial artist", "kickboxing", "karate", "wrestling", "wrestler", "sparring", "combat athlete"],
+        "peers": {"figure.boxing": "reach and trailing heel", "figure.martial.arts": "low stance and straight arm", "figure.kickboxing": "balance on the supporting leg", "figure.wrestling": "reach from the hips"},
+        "compare": "Build the stance from the planted foot through the hip. Show the direction of force with one long limb and an opposing bend.",
+        "ask": "Does the supporting leg balance the strike or lean?"
+      },
+      "Passing and catching": {
+        "terms": ["rugby", "american football", "australian football", "disc sports", "frisbee", "flying disc", "passing", "ball carrier"],
+        "peers": {"figure.rugby": "gap after release", "figure.american.football": "high grip and opposing reach", "figure.disc.sports": "open space ahead of the hand", "figure.australian.football": "low contact and raised foot"},
+        "compare": "Place the object on its path. Extend one limb toward it and let the other side of the body counterbalance the turn.",
+        "ask": "Do the gaps show whether contact is about to happen or just ended?"
+      },
+      "Floor exercises": {
+        "terms": ["pilates", "core training", "rolling", "floor exercise", "sit up", "crunch", "leg raise"],
+        "peers": {"figure.core.training": "bent knee against torso", "figure.pilates": "leg angle and arm contact", "figure.rolling": "raised hips over a support"},
+        "compare": "Locate the points bearing weight. Keep the working limbs separated from the torso and leave room for the head.",
+        "ask": "Which parts are lifted off the floor?"
+      },
+      "Moving against equipment": {
+        "terms": ["elliptical", "treadmill", "stair stepper", "exercise machine", "step training", "cross training"],
+        "peers": {"figure.elliptical": "opposed grips and feet", "figure.stair.stepper": "staggered treads", "figure.run.treadmill": "stride above a rail", "figure.cross.training": "clearance under both feet"},
+        "compare": "Locate the grips and platforms first. Keep the equipment lighter than the figure and only show enough to explain the movement.",
+        "ask": "Can you follow the force from each contact to the body?"
+      },
+      "Above a foreground edge": {
+        "terms": ["fishing", "hunting", "sailing", "angler", "fisherman", "fisherwoman", "sailor", "casting a line"],
+        "peers": {"figure.fishing": "rod, grip and waterline", "figure.sailing": "upper body behind a sail", "figure.hunting": "tool above a partly hidden torso"},
+        "compare": "Let the front edge explain where the lower body disappears. Keep the shoulder, head and grip clear above it.",
+        "ask": "Does the hidden body continue naturally behind the edge?"
+      }
+    },
+    "cues": [["torso", "knee", "elbow foot"]],
+    "refine": ["riders", "accessibility"]
+  },
+  "portrait": {
+    "title": "Portraits and groups",
+    "terms": ["bust", "portrait", "torso", "person", "people", "shoulders", "avatar", "group", "profile picture", "family", "group of people", "profile photo", "portrait of a person", "a portrait", "profile portrait", "head and shoulders", "group portrait", "family portrait", "family of", "family of two", "family group", "family photo", "headshot"],
+    "peers": {"person": "head and shoulder span", "person.bust": "neck and torso", "person.2": "shoulder overlap", "person.3": "group scale"},
+    "compare": "Match the head-to-torso ratio and the negative space between the chin and shoulders. For groups keep a consistent family of head diameters and occlusion order.",
+    "ask": "Do the shoulders support the head, and can you count every person in the group?",
+    "views": {
+      "Group": {
+        "terms": ["group", "group of people", "family", "crowd", "two people", "three people", "people", "person 2", "person 3", "family group", "family of"],
+        "peers": {"person.2": "overlapping shoulders", "person.3": "depth and head spacing", "figure.2.ascending": "size step at a shared baseline", "figure.2.and.child.holdinghands": "relative reach for adults and children"},
+        "compare": "Give the nearest person a complete contour. Let the far shoulder stop in a cut that follows it. Keep each head separately legible, with the scale change motivated by depth or age.",
+        "ask": "Is every head connected visually to the right shoulders?",
+        "local": ["figure.2.ascending", "figure.2.and.child.holdinghands"]
+      }
+    }
+  },
+  "anatomy": {
+    "title": "Body parts",
+    "terms": ["body part", "ear", "nose", "eye", "mouth", "teeth", "tooth", "bone", "lung", "brain", "kidney", "anatomy", "anatomical", "arm", "forearm", "elbow", "ankle", "knee", "leg", "foot", "muscle", "bicep", "joint", "spine", "rib cage", "skull", "liver", "toes", "torso muscle", "arm muscle", "human heart", "anatomical heart", "organ"],
+    "peers": {"ear": "cartilage folds", "eye": "negative space and lid", "lungs": "paired lobes", "brain": "internal landmarks"},
+    "compare": "Choose the angle at which the diagnostic contour is clearest. Separate paired structures at their junction. Compare how many folds remain in a peer of similar size.",
+    "ask": "Does the contour describe the right structure without turning it into a diagram?",
+    "views": {
+      "Arm or leg joint": {
+        "terms": ["arm", "bent arm", "forearm", "elbow", "knee", "leg", "flexed", "bicep"],
+        "peers": {"figure.strengthtraining.traditional": "forearm to grip", "figure.run": "two-sided bend at the knee", "figure.wave": "elbow angle"},
+        "compare": "Locate both attachments and the bend. Follow the outside curve through the joint and keep the inside angle open. Use the figure for articulation only. An isolated limb needs its own taper.",
+        "ask": "Is the change of width at a joint supported by the direction of the adjacent segments?",
+        "local": ["figure.strengthtraining.traditional", "figure.run", "figure.wave"]
+      },
+      "Facial features": {
+        "terms": ["eye", "mouth", "ear", "nose", "eyebrow"],
+        "peers": {"eye": "enclosed accent and clearance", "ear": "outer turn and inner stop", "mouth": "stopping points at the corners", "nose": "bridge and base"},
+        "compare": "Choose the characteristic outside turn. Place just enough interior ink to indicate depth. Follow the line endings when a stroke becomes a cutout in the solid.",
+        "ask": "Which opening or bend still identifies the feature when the weight increases?"
+      },
+      "Paired organs": {
+        "terms": ["lungs", "kidney", "paired organs"],
+        "peers": {"lungs": "branching from a central stem", "kidneys": "paired outside masses", "brain": "division at the midline"},
+        "compare": "Set the two main masses and the central opening together. Trace the short branches into their attachments. Let the inner edges yield where the branches narrow in Black.",
+        "ask": "Do both sides still read as separate lobes with a common connection?"
+      },
+      "Feet": {
+        "terms": ["foot", "toes", "ankle"],
+        "peers": {"shoe": "length and change in height toward the toes", "shoe.heel": "heel-to-arch transition", "hand.raised": "rhythm of rounded tips only"},
+        "compare": "Locate the heel, arch and ball of the foot in the requested view. Preserve the unequal reach of the toes. A shoe can suggest the angle of support but includes a sole and upper the foot does not have.",
+        "ask": "Does the support agree with the floor or the lifted pose?",
+        "local": ["shoe", "shoe.heel", "hand.raised"],
+        "relationships": ["support", "repeat"]
+      }
+    },
+    "local": ["brain"]
+  },
+  "quadrupeds": {
+    "title": "Four-legged animals",
+    "terms": ["mammal", "quadruped", "dog", "cat", "horse", "sheep", "goat", "pig", "fox", "deer", "rabbit", "hare", "bear", "raccoon", "wolf", "donkey", "giraffe", "elephant", "hedgehog", "squirrel", "mule", "otter", "badger", "mammoth", "panda", "panda head", "lion", "tiger", "leopard", "cheetah", "sloth", "big cat", "cougar", "ferret", "skunk", "kangaroo", "rhinoceros"],
+    "peers": {"dog": "ground contacts", "hare": "rear leg and haunch", "cat": "head and tail", "horse": "long-legged side profile"},
+    "compare": "Build a rib cage and pelvis. Choose contacts for this stance. Compare head scale for the right age, muzzle, gait and leg overlap. The tail should grow out of the body and clear the rear leg.",
+    "ask": "Does this read as an adult of its species from the silhouette? Is a far leg missing or joined to the near one?",
+    "views": {
+      "In motion": {
+        "terms": ["running", "run", "sprint", "gallop", "galloping", "leaping", "jumping", "bounding", "trotting", "sprinting"],
+        "peers": {"horse": "adult head scale and haunch", "hare": "folded legs in motion", "dog": "transition from shoulder to leg"},
+        "compare": "Establish the gait and direction from the spine, then the shoulder and hip pivots. Swing the near and far legs from those points. Preserve an identifying head, ear and tail, with space under the barrel. A standing reference fixes identity only when requested.",
+        "ask": "Can you trace each visible leg from shoulder or hip through a joint to a distinct foot, even in flight? Can the far legs be mistaken for a tail or speed lines?",
+        "relationships": ["gesture", "support"]
+      },
+      "Front view": {
+        "terms": ["front facing", "facing front", "facing forward", "facing us", "front view", "head on", "from the front", "frontal"],
+        "peers": {"teddybear": "frontal pairing and muzzle overlap only", "dog": "eye reversal and ear break only", "horse": "muzzle treatment only"},
+        "compare": "No close frontal adult model here. Set a center line, breadth of muzzle, outside ears and the negative space between legs from the requested animal. Borrow no profile lengths or toy head scale.",
+        "ask": "Do the muzzle, eye pair and stance describe the same view and age?",
+        "local": ["teddybear", "dog", "horse"],
+        "relationships": ["axis", "mass"]
+      }
+    },
+    "refine": ["hoofed"]
+  },
+  "birds": {
+    "title": "Birds",
+    "terms": ["bird", "birds", "wing", "duck", "chicken", "hen", "rooster", "eagle", "owl", "swan", "pigeon", "goose", "dove", "penguin", "falcon", "turkey", "raven", "crow", "parrot", "sparrow", "puffin", "pelican", "flamingo", "heron", "parakeet", "hummingbird", "peacock", "woodpecker"],
+    "peers": {"bird": "body balance and bill", "dove": "wing overlap", "pigeon": "perched stance and tail", "leaf": "feather taper"},
+    "compare": "Anchor the beak in the face, tuck the wing into the body and show how the breast turns into the tail. Keep the feather count low.",
+    "ask": "Would the bill, posture and tail still distinguish the bird if the inner feathers disappeared?",
+    "local": ["leaf"]
+  },
+  "waterlife": {
+    "title": "Aquatic animals",
+    "terms": ["fish", "shark", "dolphin", "whale", "octopus", "jellyfish", "seal animal", "crab", "sea creature", "marine animal"],
+    "peers": {"fish": "body and tail fork", "dolphin": "back and fins", "crab": "paired claws"},
+    "compare": "Establish the spine through the body and tail. Space fins or legs at their roots and keep the outermost tips distinguishable in Black.",
+    "ask": "Do the appendages follow the body axis and does the silhouette retain the defining fin or claw?"
+  },
+  "insects": {
+    "title": "Insects and arthropods",
+    "terms": ["ant", "bee", "honeybee", "spider", "insect", "bug", "butterfly", "ladybug", "beetle", "moth", "dragonfly"],
+    "peers": {"ant": "leg roots and antennae", "ladybug": "frontal body", "butterfly": "wing taper"},
+    "compare": "Decide the correct count and where appendages emerge. Group close legs without losing their independent ends. Narrow the body before enlarging the wings.",
+    "ask": "Does the abdomen connect cleanly and do the legs read separately at text size?"
+  },
+  "reptiles": {
+    "title": "Reptiles and low animals",
+    "terms": ["lizard", "reptile", "turtle", "tortoise", "crocodile", "snake", "snail", "gecko", "dinosaur", "tyrannosaurus", "t rex", "trex", "tyrannosaurus rex"],
+    "peers": {"lizard": "tail and feet", "tortoise": "stance and head", "fossil.shell": "coil ending"},
+    "compare": "Compare the length of the body to its ground clearance. Keep tiny feet simple, and let any long tail taper along one gesture.",
+    "ask": "Are the legs attached and does the space under the belly stay open?"
+  },
+  "flowers": {
+    "title": "Flowers and leaves",
+    "terms": ["flower", "blossom", "bloom", "petal", "tulip", "orchid", "lotus", "sunflower", "leaf", "stem", "sprout", "seedling", "herb", "plant", "house plant", "houseplant", "potted plant", "clover", "maple leaf"],
+    "peers": {"camera.macro": "lobed silhouette and stem", "leaf": "tip and central vein", "fourleafclover": "spacing around the hub"},
+    "compare": "Design the main lobes and their rhythm before adding veins. Carry the leading petal across the rear ones. Separate the stem only where its direction would disappear.",
+    "ask": "Do the connected outlines and overlapping petals make a single flower? Would separate solid petals preserve more of the silhouette in fill?",
+    "refine": ["blooms"],
+    "views": {
+      "Foliage": {
+        "terms": ["leaf", "maple", "clover", "plant", "house plant", "houseplant", "potted plant", "sprout", "seedling", "herb"],
+        "peers": {"leaf": "taper into the stem", "camera.macro": "opposing leaves at the base", "laurel.leading": "intervals along a branch", "v.leaf": "angle at the fork"},
+        "local": ["laurel.leading", "v.leaf"],
+        "compare": "Set the branching angles and the open spaces between tips before adding veins. Let the stem carry the weight of the foliage.",
+        "ask": "Do the lobes, tips and spaces fit this species, even when symmetric? Do the leaves form one plant at text size?"
+      }
+    }
+  },
+  "trees": {
+    "title": "Trees and landscapes",
+    "terms": ["tree", "pine", "palm tree", "palmtree", "frond palm", "palm frond", "evergreen", "cactus", "forest", "mountain", "island", "landscape", "scenery"],
+    "peers": {"tree": "trunk and crown", "mountain.2": "overlap and ridge", "leaf": "leaf taper"},
+    "compare": "Build a recognizable canopy or ridge with a few unequal steps. Check the height of the trunk and the negative space beneath each major branch.",
+    "ask": "Does the silhouette still identify the kind of tree or terrain at 17 pt?"
+  },
+  "sportsball": {
+    "title": "Sports balls",
+    "terms": ["sports ball", "sport ball", "ball", "basketball", "baseball", "volleyball", "football", "soccer", "tennis ball", "cricket ball", "rugby", "golf ball"],
+    "peers": {"basketball": "seam intersections", "volleyball": "bands wrapping around the surface", "soccerball": "foreshortened panels", "tennisball": "return curves"},
+    "compare": "Decide sphere or oval. Start with its native outline, map seam endpoints onto the surface, and foreshorten panels at the edge. Keep the number and meeting order of identifying seams.",
+    "ask": "Do the seams wrap around a volume, with no flat stripes, floating patches or unrelated intersections?"
+  },
+  "equipment": {
+    "title": "Sports equipment",
+    "terms": ["sports equipment", "racket", "bat", "club", "grip exerciser", "spring exerciser", "hand gripper", "hand exerciser", "dumbbell", "weightlifting", "kettlebell", "skate", "skateboard", "ski", "hiking pole", "trekking pole", "ski pole", "trekking poles", "hockey stick", "golf club", "badminton racket", "walking pole", "hiking stick", "tennis", "badminton", "pickleball", "racquetball", "table tennis", "ping pong", "bowling pin", "bowling pins", "bowling ball", "skittle", "playground slide", "seesaw", "playground equipment", "playground chute", "children’s slide"],
+    "peers": {"dumbbell": "end stops and grip", "tennis.racket": "handle and head", "bicycle": "thin members meeting wheels"},
+    "compare": "Check the axis through the grip, relative length of handle and head, and which parts are solid in the outline. Compare rim thickness to its openings.",
+    "ask": "Does the grip have a believable path to the load, head or moving part?",
+    "views": {
+      "Playground equipment": {
+        "terms": ["playground slide", "slide", "playground", "seesaw"],
+        "peers": {"figure.play": "motion in profile", "tent": "inclined supports", "stairs": "rise and run"},
+        "compare": "Establish one ground line and a supported platform. Follow the full path of motion through the slope and its exit. Check the rhythm of any steps and keep the space below open.",
+        "ask": "Does the silhouette convey the activity without a person or extra marks?"
+      },
+      "Pins and balls": {
+        "terms": ["bowling pin", "bowling pins", "bowling ball", "skittle"],
+        "peers": {"figure.bowling": "ball to figure scale", "baseball": "round mass and internal marks", "waterbottle": "transition from neck to body"},
+        "compare": "Establish the foot, widest body and neck before adding bands. Place the ball against the pin with a clear depth order and a common contact plane.",
+        "ask": "Can you read both forms from their silhouettes when the smallest details disappear?"
+      },
+      "Poles": {
+        "terms": ["trekking pole", "ski pole", "hiking pole", "walking pole", "hiking stick"],
+        "peers": {"figure.hiking": "tip contact with the ground", "figure.skiing.crosscountry": "relationship of two poles", "pencil": "taper and point"},
+        "compare": "Set the shaft directions and grip length before adding straps. Use the figure only to understand reach and ground contact. Keep the point distinct from the grip.",
+        "ask": "Is the handle visible at the same size as the tip?",
+        "local": ["figure.hiking", "figure.skiing.crosscountry", "pencil"]
+      },
+      "Rackets and paddles": {
+        "terms": ["tennis", "badminton", "pickleball", "racquetball", "racket", "paddle", "table tennis", "ping pong"],
+        "peers": {"tennis.racket": "head and throat", "tennisball": "ball and strings", "figure.tennis": "scale against the hand"},
+        "compare": "Compare the grip, throat and open head along a single axis. Look at the hand for scale without including the player in a request for equipment.",
+        "ask": "Does the handle still meet the center of the head?",
+        "local": ["figure.tennis", "tennisball"]
+      }
+    }
+  },
+  "garments": {
+    "title": "Garments",
+    "terms": ["shirt", "clothes", "clothing", "jacket", "dress", "sweater", "hoodie", "pants", "coat", "cardigan", "blouse", "vest", "uniform", "garment", "skirt", "scarf", "shawl", "mittens", "gloves", "muffler", "wrap", "neckwear", "necktie"],
+    "peers": {"tshirt": "neck opening and shoulders", "shirt.tie": "collar and placket", "cardigan": "lapels and buttons"},
+    "compare": "Block out the shoulder line, underarms, hem and openings. Let sleeves taper and cuffs turn with the fabric. Reduce a row of fasteners before shrinking each dot.",
+    "ask": "Could the neckline and sleeves fit one body? Are the inner folds doing visible work?",
+    "views": {
+      "Folded fabric": {
+        "terms": ["scarf", "shawl", "wrap", "muffler", "neckwear", "necktie"],
+        "peers": {"ribbon": "fold crossing the knot", "flag": "soft fabric falling from one edge", "shirt.tie": "narrow folded tip", "sweater": "collar clearance"},
+        "compare": "Choose which length passes in front and follow the hidden section through each turn. Keep the outer sweep soft and the inside returns clear. Suggest fringe with very few marks.",
+        "ask": "Does the overlapping fabric explain its own path before the texture is added?",
+        "local": ["sweater", "shirt.tie"],
+        "relationships": ["crossing", "repeat"]
+      }
+    }
+  },
+  "bags": {
+    "title": "Bags and footwear",
+    "terms": ["bag", "backpack", "suitcase", "briefcase", "handbag", "shoe", "boot", "sneaker", "footwear", "luggage", "running shoe", "sports shoe", "trainer", "sandal"],
+    "peers": {"backpack": "outer pockets", "bag": "handle attachment", "suitcase": "case and corner protection", "shoe": "sole and toe"},
+    "compare": "Use the closest carrying or wearing angle. Let the strap or sole follow the outer contour. Keep the handle counter large enough and the closure secondary.",
+    "ask": "Does a handle reach both mounts, or does a sole really support the heel?",
+    "views": {
+      "Footwear": {
+        "terms": ["shoe", "sneaker", "boot", "heel", "sandal", "footwear", "trainer"],
+        "peers": {"shoe": "sole and toe", "shoe.heel": "arch and heel separation", "shoe.2": "overlap of two shoes"},
+        "compare": "Find the line of support and the rise of the heel. Keep the sole distinct from the upper, then suggest the opening and ankle with few turns.",
+        "ask": "Do the sole and heel sit on the same surface?"
+      }
+    }
+  },
+  "buildings": {
+    "title": "Buildings and landmarks",
+    "terms": ["building", "architecture", "skyscraper", "house", "cabin", "castle", "tower", "bridge", "facade", "landmark", "cathedral", "temple", "monument", "stadium", "barn", "hut", "factory", "storefront", "warehouse", "mill", "industrial building", "industrial plant", "foundry", "workshop", "apartment block", "school", "office building", "storey", "school building"],
+    "peers": {"building": "floor pitch", "building.columns": "supports and lintel", "house": "roof overhang", "house.lodge": "gables and wall height"},
+    "compare": "Choose front elevation or perspective. Place foundations, main bays, roof and distinguishing silhouette first. Count structural spans before fitting windows. Let near and far faces share the same horizon.",
+    "ask": "Is the roof carried by the walls and are repeated openings consistent with perspective? Can you recognize the building without tiny windows?",
+    "views": {
+      "Industrial facade": {
+        "terms": ["factory", "storefront", "warehouse", "mill", "industrial", "sawtooth", "foundry"],
+        "peers": {"building": "door on the baseline and window pitch", "house": "chimney and roof junction", "building.2": "overlap and unequal roof heights"},
+        "compare": "Block the roof rhythm and chimney as one silhouette. Reserve room for any smoke above the roof before placing windows. Use one deliberate spacing for repeated bays. Keep each opening countable in Black.",
+        "ask": "With the windows covered, do the roofline and chimney still distinguish this building?"
+      }
+    },
+    "cues": [["chimney", "sawtooth roofline"]]
+  },
+  "appliances": {
+    "title": "Home appliances",
+    "terms": ["appliance", "oven", "stove", "refrigerator", "fridge", "microwave", "washer", "dryer", "dishwasher", "toaster", "vacuum", "freezer", "blender", "kettle", "coffee machine"],
+    "peers": {"washer": "door inset", "oven": "knob rhythm", "refrigerator": "door divisions", "microwave": "panel proportions"},
+    "compare": "Start with the appliance housing, feet and door. Match control spacing to a peer of the same orientation. Keep a handle an attached part even if the door reverses in fill.",
+    "ask": "Do we see a specific appliance or only a rounded box with buttons?"
+  },
+  "furniture": {
+    "title": "Furniture and fixtures",
+    "terms": ["chair", "sofa", "bed", "furniture", "desk", "table", "couch", "cabinet", "bathtub", "shower", "toilet", "bookshelf", "car seat", "carseat", "office chair", "chair office", "desk chair", "swivel chair", "rolling chair"],
+    "peers": {"chair": "weight on the feet", "sofa": "cushion seams", "bed.double": "headboard and legs", "bathtub": "rim thickness"},
+    "compare": "Place the usable surface and supports on one plane. Round padded areas separately from the frame. Compare backrest angle and arm height before adding seams.",
+    "ask": "Does the weight sit on the legs? Are front and rear supports easy to follow?",
+    "views": {
+      "Swivel seating": {
+        "terms": ["office chair", "chair office", "desk chair", "swivel chair", "rolling chair"],
+        "peers": {"chair": "scale of seat and back", "sofa": "padded edges", "chair.lounge": "seat angle"},
+        "compare": "Compare the seat to the back as a single usable shape. Center the column over the base and place the visible wheels in one perspective. Protect the gaps under the arms.",
+        "ask": "Does the weight travel through the seat to a stable base when the casters become small?"
+      },
+      "Seats in profile": {
+        "terms": ["car seat", "carseat", "seat in profile"],
+        "peers": {"carseat.left": "seat and back angle", "figure.seated.side": "support at the knee", "chair.lounge": "base and foot position"},
+        "compare": "Align the back and seat through the hip joint. Leave room for the legs and keep the front and rear of the base distinct.",
+        "ask": "Would the body sit naturally against both surfaces?",
+        "local": ["figure.seated.side"]
+      }
+    }
+  },
+  "lighting": {
+    "title": "Lighting",
+    "terms": ["lamp", "lightbulb", "lighting", "light fixture", "ceiling light", "desk lamp", "lantern"],
+    "peers": {"lamp.desk": "pivot and reach", "lamp.table": "shade and foot", "lightbulb": "neck and diffuser"},
+    "compare": "Balance the shade on the stem and size the base to the reach. Use the angle of light to set the opening. Show the hinge once.",
+    "ask": "Is the light source distinct from its housing at text size?"
+  },
+  "cars": {
+    "title": "Road vehicles",
+    "terms": ["car", "sports car", "race car", "racing car", "truck", "lorry", "van", "taxi", "pickup", "suv", "convertible", "automobile", "sedan", "bus", "car side", "truck side", "semi truck", "semitrailer", "articulated truck", "tractor trailer", "box truck", "pickup truck", "lorry side", "school bus", "city bus", "minibus", "shuttle bus", "coach bus"],
+    "peers": {"car.side": "wheelbase and roof", "truck.box": "load and cab", "bus": "front view", "car.rear": "rear window"},
+    "compare": "Compare wheel centers, tire diameter and sill height in the same view. In side profiles the body often extends behind the rear tire and ahead of the front tire. The overhang varies with the vehicle's proportions. Check the angle of the windshield against the roof.",
+    "ask": "Does the body rest over both axles and do windows belong to the same plane?",
+    "views": {
+      "Side profile": {
+        "terms": ["side", "side view", "profile", "side profile", "box truck", "tractor trailer", "lorry", "truck", "pickup", "convertible"],
+        "peers": {"truck.box": "cab and load separation", "truck.pickup.side": "axle spacing and overhang", "car.side": "ground line and sill"},
+        "compare": "Compare wheel centers, tire diameter and sill height in the same view. In side profiles the body often extends behind the rear tire and ahead of the front tire. The overhang varies with the vehicle's proportions. Check the angle of the windshield against the roof. For a trailer, fit the cab break, rear axle and end of the load inside the width budget before adding a long empty deck.",
+        "ask": "Can you distinguish the cab, load and axle groups at 17 pt while staying close to the scale of the other vehicles?"
+      },
+      "Front view": {
+        "terms": ["front", "front view", "front facing", "head on", "facing forward", "from the front", "seen from the front"],
+        "peers": {"car": "windshield and paired lights", "bus": "height of the glazing", "tram": "centered face above the base"},
+        "compare": "Use the windscreen as the main opening and the lights as accents. Compare the width of the body over the feet and the inset of both corners.",
+        "ask": "Is the stance level without spreading the wheels beyond the body?",
+        "relationships": ["axis", "opening"]
+      },
+      "Rear view": {
+        "terms": ["rear", "rear view", "from behind", "from the rear", "rear facing", "seen from behind", "from the back", "back view"],
+        "peers": {"car.rear": "rear glass and lamps", "car": "front versus rear cues", "bus": "axle width"},
+        "compare": "Compare rear glass, plate and tail lights from behind. Use the other views locally for width and ground contact only.",
+        "ask": "Can you distinguish the rear from the front without lettering?",
+        "local": ["car", "bus"]
+      }
+    }
+  },
+  "cycles": {
+    "title": "Cycles and two-wheelers",
+    "terms": ["bicycle", "bike", "scooter", "motorcycle", "moped", "cycle"],
+    "peers": {"bicycle": "wheel anchors", "moped": "footrest clearance", "motorcycle": "engine mass"},
+    "compare": "Lay out wheel centers on one line, join fork and frame at their true pivots, then place handlebars and seat. Retain a clean spoke opening where possible.",
+    "ask": "Would the axle meet the fork? Do both tires touch the ground?"
+  },
+  "boats": {
+    "title": "Watercraft",
+    "terms": ["boat", "ship", "ferry", "sailboat", "submarine", "canoe", "yacht", "watercraft", "windsurf board", "sailboard", "windsurfing board"],
+    "peers": {"ferry": "hull and cabin", "sailboat": "mast and sail", "water.waves": "waterline rhythm"},
+    "compare": "Choose a waterline and bow direction. Compare the stern, the roof of the cabin and the visible height above water. Separate the wake from the hull.",
+    "ask": "Does the vessel appear to float and is its direction unambiguous?"
+  },
+  "rotorcraft": {
+    "title": "Rotorcraft",
+    "terms": ["rotorcraft", "helicopter", "copter", "rescue chopper", "air ambulance", "autogyro", "gyroplane", "tiltrotor", "tilt rotor", "rotary wing aircraft"],
+    "peers": {"drone": "blade thickness and air below the rotor", "airplane.landed": "side profile and tapered tail", "truck.box": "cab window and its reversal in the fill"},
+    "compare": "Set the rotor count and viewpoint from the brief. In side view, balance the cabin over its landing gear, place the rotor mast above it and taper the boom into the tail. Borrow only the blade clearance from the drone. Leave out the airplane's runway.",
+    "ask": "Can you follow the rotor, cabin and tail as separate shapes at 17 pt? Does the main rotor still clear the roof in Black?",
+    "cues": [["rotor blade", "skid tail", "overhead spinning rotating"], ["rotor", "tail boom"]],
+    "local": ["truck.box"],
+    "views": {
+      "Overhead rotor": {
+        "terms": ["from above", "seen from above", "overhead view", "top view", "plan view"],
+        "peers": {"airplane": "projection from above", "airplane.up.forward": "tail and body axis", "fanblades": "blade spacing around the hub", "fan.ceiling": "blade attachment"},
+        "compare": "Choose the hub and axis first. Sweep the blades around the hub as seen from above. Set the nose and tail on the same axis. Avoid the side view of skids and cabin windows.",
+        "ask": "Does the same view explain the blade span and body?",
+        "local": ["fanblades", "fan.ceiling"],
+        "relationships": ["axis", "radial"]
+      }
+    }
+  },
+  "optics": {
+    "title": "Optical tubes and mounts",
+    "terms": ["telescope", "spyglass", "monocular", "spotting scope", "field scope", "optical tube", "refractor", "astronomical instrument", "loupe", "magnifying glass", "magnifyingglass", "magnifier", "hand lens", "glasses", "eyeglasses", "sunglasses", "eyewear", "spectacles", "goggles"],
+    "peers": {"binoculars": "tapered barrel and lens rim", "music.mic": "diagonal shaft and collar spacing", "iphone.tripod": "leg spread and clearance below the mount"},
+    "compare": "Keep the eyepiece, collars and front lens on one axis. Size the wider end first. Use the microphone only for the step between widths. On a stand, pivot the tube near its center of mass and compare the legs below the mount. Leave the stand off handheld designs.",
+    "ask": "Can you tell which end you look through? Do the barrel steps survive in the fill and do the feet stay apart in Black?",
+    "cues": [["lens eyepiece", "tube barrel", "leg tripod stand mount angled"], ["eyepiece", "lens"]],
+    "local": ["music.mic"],
+    "views": {
+      "Handheld lens": {
+        "terms": ["loupe", "magnifier", "magnifying glass", "magnifyingglass", "hand lens"],
+        "peers": {"magnifyingglass": "rim and grip", "loupe": "wide opening and attachment", "eyeglasses": "wall at the bridge", "binoculars": "barrel taper"},
+        "compare": "Keep the opening generous. Continue the handle toward the center of the lens and compare its width to the rim before joining them.",
+        "ask": "Does the handle connect firmly without deforming the lens?",
+        "local": ["eyeglasses", "binoculars"],
+        "relationships": ["axis", "opening"]
+      },
+      "Eyewear": {
+        "terms": ["glasses", "eyeglasses", "sunglasses", "eyewear", "spectacles", "goggles"],
+        "peers": {"eyeglasses": "bridge and temple height", "sunglasses": "rim taper and lens openings", "cap.and.goggles": "strap attachment"},
+        "compare": "Set the two lens openings and fit the bridge between them. Keep the rims and temple tips legible as the openings shrink.",
+        "ask": "Do both lenses still have the same angle and weight?",
+        "local": ["cap.and.goggles"]
+      }
+    }
+  },
+  "pens": {
+    "title": "Pens and brushes",
+    "terms": ["pen", "pencil", "fountain pen", "nib", "paintbrush", "brush", "highlighter", "pastel", "crayon", "marker", "stylus", "drawing tool"],
+    "peers": {"pencil": "body angle", "pencil.tip": "tip and cap", "paintbrush": "brush ferrule", "paintbrush.pointed": "bristle taper"},
+    "compare": "Keep the centerline through the point, ferrule and handle. Match the exposed length of the tip and the base width of the nib. Use separate curves for flexible bristles and a rigid barrel.",
+    "ask": "Would the tool draw at the indicated tip, or is a blunt edge or misaligned axis distracting?"
+  },
+  "books": {
+    "title": "Books and bindings",
+    "terms": ["book", "books", "booklet", "notebook", "journal", "diary", "binding", "book closed", "open book", "spiral bound", "paperback", "hardback", "hardcover", "textbook", "binder", "ring binder", "sketchbook", "workbook", "photo album", "novel", "folio", "ledger", "notepad", "menu", "menu card", "restaurant menu", "menucard"],
+    "peers": {"book": "open spread and gutter", "book.closed": "cover and spine", "spiralbound.book": "binding rhythm", "book.pages": "page block"},
+    "compare": "Build from the matching open or closed view. Anchor the spine, cover overhang and page thickness. A bent page changes the silhouette, while a binding changes the edge rhythm.",
+    "ask": "Do the pages meet at one gutter, and is the cover visibly separate from the page block?",
+    "views": {
+      "Open spread": {
+        "terms": ["open", "spread", "pages"],
+        "peers": {"book": "center fold and cover tips", "book.pages": "inner leaf turns", "book.closed": "cover thickness only"},
+        "compare": "Align the spine and compare both page blocks at the gutter. Keep the bottom edge turning into the fold when a line reverses into a gap.",
+        "ask": "Do the facing pages still meet at a clear hinge?",
+        "local": ["book.closed"]
+      },
+      "Binding": {
+        "terms": ["ring binder", "binder", "spiral", "spiralbound", "notepad", "hardback", "hardcover"],
+        "peers": {"spiralbound.book": "ring pitch and cover contact", "book.closed": "spine and rounded corners", "book.pages": "depth of the stack"},
+        "compare": "Set the cover width and the visible spine separately. Place the outermost rings first, then space the rest. Keep the page edge offset distinct from an inner border.",
+        "ask": "Do the repeated loops still turn around the spine at the heaviest weight?"
+      }
+    }
+  },
+  "paper": {
+    "title": "Paper and office",
+    "terms": ["paper", "document", "receipt", "newspaper", "certificate", "clipboard", "page", "sheet", "file", "folder", "archive", "brochure", "dog eared page", "folded sheet", "folded page", "dog eared sheet"],
+    "peers": {"document": "folded corner", "newspaper": "column widths", "clipboard": "clip and page", "folder": "tab height"},
+    "compare": "Compare sheet proportion, corner fold and edge overlap. Use very few text rows. Keep the clip, tab or fold the main identifying feature.",
+    "ask": "Does the fold turn over a real edge? Are text rows secondary to the sheet?",
+    "views": {
+      "Folded sheet": {
+        "terms": ["dog ear", "dog eared", "fold", "folded", "turned corner", "page curl"],
+        "peers": {"doc.plaintext": "inset and short final line", "document": "fold and side wall", "doc.text": "first line beside the fold"},
+        "compare": "Construct the outside corner and turned flap together. Fit the text to the usable space beneath the fold. Keep margins separate from line weight.",
+        "ask": "Does the fold turn into the sheet without cutting into the first line?"
+      }
+    }
+  },
+  "type": {
+    "title": "Letterforms",
+    "terms": ["letter", "monogram", "alphabet", "typeface", "type", "typography", "word", "character", "capital", "lowercase", "font", "glyph"],
+    "peers": {"textformat": "cap and x-height", "bold": "stem weight", "italic": "stem slant", "character": "body scale"},
+    "compare": "Use live or native lettering where possible. Match cap height, side bearings, diagonal overshoot, counter size and baseline before centering ink.",
+    "ask": "Are the counters equally open and is the type optically level at both sizes?"
+  },
+  "vessels": {
+    "title": "Cups and vessels",
+    "terms": ["vessel", "cup", "mug", "bottle", "wineglass", "flask", "jar", "bowl", "glassware", "pitcher", "vase", "teapot", "watering can", "kettle", "carafe", "jug", "pot", "gravy boat", "ewer", "teakettle", "oil can", "coffee pot", "wine glass", "glass of wine", "drinking glass", "water glass", "goblet", "glass of water", "bucket", "pail", "swing handle", "bail handle", "bucket with a handle", "bucket with a swing handle", "open bucket", "water bucket", "carrying bucket"],
+    "peers": {"mug": "rim and handle", "waterbottle": "body and neck", "wineglass": "bowl and foot", "flask": "neck and shoulder"},
+    "compare": "Compare neck, body and foot widths. Fit the opening to the body’s perspective. Flow into a flush rim or show both returns of a projecting lip. A handle should meet the outside wall cleanly with a useful opening.",
+    "ask": "Does the lip describe an opening? Does the vessel stand on its base?",
+    "views": {
+      "Swing handle": {
+        "terms": ["bucket", "pail", "swing handle", "bail handle"],
+        "peers": {"trash": "taper and rim", "basket": "handle reach", "bag": "opening under the handle"},
+        "compare": "Fit the opening to the taper in perspective. Continue both walls smoothly into a flush rim or show the returns of a projecting lip. Swing the handle between two aligned pivots. Follow the rim behind either attachment.",
+        "ask": "Would the handle lift the weight over the center without slicing through the rim?"
+      },
+      "Handle and spout": {
+        "terms": ["watering can", "teapot", "kettle", "carafe", "pitcher", "jug", "ewer", "oil can", "teakettle", "pot"],
+        "peers": {"teapot": "spout root and handle return", "mug": "grip opening and rim contact", "kettle": "handle arc above a vessel", "oilcan": "neck angle and tip"},
+        "compare": "Fit the mouth to the vessel’s perspective. Trace a flush edge or a raised lip into the walls beside the spout. Reserve the inner handle opening before thickening the grip. Give the spout a coherent path out of the body and leave the rim clear at the join.",
+        "ask": "Would the handle support the vessel? Can you follow both edges into the body without a hook?",
+        "local": ["oilcan"],
+        "relationships": ["attachment", "opening"]
+      }
+    }
+  },
+  "produce": {
+    "title": "Produce",
+    "terms": ["produce", "vegetable", "fruit", "apple fruit", "pear", "banana", "orange", "berry", "carrot", "pepper", "lemon", "lime"],
+    "peers": {"carrot": "surface marks", "leaf": "stem joint", "pear": "asymmetric lobes"},
+    "compare": "Keep the recognizable shoulder, taper and stem. Use a few skin cuts following the surface rather than a field of dots. Preserve natural asymmetry.",
+    "ask": "Is the species distinctive in silhouette before decorative marks are added?"
+  },
+  "baking": {
+    "title": "Prepared food",
+    "terms": ["food", "baking", "bread", "sandwich", "burger", "pizza", "ice cream", "donut", "cake", "pastry", "dessert", "birthday cake", "scoop"],
+    "peers": {"birthday.cake": "layer contact", "popcorn": "repeating lobes", "donut": "opening and icing"},
+    "compare": "Separate crust, topping and filling by depth. Compare layer thickness, overhang, outer lobes and interruption of seams. Preserve the food’s main mass.",
+    "ask": "Are the layers attached, and would removing the garnish change the food?"
+  },
+  "frames": {
+    "title": "Frames and containers",
+    "terms": ["round", "ring", "circle", "oval", "rectangle", "capsule", "square", "frame", "container", "inset", "nested"],
+    "peers": {"circle": "round overshoot", "square": "corner profile", "rectangle": "aspect and rails", "capsule": "end caps"},
+    "compare": "Use the actual opening and concentric offsets. Compare apparent size beside a circle and a square. Keep an uneven opening optically balanced independently of its bounding box.",
+    "ask": "Are nested contours truly concentric at the corners, and is the interior centered in its opening?"
+  },
+  "solids": {
+    "title": "Three-dimensional solids",
+    "terms": ["sphere", "cylinder", "cone", "box", "cube", "pyramid", "prism", "3d", "solid"],
+    "peers": {"cube": "edge visibility", "cylinder": "rim and base", "cone": "side taper"},
+    "compare": "Choose a projection. Set the vanishing directions or keep parallel axes consistent. Use the same apparent tilt on related ellipses.",
+    "ask": "Do the same surfaces read in front in both cuts? Are all visible corners geometrically possible?"
+  },
+  "music": {
+    "title": "Musical instruments",
+    "terms": ["instrument", "musical instrument", "guitar", "violin", "drum", "microphone", "piano", "keyboard instrument"],
+    "peers": {"guitars": "neck and body", "pianokeys": "repeated keys", "mic": "grille and mount"},
+    "compare": "Find the silhouette of the sound-producing part. Keep string, key or grille counts sparse but structured. Align strings or the shaft through the relevant attachment.",
+    "ask": "Could the object be played or held as drawn?"
+  },
+  "fingerposes": {
+    "title": "Gesture with extended and curled fingers",
+    "terms": ["hand sign", "hand gesture", "finger sign", "peace sign", "shaka", "hang loose", "call me", "sign of the horns", "horns sign", "hand shaka", "shaka sign", "shaka gesture", "crossed fingers", "rock on", "pointing hand", "splayed fingers", "spread fingers", "folded fingers", "curled fingers", "little finger", "index finger", "extended finger", "hand pointing", "pointing finger", "finger pointing", "hand point", "pointing", "pointing a finger", "finger extended", "pointed finger"],
+    "peers": {"hand.raised": "palm taper and finger rhythm", "hand.point.up": "folded digits", "hand.raised.fingers.spread": "angle of extended fingers"},
+    "compare": "Start from the palm in the matching view. Compare the contact line of the knuckles, the spaces at their roots and the direction of each joint before changing the pose. A bent finger shortens in projection. Check the web, heel and side taper as well as the open fingertips.",
+    "ask": "Do the moving digits plausibly fold into this palm? Do the gaps, base and supporting mass survive when the outline strokes become openings?",
+    "views": {
+      "Pointing": {
+        "terms": ["index finger", "pointing", "point", "pointing hand", "pointing finger", "pointing a finger", "finger extended"],
+        "peers": {"hand.point.up": "step from shaft to knuckles", "hand.point.left": "horizontal projection", "hand.point.up.left": "diagonal web"},
+        "compare": "Carry one long edge from the active finger into the palm. Step down the folded knuckles on the opposite side, with a deeper cut beside the extended finger.",
+        "ask": "Is there one leading digit, with the remaining fingertips visibly folded?"
+      },
+      "Horizontal point": {
+        "terms": ["point left", "point right", "pointing left", "pointing right", "to the left", "to the right"],
+        "peers": {"hand.point.left": "leading digit and thumb angle", "hand.point.right": "opposite thumb web", "hand.point.up.left": "transition into a diagonal", "hand.pinch": "sideways thumb opening"},
+        "compare": "Extend the long edge of the leading finger into the palm. Step the three folded fingers back toward the heel. Keep the thumb at a separate angle.",
+        "ask": "Do the fingertip, wrist and three short folds agree on the pointing direction?",
+        "local": ["hand.point.up.left"]
+      },
+      "Downward point": {
+        "terms": ["point down", "pointing down", "pointing downward", "downwards", "pointed down", "pointed downward", "pointed downwards"],
+        "peers": {"hand.point.down": "knuckle step and long edge", "hand.point.left": "projection and curl depth", "hand.point.up.left": "joint at a diagonal", "hand.point.up": "opposing direction"},
+        "compare": "Set the widest part of the palm above the folded fingers. Lead one edge into the downward stroke and preserve the thumb angle.",
+        "ask": "Is the long finger projecting down from a supported knuckle?",
+        "local": ["hand.point.up"]
+      }
+    },
+    "cues": [["finger", "folded curled", "extended raised"]]
+  },
+  "fiber": {
+    "title": "Wound fibers and cords",
+    "terms": ["yarn", "wool", "ball of yarn", "yarn ball", "twine", "skein", "thread ball", "rolled rope", "coil of string", "knitting", "spool", "ball of wool", "wool ball", "knitted wool", "skein of yarn", "skein of wool", "coil", "rope", "lanyard", "braid", "string", "knitting yarn", "winding", "woven lanyard", "braided cord", "cord", "coiled cord", "rope coil", "twisted rope", "braided rope", "coil of rope", "knotted string", "rope knot", "thread", "twisted cord"],
+    "peers": {"spool": "turn spacing and loose end", "spiral": "continuous curved winding", "paperclip": "parallel returns", "ribbon": "overlap order"},
+    "compare": "Lay in a continuous strand and its exit before drawing a perimeter. Follow each hidden run through a crossing. Use the thread spacing on a spool without borrowing its straight sides. On a ball, change the sweep between bundles so the surface reads as winding rather than sewn panels.",
+    "ask": "Can you follow the strand through the crossings and see how the outer turn becomes the free end?",
+    "local": ["paperclip", "ribbon"],
+    "cues": [["wound woven winding", "strand thread cord", "ball sphere bundle"]],
+    "views": {
+      "Round bundle": {
+        "terms": ["ball of yarn", "ball of wool", "yarn ball", "wool ball", "wound ball"],
+        "peers": {"spiral": "arc spacing as a strand turns", "spool": "thread pitch and loose end", "ribbon": "overlap order"},
+        "compare": "Establish intersecting bundles first. Continue each hidden run on the far side and let one turn become the loose end. Borrow spacing from the examples without copying their outlines.",
+        "ask": "Hide the loose end. Do the crossings still look like strands wrapping around one another?",
+        "local": ["ribbon"]
+      }
+    }
+  },
+  "hoofed": {
+    "title": "Hoofed animals",
+    "terms": ["cow", "cattle", "bull", "ox", "calf", "goat", "deer", "sheep", "pony", "donkey", "gazelle", "elk", "horse", "hoofed animal", "dromedary", "camel", "alpaca", "llama", "zebra", "antelope", "bison", "buffalo", "ram", "lamb", "moose", "reindeer", "giraffe", "rhino", "hippo"],
+    "peers": {"horse": "haunch and stance", "dog": "leg insertion and belly opening", "cat": "head to shoulder transition", "elephant": "body mass"},
+    "compare": "Use the nearest side view for stance and the nearest build for body mass. Set the shoulder, hip, feet, head length and muzzle together. Preserve the negative space between near and far legs before adding markings.",
+    "ask": "Would the animal be identifiable without its surface markings? Can each leg plausibly carry the body?",
+    "local": ["elephant"],
+    "views_from": "quadrupeds"
+  },
+  "amphibians": {
+    "title": "Crouching and hopping animals",
+    "terms": ["frog", "toad", "amphibian", "crouching animal", "hopping animal", "salamander", "tree frog", "bullfrog"],
+    "peers": {"tortoise": "low stance", "lizard": "feet and leg folds", "hare": "bent hind leg"},
+    "compare": "Compare the low stance of a tortoise, the feet of a lizard and the folded leg of a hare. Use the lizard only for local detail when the views differ. Place the rear knee, heel and toe before closing the body outline.",
+    "ask": "Do the hip and folded leg describe a crouch? Are the head and foot shapes characteristic of this animal?",
+    "cues": [["hind rear", "folded bent tucked crouch crouched", "toe webbed splayed"], ["webbed", "toe foot", "crouching crouched jumping"]],
+    "local": ["lizard"]
+  },
+  "blooms": {
+    "title": "Layered blooms",
+    "terms": ["rose", "rosebud", "peony", "dahlia", "lotus", "layered flower", "layered bloom", "flower bud", "camellia"],
+    "peers": {"camera.macro": "bloom mass above the stem", "rose": "overlap at the petal rims", "leaf": "stem contact", "laurel.leading": "curved plant rhythm"},
+    "compare": "Compare the outer mass separately from the folds. Give the requested flower its own rim, one front petal and a clear overlap. Choose the stem angle before joining the leaf.",
+    "ask": "Does the bloom keep its layered structure in Black without turning into a swirl or a cluster of dots?",
+    "cues": [["petal", "folded layered spiral overlapping whorl curled"]],
+    "local": ["laurel.leading"]
+  },
+  "headgear": {
+    "title": "Headgear",
+    "terms": ["helmet", "helmet football", "football helmet", "hard hat", "cycling helmet", "baseball cap", "bucket hat", "cap", "hat"],
+    "peers": {"helmet": "shell and opening", "helmet.baseball": "brim and ear guard", "hat.cowboy": "brim and crown", "person.bust": "relative head scale"},
+    "compare": "Choose the view from the opening, then compare the crown, rim, brim and straps. Preserve the space for a head and any visible face opening.",
+    "ask": "Would a head fit? Does the front of the shell point in the same direction as the brim?",
+    "local": ["person.bust"]
+  },
+  "blades": {
+    "title": "Cutting tools",
+    "terms": ["hand saw", "handsaw", "saw", "wood saw", "knife", "blade", "cutting tool", "shears", "scissors"],
+    "peers": {"scissors": "pivot and blade alignment", "hammer": "handle length", "ruler": "regular edge divisions"},
+    "compare": "Set the cutting edge and the axis of the hand grip. Reduce a long run of teeth to an even rhythm and keep a useful opening for the fingers.",
+    "ask": "Can the handle transfer force to the working edge? Are the teeth readable without a heavy black band?"
+  },
+  "riders": {
+    "title": "Mounted figures",
+    "terms": ["riding a horse", "horse rider", "horseback", "horse riding", "equestrian", "cycling figure", "riding a bicycle", "riding a bike", "cyclist", "on a bicycle", "on a bike", "riding a motorcycle", "on horseback", "mounted rider", "bicycle rider", "cycling person", "riding a scooter", "person cycling", "cycling", "bicyclist", "biking", "bike rider", "bicycling", "pedaling", "on a motorcycle", "outdoor cycle", "indoor cycle", "hand cycling", "equestrian sports", "stationary bike"],
+    "peers": {"figure.equestrian.sports": "seat and rein contact", "figure.outdoor.cycle": "lean and limb contact", "figure.stand": "head and limb proportions"},
+    "compare": "Locate the seat, hands, feet and center of gravity. Show where the supporting structure meets the rider. Keep the near and far limbs distinct.",
+    "ask": "Is the rider seated on the mount and reaching the controls in the right plane?",
+    "views": {
+      "Cycling": {
+        "terms": ["bicycle", "bike", "cycling", "cyclist", "cycle", "biking", "bicyclist", "bicycling", "pedaling"],
+        "peers": {"figure.outdoor.cycle": "hip above wheelbase", "figure.indoor.cycle": "arm and handle clearance", "bicycle": "wheel spacing", "figure.hand.cycling": "relation of body to wheels"},
+        "compare": "Draw a triangle from hip to grip to pedal. Keep the reach across the frame and the opening around the bent leg. A rider may suggest the bicycle with very few frame marks.",
+        "ask": "Does the lean connect the seat to the hands and pedals?",
+        "local": ["bicycle"]
+      }
+    }
+  },
+  "playingcards": {
+    "title": "Playing cards",
+    "terms": ["playing card", "playingcard", "playingcard heart", "suit heart", "card suit", "suit spade", "suit diamond", "suit club"],
+    "peers": {"rectangle.portrait": "card outline", "suit.heart": "cleft and point", "suit.club": "lobes and stem", "suit.spade": "suit profile"},
+    "compare": "Place the suit at the optical center of the card. Compare its edge rhythm and counter with the printed suit shape. Use the same bearings for companion cards.",
+    "ask": "Does the inset retain its suit shape and sit comfortably inside the card?"
+  }
+}

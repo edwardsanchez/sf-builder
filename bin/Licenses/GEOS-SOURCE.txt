@@ -1,0 +1,5 @@
+This tool includes GEOS 3.14.1 as an unmodified shared library, under the
+GNU Lesser General Public License 2.1 in shapely-LICENSE_GEOS.
+
+Source: https://download.osgeo.org/geos/geos-3.14.1.tar.bz2
+Project: https://libgeos.org

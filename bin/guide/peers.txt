@@ -1,0 +1,20 @@
+# Named peer sets for comparing references. One line per set, outline/base names unless explicitly marked.
+frames square rectangle squareshape app circle oval capsule capsule.portrait
+facets triangle righttriangle diamond rhombus pentagon hexagon octagon shield seal star
+gestures plus minus xmark checkmark arrow.right arrow.clockwise chevron.right play arrowtriangle.right magnifyingglass line.diagonal
+animals ant ladybug hare tortoise bird fish cat dog lizard teddybear
+nature leaf tree carrot pawprint fossil.shell microbe heart drop flame mountain.2
+food popcorn birthday.cake mug cup.and.saucer frying.pan takeoutbag.and.cup.and.straw fork.knife
+vessels waterbottle flask wineglass cylinder hourglass trophy lamp.table lightbulb
+weather cloud cloud.sun cloud.sun.rain sun.max moon moon.stars snowflake rainbow umbrella wind
+home house house.lodge sofa chair bed.double door.garage.closed lamp.desk fan.desk shower bathtub toilet
+appliances oven stove microwave refrigerator cooktop dishwasher washer dryer heater.vertical humidifier
+vehicles car car.side car.rear suv.side truck.box bus tram ferry airplane bicycle moped motorcycle
+commerce cart basket bag storefront creditcard gift shippingbox tag ticket banknote
+tools pencil paintbrush paintpalette scissors hammer screwdriver key lock gearshape ruler paperclip
+people person person.2 person.3 figure.stand figure.walk figure.run figure.hiking figure.dance figure.skating
+paper document newspaper envelope envelope.open folder archivebox tray calendar book bookmark clipboard
+devices camera headphones gamecontroller printer keyboard phone tv radio speaker cable.connector
+leisure balloon tent flag medal tennisball soccerball baseball umbrella.percent beach.umbrella
+composites square.on.square square.fill.on.square.fill square.stack.fill person.2.fill folder.badge.gearshape hourglass.and.lock bell.slash cloud.sun.fill macpro.gen2.fill
+details heart.circle.fill heart.text.square.fill person.crop.square.filled.and.at.rectangle ladybug.fill tortoise.fill mic.slash.circle.fill wifi

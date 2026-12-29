@@ -1,0 +1,79 @@
+{
+  "book.and.pencil": {
+    "right": "Keeps the advance and 200 bearings of Apple's shipped `book`, as `book.and.wrench` does. The pencil overhangs like a badge (recipe `badge = \"pencil\"`)."
+  },
+  "book.and.pencil.fill": {
+    "right": "Keeps the advance and 200 bearings of Apple's shipped `book.fill`, as `book.and.wrench.fill` does. The pencil overhangs like a badge (recipe `badge = \"pencil\"`)."
+  },
+  "branch": {
+    "left": "The two stacked terminals share a vertical rail. Keep the original 201.4-unit bearing across all three weights, even when Black measures as a single round edge."
+  },
+  "emoji.face.sweat": {
+    "right": "Keep the round face's 140-unit spacing. In Black the rounded drop reaches 7.5 units past the temple and the two curves together register as a flat side."
+  },
+  "emoji.face.sweat.inverse": {
+    "right": "Keep the same 140-unit spacing as the outline. The drop extends 8 units beyond the disc in Black, with no flat wall to space against."
+  },
+  "head.profile": {
+    "right": "Keeps the 200-unit bearing Apple gives this same head in `brain.head.profile`, although the back of the skull is round."
+  },
+  "head.profile.fill": {
+    "right": "Keeps the 200-unit bearing Apple gives this same head in `brain.head.profile.fill`, although the back of the skull is round."
+  },
+  "iphone.empty": {
+    "left": "Same bearing as Apple's shipped `iphone` at every weight. This clean face stands in for `iphone` in live composites, so it keeps that frame.",
+    "right": "Same bearing as Apple's shipped `iphone` at every weight. This clean face stands in for `iphone` in live composites, so it keeps that frame."
+  },
+  "line.cap.butt": {
+    "right": "The stroke extends under a rectangular crop for a sharp right edge. The visible cut keeps a 200-unit margin in all three masters."
+  },
+  "line.cap.butt.fill": {
+    "right": "The stroke extends under a rectangular crop for a sharp right edge. The visible cut keeps a 200-unit margin in all three masters."
+  },
+  "line.cap.round": {
+    "right": "The stroke extends under a rectangular crop for a sharp right edge. The visible cut keeps a 200-unit margin in all three masters."
+  },
+  "line.cap.round.fill": {
+    "right": "The stroke extends under a rectangular crop for a sharp right edge. The visible cut keeps a 200-unit margin in all three masters."
+  },
+  "line.cap.square": {
+    "right": "The stroke extends under a rectangular crop for a sharp right edge. The visible cut keeps a 200-unit margin in all three masters."
+  },
+  "line.cap.square.fill": {
+    "right": "The stroke extends under a rectangular crop for a sharp right edge. The visible cut keeps a 200-unit margin in all three masters."
+  },
+  "pencil.and.ruler.thick": {
+    "left": "Keeps the 200 bearing of Apple's `wrench.and.screwdriver`. In Ultralight the pencil's point and the ruler's round end reach the left edge together, so the two read as one round side."
+  },
+  "pencil.and.ruler.thick.fill": {
+    "left": "Keeps the 200 bearing of Apple's `wrench.and.screwdriver`. In Ultralight the pencil's point and the ruler's round end reach the left edge together, so the two read as one round side."
+  },
+  "spool": {
+    "left": "The 300-unit left bearing centers the spool rims on the advance while the loose thread hangs outside the body.",
+    "right": "The loose thread overhangs the right rim by 290 units, leaving 10 units beyond its tip at every weight."
+  },
+  "spool.fill": {
+    "left": "The 300-unit left bearing centers the spool rims on the advance while the loose thread hangs outside the body.",
+    "right": "The loose thread overhangs the right rim by 290 units, leaving 10 units beyond its tip at every weight."
+  },
+  "squareshape.controlhandles": {
+    "left": "Same bearing as Apple's shipped `square.on.square.squareshape.controlhandles` at every weight, whose round handles are also the outermost ink.",
+    "right": "Same bearing as Apple's shipped `square.on.square.squareshape.controlhandles` at every weight, whose round handles are also the outermost ink."
+  },
+  "squareshape.controlhandles.fill": {
+    "left": "Same bearing as Apple's shipped `square.on.square.squareshape.controlhandles` at every weight, whose round handles are also the outermost ink.",
+    "right": "Same bearing as Apple's shipped `square.on.square.squareshape.controlhandles` at every weight, whose round handles are also the outermost ink."
+  },
+  "taxi": {
+    "left": "Keeps the 200 bearing of Apple's shipped `car`, whose front it carries unchanged. The shorter roof sign shifts the classification of the edge from flat to round.",
+    "right": "Keeps the 200 bearing of Apple's shipped `car`, whose front it carries unchanged. The shorter roof sign shifts the classification of the edge from flat to round."
+  },
+  "trash.empty": {
+    "left": "Maintains the 120-unit lid bearing inherited from Apple's `arrow.up.trash` layer.",
+    "right": "Maintains the 120-unit lid bearing inherited from Apple's `arrow.up.trash` layer."
+  },
+  "trash.empty.fill": {
+    "left": "Maintains the 120-unit lid bearing inherited from Apple's `arrow.up.trash.fill` layer.",
+    "right": "Maintains the 120-unit lid bearing inherited from Apple's `arrow.up.trash.fill` layer."
+  }
+}

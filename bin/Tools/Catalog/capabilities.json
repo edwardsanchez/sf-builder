@@ -1,0 +1,1957 @@
+{
+  "renamed": {
+    "arrow.left.and.right.dashed": "arrow.trianglehead.left.and.right.dashed",
+    "arrow.up.and.down.dashed": "arrow.trianglehead.up.and.down.dashed",
+    "arrow.up.and.down.and.arrow.left.and.right.dashed": "arrow.trianglehead.up.and.down.and.arrow.trianglehead.left.and.right.dashed"
+  },
+  "letteredOutlines": {
+    "scalemass.kilograms": "kg",
+    "scalemass.pounds": "lb"
+  },
+  "containers": {
+    "drop": {"ultralight": [0.5, 0.599, 0.598, 0.458], "regular": [0.5, 0.587, 0.519, 0.403], "black": [0.5, 0.582, 0.456, 0.360]},
+    "blueprint": {"ultralight": [0.6662817551963048, 0.5764525993883792, 0.4665127020785219, 0.5712538226299694], "regular": [0.6595744680851063, 0.5724217844727694, 0.4237588652482269, 0.522595596755504], "black": [0.6475409836065574, 0.5673854447439353, 0.37131147540983606, 0.4280323450134771]},
+    "book.closed":     [0.56, 0.395, 0.335, 0.29],
+    "spiralbound.book": [0.548, 0.496, 0.315, 0.355],
+    "folder":          [0.50, 0.536, 0.543, 0.472],
+    "square":          [0.5, 0.5, 0.49, 0.505],
+    "circle":          [0.5, 0.5, 0.49, 0.505],
+    "capsule":         [0.5, 0.5, 0.53, 0.475],
+    "rectangle":       [0.5, 0.5, 0.515, 0.462],
+    "rectangle.stack": [0.5, 0.59, 0.511, 0.333],
+    "pentagon":        [0.5, 0.529, 0.447, 0.436],
+    "triangle":        [0.5, 0.612, 0.336, 0.296],
+    "shield":          [0.5, 0.461, 0.418, 0.406],
+    "circle.dotted":   [0.5, 0.5, 0.491, 0.515],
+    "rectangle.portrait": { "ultralight": [0.498, 0.498, 0.463, 0.53], "regular": [0.498, 0.498, 0.45, 0.52], "black": [0.498, 0.498, 0.39, 0.49] },
+    "capsule.portrait": { "ultralight": [0.498, 0.498, 0.458, 0.54], "regular": [0.498, 0.498, 0.443, 0.52], "black": [0.498, 0.498, 0.389, 0.446] },
+    "hexagon": { "ultralight": [0.5, 0.5, 0.494, 0.475], "regular": [0.5, 0.5, 0.477, 0.459], "black": [0.5, 0.5, 0.414, 0.398] },
+    "octagon": { "ultralight": [0.5, 0.5, 0.412, 0.448], "regular": [0.5, 0.5, 0.395, 0.437], "black": [0.5, 0.5, 0.343, 0.379] },
+    "diamond": { "ultralight": [0.5, 0.5, 0.38, 0.38], "regular": [0.5, 0.5, 0.377, 0.375], "black": [0.5, 0.5, 0.338, 0.335] },
+    "brain.top":       [0.5, 0.5, 0.45, 0.45],
+    "seal": { "ultralight": [0.5, 0.498, 0.345, 0.339], "regular": [0.5, 0.498, 0.335, 0.326], "black": [0.5, 0.498, 0.29, 0.284] },
+    "app": { "ultralight": [0.498, 0.5, 0.445, 0.48], "regular": [0.498, 0.5, 0.44, 0.475], "black": [0.498, 0.5, 0.4, 0.428] },
+    "app.dashed": { "ultralight": [0.498, 0.5, 0.455, 0.491], "regular": [0.498, 0.5, 0.44, 0.475], "black": [0.498, 0.5, 0.383, 0.41] },
+    "square.dashed": { "ultralight": [0.5, 0.5, 0.444, 0.479], "regular": [0.5, 0.5, 0.43, 0.462], "black": [0.5, 0.5, 0.374, 0.4] },
+    "rectangle.dashed": { "ultralight": [0.498, 0.5, 0.503, 0.511], "regular": [0.498, 0.5, 0.487, 0.492], "black": [0.498, 0.5, 0.428, 0.422] },
+    "circle.dashed": { "ultralight": [0.498, 0.498, 0.435, 0.435], "regular": [0.498, 0.498, 0.42, 0.42], "black": [0.498, 0.498, 0.364, 0.364] },
+    "square.stack": { "ultralight": [0.5, 0.55, 0.525, 0.427], "regular": [0.5, 0.572, 0.49, 0.391], "black": [0.5, 0.581, 0.43, 0.335] },
+    "square.on.square": { "ultralight": [0.592, 0.584, 0.386, 0.431], "regular": [0.592, 0.584, 0.38, 0.409], "black": [0.592, 0.584, 0.331, 0.353] },
+    "square.fill.on.square": { "ultralight": [0.592, 0.584, 0.386, 0.431], "regular": [0.592, 0.584, 0.38, 0.409], "black": [0.592, 0.584, 0.331, 0.353] },
+    "square.on.square.dashed": { "ultralight": [0.592, 0.584, 0.386, 0.431], "regular": [0.592, 0.584, 0.38, 0.409], "black": [0.592, 0.584, 0.331, 0.353] },
+    "square.on.circle": { "ultralight": [0.603, 0.605, 0.381, 0.398], "regular": [0.603, 0.605, 0.365, 0.387], "black": [0.603, 0.605, 0.317, 0.336] },
+    "rectangle.on.rectangle": { "ultralight": [0.583, 0.598, 0.413, 0.402], "regular": [0.583, 0.598, 0.4, 0.388], "black": [0.583, 0.598, 0.351, 0.332] },
+    "document": { "ultralight": [0.501, 0.654, 0.389, 0.355], "regular": [0.501, 0.654, 0.366, 0.343], "black": [0.501, 0.654, 0.302, 0.294] },
+    "clipboard": { "ultralight": [0.498, 0.575, 0.529, 0.526], "regular": [0.498, 0.575, 0.512, 0.507], "black": [0.498, 0.575, 0.45, 0.435] },
+    "calendar": { "ultralight": [0.5, 0.588, 0.43, 0.39], "regular": [0.5, 0.568, 0.465, 0.383], "black": [0.5, 0.558, 0.41, 0.352] },
+    "lanyardcard": { "ultralight": [0.5, 0.533, 0.455, 0.467], "regular": [0.5, 0.533, 0.44, 0.45], "black": [0.5, 0.533, 0.386, 0.386] },
+    "heart": { "ultralight": [0.5, 0.527, 0.29, 0.42], "regular": [0.5, 0.516, 0.28, 0.39], "black": [0.5, 0.508, 0.25, 0.33] },
+    "house": { "ultralight": [0.5, 0.603, 0.423, 0.48], "regular": [0.5, 0.6, 0.366, 0.433], "black": [0.5, 0.582, 0.307, 0.368] },
+    "building.columns": { "ultralight": [0.5, 0.512, 0.443, 0.395], "regular": [0.5, 0.492, 0.383, 0.403], "black": [0.5, 0.489, 0.345, 0.328] },
+    "bag": { "ultralight": [0.498, 0.574, 0.472, 0.445], "regular": [0.498, 0.574, 0.457, 0.429], "black": [0.498, 0.574, 0.401, 0.368] },
+    "case": { "ultralight": [0.498, 0.576, 0.541, 0.433], "regular": [0.498, 0.576, 0.524, 0.417], "black": [0.498, 0.576, 0.46, 0.358] },
+    "trash": { "ultralight": [0.5, 0.565, 0.41, 0.4], "regular": [0.5, 0.576, 0.41, 0.39], "black": [0.5, 0.585, 0.4, 0.38] },
+    "scalemass": { "ultralight": [0.5, 0.661, 0.46, 0.45], "regular": [0.5, 0.654, 0.418, 0.38], "black": [0.5, 0.615, 0.35, 0.268] },
+    "jar": { "ultralight": [0.5, 0.595, 0.55, 0.46], "regular": [0.5, 0.604, 0.5, 0.42], "black": [0.5, 0.613, 0.44, 0.37] },
+    "squareshape.controlhandles": { "ultralight": [0.502, 0.502, 0.429, 0.456], "regular": [0.5, 0.498, 0.42, 0.44], "black": [0.5, 0.498, 0.374, 0.39] },
+    "bin": { "ultralight": [0.5, 0.585, 0.32, 0.42], "regular": [0.5, 0.595, 0.33, 0.43], "black": [0.5, 0.6, 0.29, 0.38] },
+    "cloud": { "ultralight": [0.5, 0.555, 0.363, 0.378], "regular": [0.5, 0.55, 0.367, 0.375], "black": [0.5, 0.545, 0.283, 0.285] },
+    "bubble": { "ultralight": [0.499, 0.426, 0.472, 0.417], "regular": [0.499, 0.42, 0.475, 0.403], "black": [0.5, 0.421, 0.412, 0.345] },
+    "bubble.left": { "ultralight": [0.499, 0.427, 0.495, 0.425], "regular": [0.497, 0.42, 0.475, 0.398], "black": [0.5, 0.421, 0.403, 0.335] },
+    "bubble.right": { "ultralight": [0.502, 0.42, 0.491, 0.412], "regular": [0.502, 0.42, 0.475, 0.398], "black": [0.502, 0.42, 0.417, 0.341] },
+    "bubble.middle.bottom": { "ultralight": [0.498, 0.416, 0.491, 0.414], "regular": [0.498, 0.416, 0.475, 0.399], "black": [0.498, 0.416, 0.417, 0.342] },
+    "bubble.middle.top": { "ultralight": [0.498, 0.583, 0.491, 0.416], "regular": [0.498, 0.583, 0.475, 0.401], "black": [0.498, 0.583, 0.417, 0.344] },
+    "screen": { "ultralight": [0.5, 0.372, 0.53, 0.369], "regular": [0.5, 0.376, 0.515, 0.347], "black": [0.5, 0.383, 0.455, 0.309] },
+    "display": { "ultralight": [0.5, 0.425, 0.447, 0.355], "regular": [0.5, 0.425, 0.432, 0.343], "black": [0.5, 0.425, 0.38, 0.294] },
+    "desktopcomputer": { "ultralight": [0.5, 0.366, 0.501, 0.316], "regular": [0.5, 0.366, 0.485, 0.305], "black": [0.5, 0.366, 0.426, 0.261] },
+    "laptopcomputer": { "ultralight": [0.498, 0.482, 0.387, 0.425], "regular": [0.498, 0.482, 0.375, 0.41], "black": [0.498, 0.482, 0.329, 0.351] },
+    "iphone": { "ultralight": [0.5, 0.5, 0.315, 0.503], "regular": [0.5, 0.5, 0.305, 0.485], "black": [0.5, 0.5, 0.268, 0.416] },
+    "applewatch": { "ultralight": [0.499, 0.5, 0.393, 0.388], "regular": [0.498, 0.5, 0.367, 0.34], "black": [0.5, 0.5, 0.325, 0.305] },
+    "tv": { "ultralight": [0.498, 0.456, 0.618, 0.537], "regular": [0.498, 0.433, 0.613, 0.487], "black": [0.498, 0.426, 0.583, 0.42] },
+    "magnifyingglass": { "ultralight": [0.412, 0.405, 0.378, 0.391], "regular": [0.426, 0.419, 0.355, 0.368], "black": [0.442, 0.435, 0.303, 0.313] },
+    "viewfinder": { "ultralight": [0.498, 0.498, 0.473, 0.508], "regular": [0.498, 0.498, 0.458, 0.49], "black": [0.498, 0.498, 0.408, 0.435] },
+    "camera.metering.center.weighted": { "ultralight": [0.498, 0.5, 0.392, 0.399], "regular": [0.498, 0.5, 0.38, 0.385], "black": [0.498, 0.5, 0.333, 0.33] },
+    "gauge.open": { "ultralight": [0.498, 0.569, 0.468, 0.531], "regular": [0.498, 0.566, 0.442, 0.5], "black": [0.498, 0.563, 0.365, 0.411] },
+    "arrow.trianglehead.clockwise": { "ultralight": [0.5, 0.542, 0.46, 0.424], "regular": [0.5, 0.542, 0.45, 0.415], "black": [0.5, 0.536, 0.393, 0.366] },
+    "arrow.trianglehead.counterclockwise": { "ultralight": [0.5, 0.542, 0.46, 0.424], "regular": [0.5, 0.542, 0.45, 0.415], "black": [0.5, 0.536, 0.393, 0.366] },
+    "arrow.trianglehead.clockwise.rotate.90": { "ultralight": [0.499, 0.499, 0.453, 0.453], "regular": [0.499, 0.499, 0.438, 0.438], "black": [0.499, 0.499, 0.379, 0.379] },
+    "arrow.trianglehead.counterclockwise.rotate.90": { "ultralight": [0.501, 0.498, 0.412, 0.412], "regular": [0.503, 0.496, 0.417, 0.417], "black": [0.501, 0.498, 0.36, 0.36] },
+    "arrow.trianglehead.2.clockwise": { "ultralight": [0.496, 0.498, 0.464, 0.388], "regular": [0.496, 0.498, 0.446, 0.377], "black": [0.496, 0.498, 0.381, 0.332] },
+    "arrow.trianglehead.2.counterclockwise": { "ultralight": [0.504, 0.498, 0.464, 0.388], "regular": [0.504, 0.498, 0.446, 0.377], "black": [0.504, 0.498, 0.381, 0.332] },
+    "arrow.trianglehead.2.clockwise.rotate.90": { "ultralight": [0.498, 0.498, 0.466, 0.466], "regular": [0.498, 0.498, 0.45, 0.45], "black": [0.498, 0.498, 0.39, 0.391] },
+    "arrow.trianglehead.2.counterclockwise.rotate.90": { "ultralight": [0.502, 0.498, 0.466, 0.466], "regular": [0.502, 0.498, 0.45, 0.45], "black": [0.502, 0.498, 0.39, 0.391] },
+    "arrow.trianglehead.rectanglepath": { "ultralight": [0.5, 0.582, 0.555, 0.36], "regular": [0.5, 0.582, 0.538, 0.347], "black": [0.5, 0.582, 0.472, 0.298] }
+  },
+  "insetScales": {
+    "spiralbound.book": [0.49, 0.465, 0.41],
+    "heart":           [0.45, 0.415, 0.35],
+    "house":           [0.536, 0.474, 0.445],
+    "display":         [0.442, 0.422, 0.369],
+    "desktopcomputer": [0.447, 0.402, 0.36],
+    "laptopcomputer":  [0.442, 0.422, 0.346],
+    "iphone":          [0.378, 0.372, 0.346],
+    "applewatch":      [0.4, 0.423, 0.403],
+    "magnifyingglass": [0.426, 0.415, 0.368],
+    "case":            [0.46, 0.429, 0.351],
+    "clipboard":       [0.492, 0.503, 0.414],
+    "trash":           [0.471, 0.446, 0.437],
+    "bin":             [0.467, 0.455, 0.408]
+  },
+  "insetClearances": {
+    "house":           [0.095, 0.09, 0.0675],
+    "viewfinder":      [0.115, 0.1, 0.065],
+    "squareshape.controlhandles": [0.12, 0.1, 0.067]
+  },
+  "insetCenters": {
+    "arrow.trianglehead.clockwise": "ring",
+    "arrow.trianglehead.counterclockwise": "ring",
+    "arrow.trianglehead.clockwise.rotate.90": "ring",
+    "arrow.trianglehead.counterclockwise.rotate.90": "ring",
+    "arrow.trianglehead.2.clockwise": "ring",
+    "arrow.trianglehead.2.counterclockwise": "ring",
+    "arrow.trianglehead.2.clockwise.rotate.90": "ring",
+    "arrow.trianglehead.2.counterclockwise.rotate.90": "ring",
+    "circle.dotted": "ring",
+    "circle.dashed": "ring",
+    "gauge.open": "ring",
+    "arrow.trianglehead.rectanglepath": "rectangle",
+    "heart": "balanced",
+    "house": "body",
+    "scalemass": "body",
+    "jar": "lid",
+    "bin": "lid"
+  },
+  "containerFaces": {
+    "drop": "drop.empty",
+    "blueprint": "blueprint.empty",
+    "folder": "folder.empty",
+    "house": "house.empty",
+    "building.columns": "building.columns.empty",
+    "iphone": "iphone.empty",
+    "calendar": "calendar.empty",
+    "camera.metering.center.weighted": "camera.metering.empty",
+    "cloud": "cloud.empty",
+    "trash": "trash.empty",
+    "brain.top": "brain.top.empty"
+  },
+  "insetBrackets": ["viewfinder"],
+  "sampledAnchors": ["blueprint", "building.columns", "square.on.square", "square.fill.on.square", "square.on.square.dashed", "square.on.circle", "rectangle.on.rectangle", "document", "house", "heart", "cloud", "drop", "brain.top", "bubble", "bubble.left", "bubble.right", "applewatch", "magnifyingglass", "arrow.trianglehead.clockwise", "arrow.trianglehead.counterclockwise", "arrow.trianglehead.clockwise.rotate.90", "arrow.trianglehead.counterclockwise.rotate.90", "arrow.trianglehead.2.clockwise", "arrow.trianglehead.2.counterclockwise", "arrow.trianglehead.2.clockwise.rotate.90", "arrow.trianglehead.2.counterclockwise.rotate.90", "arrow.trianglehead.rectanglepath"],
+  "strokes": {
+    "book.closed": {
+      "advance": [1656, 1732, 1875], "topX": [605, 594, 591], "topY": [804, 771, 743],
+      "bottomY": [804, 771, 768]
+    },
+    "spiralbound.book": {
+      "advance": [1842, 1965, 2150], "topX": [701, 716, 751], "topY": [810, 792, 785],
+      "leadingX": [540, 526, 541]
+    },
+    "folder": {
+      "advance": [2114, 2193, 2276], "topX": [834, 825, 793], "topY": [513, 510, 497],
+      "leadingY": [659, 652, 648], "bottomY": [659, 652, 648]
+    },
+    "square": {
+      "advance": [1776, 1857, 1962], "topX": [665, 656, 636], "topY": [665, 656, 636]
+    },
+    "squareshape.controlhandles": {
+      "advance": [1940, 2089, 2202], "topX": [627, 654, 656], "topY": [627.5, 654.5, 656]
+    },
+    "circle": {
+      "advance": [1805, 1895, 2000], "topX": [523, 518, 504], "topY": [523, 518, 504]
+    },
+    "circle.dotted": {
+      "advance": [1795, 1892, 2002], "topX": [582, 594, 610], "topY": [423, 432, 443]
+    },
+    "capsule": {
+      "advance": [2201, 2312, 2422], "topX": [757, 754, 732], "topY": [500, 498, 483]
+    },
+    "rectangle": {
+      "advance": [2212, 2255, 2296], "topX": [883, 856, 803], "topY": [665, 656, 636]
+    },
+    "rectangle.portrait": {
+      "advance": [1656, 1732, 1872], "topX": [606, 594, 591], "topY": [804, 771, 743]
+    },
+    "rectangle.stack": {
+      "advance": [2030, 2042, 2128], "topX": [793, 750, 719], "topY": [490, 420, 376],
+      "bottomY": [696, 733, 768]
+    },
+    "pentagon": {
+      "advance": [2026, 2112, 2249], "topX": [664, 680, 661], "topY": [292, 299, 291],
+      "bottomX": [490, 499, 486], "bottomY": [721, 734, 715]
+    },
+    "triangle": {
+      "advance": [1928, 1970, 2045], "topX": [390, 383, 381], "topY": [164, 164, 117],
+      "bottomX": [721, 694, 655], "bottomY": [678, 652, 616]
+    },
+    "shield": {
+      "advance": [1616, 1722, 1828], "topX": [577, 583, 570], "topY": [479, 484, 473],
+      "bottomX": [422, 424, 414], "bottomY": [460, 462, 451]
+    },
+    "capsule.portrait": {
+      "advance": [1695, 1832, 1990], "topX": [486, 496, 504], "topY": [683, 675, 640]
+    },
+    "hexagon": {
+      "advance": [1859, 1998, 2136], "topX": [636, 633, 637], "topY": [455, 483, 480]
+    },
+    "octagon": {
+      "advance": [1907, 2033, 2188], "topX": [553, 539, 529], "topY": [477, 482, 521],
+      "bottomX": [545, 539, 547], "bottomY": [477, 482, 495]
+    },
+    "diamond": {
+      "advance": [2006, 2118, 2241], "topX": [441, 446, 434], "topY": [445, 454, 442]
+    },
+    "seal": {
+      "advance": [1978, 2077, 2128], "topX": [575, 576, 548], "topY": [595, 605, 576]
+    },
+    "app": {
+      "advance": [1758, 1864, 1942], "topX": [654, 658, 626], "topY": [658, 662, 630]
+    },
+    "app.dashed": {
+      "advance": [1758, 1864, 1942], "topX": [570, 585, 564], "topY": [550, 553, 540],
+      "bottomY": [534, 557, 522]
+    },
+    "square.dashed": {
+      "advance": [1776, 1857, 1962], "topX": [643, 630, 611], "topY": [595, 597, 579]
+    },
+    "rectangle.dashed": {
+      "advance": [2212, 2255, 2296], "topX": [858, 831, 783], "topY": [597, 590, 574]
+    },
+    "circle.dashed": {
+      "advance": [1805, 1895, 2000], "topX": [526, 522, 508], "topY": [530, 526, 512]
+    },
+    "square.stack": {
+      "advance": [1678, 1795, 1902], "topX": [617, 629, 609], "topY": [516, 475, 411],
+      "bottomY": [722, 792, 806]
+    },
+    "clipboard": {
+      "advance": [1656, 1732, 1856], "topX": [539, 528, 518], "topY": [667, 596, 599],
+      "bottomX": [579, 568, 562], "bottomY": [852, 866, 836]
+    },
+    "calendar": {
+      "advance": [1934, 1968, 2142], "topX": [746, 719, 725], "topY": [522, 542, 539],
+      "bottomY": [666, 659, 640]
+    },
+    "lanyardcard": {
+      "advance": [1556, 1632, 1772], "topX": [553, 549, 544], "topY": [806, 784, 749]
+    },
+    "bag": {
+      "advance": [1717, 1807, 1942], "topX": [570, 549, 544], "topY": [457, 432, 399],
+      "bottomX": [602, 605, 600], "bottomY": [658, 657, 677]
+    },
+    "case": {
+      "advance": [2111, 2237, 2444], "topX": [755, 787, 797], "topY": [409, 392, 381],
+      "bottomX": [799, 824, 859], "bottomY": [654, 626, 665]
+    },
+    "trash": {
+      "advance": [1706, 1768, 1924], "topX": [543, 548, 554], "topY": [542, 514, 493],
+      "bottomX": [445, 458, 461], "bottomY": [783, 770, 769]
+    },
+    "scalemass": {
+      "advance": [1877, 1966, 2112], "topX": [465, 470, 469], "topY": [219, 211, 211],
+      "bottomX": [697, 688, 682], "bottomY": [711, 715, 711]
+    },
+    "jar": {
+      "advance": [1710, 1840, 1980], "topX": [420, 455, 485], "topY": [685, 740, 800],
+      "bottomX": [632.5, 651, 672.5], "bottomY": [767.5, 796, 832.5]
+    },
+    "bin": {
+      "advance": [2264, 2283, 2504], "topX": [884, 845, 873], "topY": [646, 638, 624],
+      "bottomX": [520, 535, 545], "bottomY": [623, 623, 603]
+    },
+    "bubble.middle.bottom": {
+      "advance": [2055, 2143, 2176], "topX": [751, 757, 700], "topY": [650, 648, 644],
+      "bottomX": [698, 689, 628], "bottomY": [433, 395, 388]
+    },
+    "bubble.middle.top": {
+      "advance": [2055, 2143, 2176], "topX": [706, 689, 616], "topY": [433, 399, 400],
+      "bottomX": [743, 753, 684], "bottomY": [654, 648, 660]
+    },
+    "screen": {
+      "advance": [2212, 2255, 2296], "topX": [883, 856, 803], "topY": [902, 891, 884],
+      "bottomX": [883, 856, 803], "bottomY": [428, 421, 388]
+    },
+    "display": {
+      "advance": [2157, 2292, 2470], "topX": [849, 865, 881], "topY": [680, 678, 708],
+      "bottomX": [833, 810, 817], "bottomY": [447, 441, 451]
+    },
+    "desktopcomputer": {
+      "advance": [2157, 2292, 2470], "topX": [849, 865, 881], "topY": [680, 678, 708],
+      "bottomX": [833, 810, 817], "bottomY": [447, 441, 451]
+    },
+    "laptopcomputer": {
+      "advance": [2481, 2699, 2940], "topX": [793, 813, 834], "topY": [560, 581, 600],
+      "bottomY": [524, 557, 584]
+    },
+    "iphone": {
+      "advance": [1461, 1640, 1844], "topX": [410, 451, 519], "topY": [751, 783, 833]
+    },
+    "tv": {
+      "advance": [2219, 2390, 2520], "topX": [864, 907, 894], "topY": [635, 672, 725],
+      "bottomX": [844, 867, 841], "bottomY": [466, 437, 447]
+    },
+    "viewfinder": {
+      "advance": [1838, 1955, 2042], "topX": [650, 679, 653], "topY": [618, 618, 601],
+      "bottomX": [638, 654, 649], "bottomY": [626, 642, 605]
+    },
+    "camera.metering.center.weighted": {
+      "advance": [2212, 2255, 2296], "topX": [854, 831, 783], "topY": [601, 590, 574]
+    },
+    "gauge.open": {
+      "advance": [1953, 2041, 2172], "topX": [579, 575, 565], "topY": [466, 462, 448],
+      "bottomX": [650, 648, 646], "bottomY": [613, 611, 598]
+    }
+  },
+  "badgeSizes": {
+    "person":      { "regular": [555, 595, 650], "large": [722, 802, 879] },
+    "sparkle":     { "regular": [679, 729, 822], "large": [844, 916, 1008] },
+    "sparkles":    { "regular": [673, 729, 812], "large": [840, 916, 1008] },
+    "sparklePair": { "regular": [963, 1014, 1042], "large": [1204, 1268, 1302] },
+    "disc":        { "regular": [749, 807, 858], "large": [936, 1009, 1073] },
+    "dot":         { "regular": [475, 565, 533], "large": [594, 706, 666] },
+    "diagonal":    { "regular": [620, 676, 732], "large": [775, 845, 915] },
+    "lens":        { "regular": [605, 667, 724], "large": [756, 834, 905] },
+    "microphone":  { "regular": [586, 638, 696], "large": [733, 798, 870] },
+    "triangle":    { "regular": [836, 889, 943], "large": [1045, 1111, 1179] },
+    "wifi":        { "regular": [827, 920, 991], "large": [1034, 1150, 1239] },
+    "eye":         { "regular": [974, 1053, 965], "large": [1218, 1316, 1206] },
+    "location":    { "regular": [743, 830, 900], "large": [929, 1038, 1125] },
+    "waveform":    { "regular": [806, 860, 925], "large": [1008, 1075, 1156] },
+    "bolt":        { "regular": [1127, 1139, 995], "large": [1409, 1424, 1244] },
+    "key":         { "regular": [968, 966, 1045], "large": [1210, 1208, 1306] },
+    "lock":        { "regular": [788, 811, 872], "large": [985, 1014, 1090] },
+    "snowflake":   { "regular": [794, 855, 885], "large": [993, 1069, 1106] },
+    "airplane":    { "regular": [890, 926, 900], "large": [1113, 1158, 1125] },
+    "bell":        { "regular": [753, 819, 887], "large": [941, 1024, 1109] },
+    "puzzlepiece": { "regular": [944, 976, 977], "large": [1180, 1220, 1221] },
+    "seal":        { "regular": [773, 868, 894], "large": [966, 1085, 1118] },
+    "shield":      { "regular": [746, 824, 849], "large": [933, 1030, 1061] },
+    "moon":        { "regular": [757, 818, 880], "large": [946, 1023, 1100] },
+    "sun":         { "regular": [756, 844, 865], "large": [945, 1055, 1081] },
+    "book":        { "regular": [783, 850, 910], "large": [979, 1063, 1138] },
+    "camera":      { "regular": [802, 895, 904], "large": [1002, 1119, 1130] },
+    "video":       { "regular": [930, 959, 1056], "large": [1162, 1199, 1320] },
+    "bars":        { "regular": [984, 969, 951], "large": [1230, 1211, 1189] },
+    "card":        { "regular": [888, 935, 861], "large": [1110, 1169, 1076] },
+    "cloud":       { "regular": [991, 1057, 1071], "large": [1239, 1321, 1339] },
+    "brush":       { "regular": [907, 981, 1075], "large": [1134, 1226, 1344] },
+    "history":     { "regular": [836, 925, 990], "large": [1045, 1156, 1238] },
+    "cycle":       { "regular": [947, 984, 1088], "large": [1184, 1230, 1360] },
+    "move":        { "regular": [839, 913, 987], "large": [1049, 1141, 1234] },
+    "face":        { "regular": [704, 752, 787], "large": [880, 940, 984] },
+    "fingerprint": { "regular": [799, 856, 895], "large": [999, 1070, 1119] },
+    "radiowaves":  { "regular": [602, 663, 871], "large": [752, 829, 1089] }
+  },
+  "badgeCorners": {
+    "topLeading": ["at", "autostartstop", "bubble.left.and.heart.bubble.right",
+                   "car.top.radiowaves.rear.right", "car.window.left", "lasso", "pointer.arrow.click",
+                   "thermometer.and.liquid.waves", "truck.box", "text.bubble.badge.sparkles.rtl",
+                   "cart.badge.questionmark.ar", "text.bubble.badge.clock.rtl",
+                   "airplay.audio", "airplay.video", "apple.intelligence", "macmini.gen2",
+                   "text.line.2.summary"],
+    "topTrailing": ["arrow.down.circle", "batteryblock.stack", "bell", "car", "car.window.right",
+                    "cart", "character.textbox", "ellipsis.circle", "engine.combustion", "folder", "heart",
+                    "info.circle", "lightbulb.min", "megaphone", "nosign",
+                    "recordingtape", "repeat", "steeringwheel", "text.bubble", "thermometer.variable",
+                    "tray", "widget.extralarge", "widget.large", "widget.medium", "widget.small",
+                    "app.badge", "calendar.badge", "clock.badge", "envelope.badge", "gear.badge",
+                    "phone.badge.waveform", "photo.trianglebadge.exclamationmark",
+                    "rectangle.badge.sparkles", "appletv", "macmini", "macmini.gen3", "macpro.gen1",
+                    "macpro.gen3", "macpro.gen3.server", "macstudio", "message", "vision.pro",
+                    "tire", "fan.badge.arrow.up.and.down.and.arrow.left.and.right"],
+    "bottomLeading": ["bag", "document", "externaldrive", "gauge.with.dots.needle.bottom.50percent",
+                      "inset.filled.center.rectangle", "inset.filled.leadingthird.rectangle",
+                      "inset.filled.rightthird.rectangle", "interface.window", "lock.open",
+                      "person.crop.circle", "person.crop.rectangle", "phone", "rectangle",
+                      "rectangle.portrait", "rectangle.stack", "square", "waveform.path",
+                      "list.number.badge.ellipsis.rtl", "lock.trianglebadge.exclamationmark",
+                      "pencil.tip.crop.circle", "video",
+                      "car.window.left.badge.lock", "cube", "apps.iphone.duo.badge.paintbrush",
+                      "globe.badge.chevron.backward"],
+    "bottomTrailing": ["applewatch", "apps.ipad", "apps.iphone", "apps.iphone.duo", "arkit",
+                       "hifispeaker.and.homepod", "hifispeaker.and.homepod.mini", "homepod", "homepod.2",
+                       "homepod.and.homepod.mini", "homepod.mini", "homepod.mini.2", "ipad", "ipad.gen1",
+                       "ipad.gen1.landscape", "ipad.gen2", "ipad.gen2.landscape", "ipad.landscape", "iphone",
+                       "iphone.duo", "iphone.duo.rear.camera", "iphone.gen1", "iphone.gen2", "iphone.gen3",
+                       "macbook", "macbook.gen1", "macbook.gen2", "macpro.gen2", "message.badge.waveform",
+                       "alarm", "app", "arrow.down.app.dashed", "arrow.up.circle",
+                       "arrow.uturn.backward.circle", "arrow.uturn.left.circle",
+                       "arrowshape.turn.up.backward", "bed.double", "bolt", "book", "calendar",
+                       "camera", "chart.bar.xaxis.ascending", "checkmark.circle", "circle", "clock",
+                       "creditcard", "desktopcomputer", "display", "door.garage.closed",
+                       "door.garage.double.bay.closed", "door.garage.double.bay.open",
+                       "door.garage.open", "ear", "electronic.toll.collection.rectangle",
+                       "entry.lever.keypad", "envelope", "envelope.open", "eraser", "eye",
+                       "figure.walk.motion", "flag", "gear", "globe", "hand.draw",
+                       "hand.point.up.braille", "hifispeaker", "hifispeaker.2", "highlighter",
+                       "hourglass", "house", "inset.filled.leftthird.rectangle",
+                       "inset.filled.rectangle", "inset.filled.trailingthird.rectangle", "keyboard",
+                       "laptopcomputer", "link", "list.bullet", "list.dash", "list.number", "lock",
+                       "memories", "menubar.dock.rectangle", "microphone", "pano", "paperclip",
+                       "pedestrian.gate.closed", "pedestrian.gate.open", "person", "person.2",
+                       "person.text.rectangle", "photo", "rectangle.dashed", "rectangle.on.rectangle",
+                       "scissors", "shield.lefthalf.filled", "slider.horizontal.2.square",
+                       "square.and.arrow.down", "square.and.arrow.up", "square.grid.3x3.square",
+                       "square.on.square", "square.stack.3d.up", "sun.max", "tablecells",
+                       "text.pad.header", "text.page", "tv", "viewfinder",
+                       "water.waves.and.arrow.trianglehead.down", "waveform",
+                       "document.badge.arrow.down",
+                       "accessibility", "livephoto", "car.window.right.badge.lock", "steeringwheel.badge.lock", "wifi", "xmark.circle",
+                       "blood.pressure.cuff", "camera.viewfinder", "fan", "hand.raised",
+                       "network", "person.crop.square", "siri", "speaker", "timelapse"]
+  },
+  "badgeDefaults": {
+    "topLeading": ["text.bubble.rtl"],
+    "topTrailing": ["appletv", "car", "cart", "ipod", "macmini", "macpro.gen3",
+                    "rectangle.2.arrow.trianglehead.turn.down.right", "square.3.arrow.turn.down.right"],
+    "bottomLeading": ["document", "externaldrive", "list.number.rtl", "person.crop.circle", "phone"],
+    "bottomTrailing": ["applewatch", "bolt", "calendar", "camera", "circle", "clock", "desktopcomputer",
+                       "display", "envelope", "gear", "gearshape", "house", "ipad", "iphone", "ipod.shuffle.gen1",
+                       "ipod.shuffle.gen2", "ipod.shuffle.gen3", "ipod.shuffle.gen4", "ipod.touch", "laptopcomputer", "macbook", "microphone", "mic", "person", "photo",
+                       "rectangle.2.swap.bottomright.filled", "rectangle.portrait.space.left", "rectangle.portrait.space.right",
+                       "rectangle.space.bottom", "rectangle.space.top", "tv", "waveform"]
+  },
+  "badgeAnchors": {
+    "rectangle.dashed": {
+      "advance": [2212, 2255, 2296],
+      "bottomLeft": [[-874, -855, -805], [475, 472, 473]], "bottomRight": [[874, 855, 805], [475, 472, 473]]
+    },
+    "menubar.dock.rectangle": {
+      "advance": [2212, 2255, 2296],
+      "bottomLeft": [[-884, -856, -804], [475, 472, 473]], "bottomRight": [[884, 856, 804], [475, 472, 473]]
+    },
+    "inset.filled.rectangle": {
+      "advance": [2212, 2255, 2296],
+      "bottomLeft": [[-883, -856, -805], [475, 472, 473]], "bottomRight": [[883, 856, 805], [475, 472, 473]]
+    },
+    "rectangle.inset.filled": {
+      "advance": [2212, 2255, 2296],
+      "bottomLeft": [[-883, -856, -805], [475, 472, 473]], "bottomRight": [[883, 856, 805], [475, 472, 473]]
+    },
+    "microphone": {
+      "advance": [1464, 1627, 1960],
+      "bottomLeft": [[-468, -606, -585], [83, 101, 21]], "bottomRight": [[468, 606, 585], [83, 101, 21]]
+    },
+    "mic": {
+      "advance": [1464, 1627, 1960],
+      "bottomLeft": [[-468, -606, -585], [83, 101, 21]], "bottomRight": [[468, 606, 585], [83, 101, 21]]
+    },
+    "phone": { "advance": [1758, 1920, 2052], "bottomLeft": [[-469, -535, -602], [475, 569, 586]] },
+    "bolt": { "advance": [1494, 1554, 1718], "bottomRight": [[431, 538, 537], [473, 491, 583]] },
+    "appletv": {
+      "advance": [1878, 1984, 2062],
+      "topLeft": [[-714, -722, -686], [-526, -613, -618]], "topRight": [[714, 722, 686], [-526, -613, -618]]
+    },
+    "appletv.fill": {
+      "advance": [1878, 1984, 2062],
+      "topLeft": [[-714, -722, -686], [-526, -613, -618]], "topRight": [[714, 722, 686], [-526, -613, -618]]
+    },
+    "applewatch": {
+      "advance": [1427, 1643, 1820],
+      "bottomLeft": [[-429, -476, -510], [483, 609, 660]], "bottomRight": [[429, 476, 510], [483, 609, 660]]
+    },
+    "ipad": {
+      "advance": [1617, 1729, 1932],
+      "bottomLeft": [[-588, -594, -590], [572, 589, 613]], "bottomRight": [[588, 594, 590], [572, 589, 613]]
+    },
+    "ipad.gen1": {
+      "advance": [1617, 1729, 1932],
+      "bottomLeft": [[-588, -594, -590], [572, 589, 613]], "bottomRight": [[588, 594, 590], [572, 589, 613]]
+    },
+    "ipad.gen2": {
+      "advance": [1617, 1729, 1932],
+      "bottomLeft": [[-588, -594, -590], [572, 589, 613]], "bottomRight": [[588, 594, 590], [572, 589, 613]]
+    },
+    "ipad.homebutton": {
+      "advance": [1617, 1729, 1932],
+      "bottomLeft": [[-588, -594, -590], [572, 589, 613]], "bottomRight": [[588, 594, 590], [572, 589, 613]]
+    },
+    "ipad.landscape": {
+      "advance": [2212, 2255, 2380],
+      "bottomLeft": [[-788, -793, -756], [530, 496, 466]], "bottomRight": [[788, 793, 756], [530, 496, 466]]
+    },
+    "ipad.gen1.landscape": {
+      "advance": [2212, 2255, 2380],
+      "bottomLeft": [[-788, -793, -756], [530, 496, 458]], "bottomRight": [[788, 793, 756], [530, 496, 458]]
+    },
+    "ipad.gen2.landscape": {
+      "advance": [2212, 2255, 2380],
+      "bottomLeft": [[-788, -793, -756], [530, 496, 466]], "bottomRight": [[788, 793, 756], [530, 496, 466]]
+    },
+    "ipad.homebutton.landscape": {
+      "advance": [2212, 2255, 2380],
+      "bottomLeft": [[-788, -793, -756], [530, 496, 458]], "bottomRight": [[788, 793, 756], [530, 496, 458]]
+    },
+    "iphone": {
+      "advance": [1461, 1640, 1844],
+      "bottomLeft": [[-409, -449, -496], [508, 539, 613]], "bottomRight": [[409, 449, 496], [508, 539, 613]]
+    },
+    "iphone.duo": {
+      "advance": [1342, 1521, 1774],
+      "bottomLeft": [[-447, -488, -541], [471, 430, 562]], "bottomRight": [[447, 488, 541], [471, 430, 562]]
+    },
+    "iphone.duo.rear.camera": {
+      "advance": [1342, 1521, 1774],
+      "bottomLeft": [[-447, -488, -541], [471, 430, 562]], "bottomRight": [[447, 488, 541], [471, 430, 562]]
+    },
+    "iphone.gen1": {
+      "advance": [1461, 1640, 1844],
+      "bottomLeft": [[-409, -449, -496], [508, 539, 613]], "bottomRight": [[409, 449, 496], [508, 539, 613]]
+    },
+    "iphone.gen2": {
+      "advance": [1461, 1640, 1844],
+      "bottomLeft": [[-409, -449, -496], [508, 539, 613]], "bottomRight": [[409, 449, 496], [508, 539, 613]]
+    },
+    "iphone.gen3": {
+      "advance": [1461, 1640, 1844],
+      "bottomLeft": [[-409, -449, -496], [508, 539, 613]], "bottomRight": [[409, 449, 496], [508, 539, 613]]
+    },
+    "iphone.homebutton": {
+      "advance": [1461, 1640, 1844],
+      "bottomLeft": [[-409, -449, -496], [508, 539, 613]], "bottomRight": [[409, 449, 496], [508, 539, 613]]
+    },
+    "laptopcomputer": {
+      "advance": [2481, 2699, 2940],
+      "bottomLeft": [[-796, -809, -835], [283, 354, 423]], "bottomRight": [[796, 809, 835], [283, 354, 423]]
+    },
+    "macbook": {
+      "advance": [2481, 2699, 2940],
+      "bottomLeft": [[-796, -809, -835], [283, 354, 423]], "bottomRight": [[796, 809, 835], [283, 354, 423]]
+    },
+    "macbook.gen1": {
+      "advance": [2481, 2699, 2940],
+      "bottomLeft": [[-796, -808, -835], [282, 355, 423]], "bottomRight": [[796, 808, 835], [282, 355, 423]]
+    },
+    "macbook.gen2": {
+      "advance": [2481, 2699, 2940],
+      "bottomLeft": [[-796, -809, -835], [282, 355, 423]], "bottomRight": [[796, 809, 835], [282, 355, 423]]
+    },
+    "display": {
+      "advance": [2157, 2292, 2470],
+      "bottomLeft": [[-856, -874, -900], [481, 474, 468]], "bottomRight": [[856, 874, 900], [481, 474, 468]]
+    },
+    "desktopcomputer": {
+      "advance": [2157, 2292, 2470],
+      "bottomLeft": [[-858, -912, -995], [424, 466, 540]], "bottomRight": [[858, 912, 995], [424, 466, 540]]
+    },
+    "macmini": {
+      "advance": [2261, 2475, 2768],
+      "topLeft": [[-908, -965, -1039], [-319, -364, -376]], "topRight": [[908, 965, 1039], [-319, -364, -376]]
+    },
+    "macmini.fill": {
+      "advance": [2261, 2475, 2768],
+      "topLeft": [[-931, -1038, -1184], [-319, -364, -376]], "topRight": [[931, 1038, 1184], [-319, -364, -376]]
+    },
+    "macmini.gen2": {
+      "advance": [2247, 2581, 2800],
+      "topLeft": [[-901, -1019, -1055], [-278, -378, -428]], "topRight": [[901, 1019, 1055], [-278, -378, -428]]
+    },
+    "macmini.gen2.fill": {
+      "advance": [2247, 2581, 2800],
+      "topLeft": [[-924, -1091, -1200], [-278, -378, -328]], "topRight": [[924, 1091, 1200], [-278, -378, -328]]
+    },
+    "macmini.gen3": {
+      "advance": [2261, 2475, 2768],
+      "topLeft": [[-908, -964, -1038], [-318, -361, -376]], "topRight": [[908, 964, 1038], [-318, -361, -376]]
+    },
+    "macmini.gen3.fill": {
+      "advance": [2261, 2475, 2768],
+      "topLeft": [[-931, -1037, -1184], [-262, -293, -391]], "topRight": [[931, 1037, 1184], [-262, -293, -391]]
+    },
+    "macpro.gen1": {
+      "advance": [1873, 2052, 2202],
+      "topLeft": [[-714, -754, -756], [-758, -778, -798]], "topRight": [[714, 754, 756], [-758, -778, -798]]
+    },
+    "macpro.gen1.fill": {
+      "advance": [1873, 2052, 2202],
+      "topLeft": [[-736, -826, -869], [-758, -778, -798]], "topRight": [[736, 826, 869], [-758, -778, -798]]
+    },
+    "macpro.gen2": {
+      "advance": [1461, 1556, 1678],
+      "bottomLeft": [[-508, -507, -497], [489, 540, 612]], "bottomRight": [[508, 507, 497], [489, 540, 612]]
+    },
+    "macpro.gen2.fill": {
+      "advance": [1461, 1556, 1678],
+      "bottomLeft": [[-530, -578, -639], [489, 540, 622]], "bottomRight": [[530, 578, 639], [489, 540, 622]]
+    },
+    "macpro.gen3": {
+      "advance": [1873, 2052, 2162],
+      "topLeft": [[-714, -754, -736], [-672, -766, -801]], "topRight": [[714, 754, 736], [-672, -766, -801]]
+    },
+    "macpro.gen3.fill": {
+      "advance": [1873, 2052, 2162],
+      "topLeft": [[-736, -826, -881], [-672, -766, -801]], "topRight": [[736, 826, 881], [-672, -766, -801]]
+    },
+    "macpro.gen3.server": {
+      "advance": [2398, 2392, 2512],
+      "topLeft": [[-976, -924, -911], [-463, -512, -520]], "topRight": [[976, 924, 911], [-463, -512, -520]]
+    },
+    "macstudio": {
+      "advance": [2254, 2333, 2496],
+      "topLeft": [[-905, -895, -903], [-356, -446, -501]], "topRight": [[905, 895, 903], [-356, -446, -501]]
+    },
+    "macstudio.fill": {
+      "advance": [2254, 2333, 2496],
+      "topLeft": [[-927, -967, -1048], [-356, -446, -501]], "topRight": [[927, 967, 1048], [-356, -446, -501]]
+    },
+    "vision.pro": {
+      "advance": [2483, 2652, 3044],
+      "topLeft": [[-801, -895, -1017], [-384, -389, -503]], "topRight": [[801, 895, 1017], [-384, -389, -503]]
+    },
+    "vision.pro.fill": {
+      "advance": [2483, 2652, 3044],
+      "topLeft": [[-801, -895, -1017], [-384, -389, -503]], "topRight": [[801, 895, 1017], [-384, -389, -503]]
+    },
+    "homepod": {
+      "advance": [1587, 1677, 1852],
+      "bottomLeft": [[-571, -566, -584], [479, 511, 494]], "bottomRight": [[571, 566, 584], [479, 511, 494]]
+    },
+    "homepod.fill": {
+      "advance": [1587, 1677, 1852],
+      "bottomLeft": [[-594, -638, -726], [479, 511, 494]], "bottomRight": [[594, 638, 726], [479, 511, 494]]
+    },
+    "homepod.2": {
+      "advance": [2081, 2328, 2554],
+      "bottomLeft": [[-818, -892, -935], [601, 612, 564]], "bottomRight": [[818, 892, 935], [601, 612, 564]]
+    },
+    "homepod.2.fill": {
+      "advance": [2080, 2328, 2554],
+      "bottomLeft": [[-840, -964, -1077], [601, 612, 564]], "bottomRight": [[840, 964, 1077], [601, 612, 564]]
+    },
+    "homepod.mini": {
+      "advance": [1905, 1951, 2172],
+      "bottomLeft": [[-668, -671, -720], [402, 411, 412]], "bottomRight": [[668, 671, 720], [402, 411, 412]]
+    },
+    "homepod.mini.fill": {
+      "advance": [1905, 1951, 2172],
+      "bottomLeft": [[-668, -671, -720], [402, 411, 412]], "bottomRight": [[668, 671, 720], [402, 411, 412]]
+    },
+    "homepod.mini.2": {
+      "advance": [2331, 2474, 2706],
+      "bottomLeft": [[-879, -884, -983], [535, 571, 584]], "bottomRight": [[879, 884, 983], [535, 571, 584]]
+    },
+    "homepod.mini.2.fill": {
+      "advance": [2331, 2474, 2702],
+      "bottomLeft": [[-882, -932, -985], [534, 558, 584]], "bottomRight": [[882, 932, 985], [534, 558, 584]]
+    },
+    "homepod.and.homepod.mini": {
+      "advance": [2324, 2485, 2712],
+      "bottomLeft": [[-882, -888, -994], [610, 650, 684]], "bottomRight": [[882, 888, 994], [610, 650, 684]]
+    },
+    "homepod.and.homepod.mini.fill": {
+      "advance": [2324, 2473, 2700],
+      "bottomLeft": [[-882, -894, -1000], [610, 650, 684]], "bottomRight": [[882, 894, 1000], [610, 650, 684]]
+    },
+    "hifispeaker.and.homepod": {
+      "advance": [2150, 2331, 2554],
+      "bottomLeft": [[-852, -894, -935], [601, 612, 564]], "bottomRight": [[852, 894, 935], [601, 612, 564]]
+    },
+    "hifispeaker.and.homepod.mini": {
+      "advance": [2324, 2485, 2712],
+      "bottomLeft": [[-882, -888, -994], [588, 588, 631]], "bottomRight": [[882, 888, 994], [588, 588, 631]]
+    },
+    "iphone.landscape": {
+      "advance": [1932, 2088, 2388],
+      "bottomLeft": [[-648, -710, -760], [271, 285, 354]], "bottomRight": [[648, 710, 760], [271, 285, 354]]
+    },
+    "iphone.gen1.landscape": {
+      "advance": [1931, 2089, 2388],
+      "bottomLeft": [[-648, -710, -760], [271, 286, 359]], "bottomRight": [[648, 710, 760], [271, 286, 359]]
+    },
+    "iphone.gen2.landscape": {
+      "advance": [1932, 2089, 2388],
+      "bottomLeft": [[-648, -710, -760], [271, 285, 354]], "bottomRight": [[648, 710, 760], [271, 285, 354]]
+    },
+    "iphone.gen3.landscape": {
+      "advance": [1932, 2088, 2388],
+      "bottomLeft": [[-648, -710, -760], [271, 285, 354]], "bottomRight": [[648, 710, 760], [271, 285, 354]]
+    },
+    "iphone.homebutton.landscape": {
+      "advance": [1931, 2089, 2388],
+      "bottomLeft": [[-648, -710, -760], [271, 286, 359]], "bottomRight": [[648, 710, 760], [271, 286, 359]]
+    },
+    "ipod.touch.landscape": {
+      "advance": [1931, 2089, 2388],
+      "bottomLeft": [[-648, -710, -760], [271, 286, 356]], "bottomRight": [[648, 710, 760], [271, 286, 356]]
+    },
+    "iphone.rear.camera": {
+      "advance": [1461, 1640, 1844],
+      "bottomLeft": [[-409, -449, -496], [508, 539, 613]], "bottomRight": [[409, 449, 496], [508, 539, 613]]
+    },
+    "ipod.touch": {
+      "advance": [1461, 1640, 1844],
+      "bottomLeft": [[-409, -449, -496], [508, 540, 613]], "bottomRight": [[409, 449, 496], [508, 540, 613]]
+    },
+    "ipod": {
+      "advance": [1340, 1483, 1711],
+      "topLeft": [[-449, -470, -479], [-466, -489, -525]], "topRight": [[449, 470, 479], [-466, -489, -525]]
+    },
+    "ipad.rear.camera": {
+      "advance": [1617, 1729, 1932],
+      "bottomLeft": [[-588, -594, -590], [572, 589, 613]], "bottomRight": [[588, 594, 590], [572, 589, 613]]
+    },
+    "ipod.shuffle.gen1": {
+      "advance": [1115, 1262, 1544],
+      "bottomLeft": [[-336, -360, -396], [508, 540, 613]], "bottomRight": [[336, 360, 396], [508, 540, 613]]
+    },
+    "ipod.shuffle.gen3": {
+      "advance": [1115, 1262, 1544],
+      "bottomLeft": [[-336, -360, -396], [508, 540, 613]], "bottomRight": [[336, 360, 396], [508, 540, 613]]
+    },
+    "wifi": {
+      "advance": [2012, 2131, 2138],
+      "bottomLeft": [[-637, -683, -761], [349, 373, 406]], "bottomRight": [[637, 683, 761], [349, 373, 406]]
+    },
+    "airplane": {
+      "advance": [1809, 1998, 2270],
+      "bottomRight": [[892, 966, 999], [540, 611, 650]]
+    },
+    "airplane.path.dotted": {
+      "advance": [2492, 2776, 3086],
+      "bottomRight": [[1008, 1132, 1298], [530, 624, 652]]
+    },
+    "airplaneseat": {
+      "advance": [1600, 1872, 1986],
+      "bottomRight": [[936, 1097, 1179], [596, 705, 774]]
+    },
+    "airpod.gen3.left": {
+      "advance": [1189, 1277, 1379],
+      "bottomRight": [[398, 459, 511], [306, 340, 386]]
+    },
+    "airpod.gen3.right": {
+      "advance": [1189, 1277, 1379],
+      "bottomRight": [[716, 802, 858], [570, 643, 708]]
+    },
+    "airpod.left": {
+      "advance": [1006, 1100, 1227],
+      "bottomRight": [[287, 337, 405], [720, 799, 911]]
+    },
+    "airpod.right": {
+      "advance": [1006, 1100, 1227],
+      "bottomRight": [[268, 317, 340], [908, 1001, 1169]]
+    },
+    "airpods.gen4.left": {
+      "advance": [1157, 1240, 1322],
+      "bottomRight": [[494, 546, 597], [391, 441, 510]]
+    },
+    "airpods.gen4.right": {
+      "advance": [1157, 1240, 1322],
+      "bottomRight": [[643, 707, 769], [578, 643, 724]]
+    },
+    "airpods.max": {
+      "advance": [2017, 2036, 2175],
+      "bottomRight": [[959, 991, 1078], [808, 889, 941]]
+    },
+    "airpods.pro.gen1.left": {
+      "advance": [1309, 1436, 1537],
+      "bottomRight": [[447, 514, 557], [545, 661, 706]]
+    },
+    "airpods.pro.gen1.right": {
+      "advance": [1309, 1436, 1537],
+      "bottomRight": [[503, 575, 621], [920, 1045, 1157]]
+    },
+    "airpods.pro.left": {
+      "advance": [1164, 1315, 1429],
+      "bottomRight": [[492, 568, 643], [472, 552, 616]]
+    },
+    "airpods.pro.right": {
+      "advance": [1164, 1315, 1429],
+      "bottomRight": [[548, 628, 707], [734, 834, 917]]
+    },
+    "alternatingcurrent": {
+      "advance": [1948, 2087, 2239],
+      "bottomRight": [[842, 996, 1005], [563, 589, 727]]
+    },
+    "app.connected.to.app.below.fill": {
+      "advance": [1714, 1802, 1992],
+      "bottomRight": [[1034, 1124, 1235], [849, 921, 1034]]
+    },
+    "apple.logo": {
+      "advance": [1442, 1442, 1442],
+      "bottomRight": [[689, 693, 697], [992, 1009, 1025]]
+    },
+    "applepencil": {
+      "advance": [1619, 1625, 1929],
+      "bottomRight": [[455, 503, 591], [222, 304, 334]]
+    },
+    "applepencil.and.scribble": {
+      "advance": [2081, 2321, 2656],
+      "bottomRight": [[708, 817, 962], [193, 311, 299]]
+    },
+    "applepencil.doubletap": {
+      "advance": [1619, 1625, 1929],
+      "bottomRight": [[372, 434, 488], [278, 350, 407]]
+    },
+    "applepencil.gen1": {
+      "advance": [1619, 1625, 1929],
+      "bottomRight": [[455, 503, 591], [222, 304, 334]]
+    },
+    "applepencil.hover": {
+      "advance": [1708, 1891, 2201],
+      "bottomRight": [[477, 562, 700], [217, 335, 314]]
+    },
+    "applepencil.squeeze": {
+      "advance": [1619, 1625, 1929],
+      "bottomRight": [[512, 503, 660], [343, 304, 505]]
+    },
+    "arcade.stick.and.arrow.left.and.arrow.right.outward": {
+      "advance": [2207, 2504, 3010],
+      "bottomRight": [[669, 787, 955], [775, 956, 1005]]
+    },
+    "arcade.stick.and.arrow.right": {
+      "advance": [1638, 1916, 2264],
+      "bottomRight": [[457, 621, 670], [531, 734, 833]]
+    },
+    "arcade.stick.and.arrow.up": {
+      "advance": [1689, 1948, 2372],
+      "bottomRight": [[360, 473, 665], [419, 532, 606]]
+    },
+    "arrow.down": {
+      "advance": [1543, 1606, 1745],
+      "bottomRight": [[912, 974, 1065], [417, 508, 488]]
+    },
+    "arrow.down.left.and.arrow.up.right": {
+      "advance": [1872, 1916, 1998],
+      "bottomRight": [[771, 742, 806], [284, 298, 226]]
+    },
+    "arrow.left": {
+      "advance": [1878, 1878, 2017],
+      "bottomRight": [[912, 967, 1050], [407, 469, 529]]
+    },
+    "arrow.right": {
+      "advance": [1878, 1878, 2017],
+      "bottomRight": [[1081, 1068, 1157], [257, 348, 315]]
+    },
+    "arrow.trianglehead.2.clockwise.rotate.90": {
+      "advance": [1815, 1897, 2017],
+      "bottomRight": [[975, 1074, 1051], [599, 709, 659]]
+    },
+    "arrow.trianglehead.turn.up.right": {
+      "advance": [1429, 1587, 1809],
+      "bottomRight": [[304, 330, 320], [557, 272, 296]]
+    },
+    "arrow.up": {
+      "advance": [1543, 1606, 1745],
+      "bottomRight": [[407, 469, 529], [904, 993, 1025]]
+    },
+    "arrow.up.and.down.and.sparkles": {
+      "advance": [2346, 2530, 2656],
+      "bottomRight": [[830, 921, 1070], [640, 675, 633]]
+    },
+    "arrow.up.left.and.arrow.down.right": {
+      "advance": [1872, 1916, 1998],
+      "bottomRight": [[1127, 1166, 1235], [883, 903, 956]]
+    },
+    "arrow.up.right.and.arrow.down.left": {
+      "advance": [1872, 1916, 1998],
+      "bottomRight": [[696, 702, 741], [340, 318, 334]]
+    },
+    "arrow.up.to.line.compact": {
+      "advance": [1543, 1606, 1657],
+      "bottomRight": [[744, 792, 838], [292, 296, 321]]
+    },
+    "arrow.uturn.down": {
+      "advance": [1777, 1885, 2049],
+      "bottomRight": [[600, 584, 659], [575, 670, 707]]
+    },
+    "arrow.uturn.right": {
+      "advance": [1866, 1904, 2011],
+      "bottomRight": [[586, 673, 728], [581, 624, 659]]
+    },
+    "audio.jack.mono": {
+      "advance": [791, 866, 942],
+      "bottomRight": [[250, 280, 334], [995, 1084, 1171]]
+    },
+    "audio.jack.stereo": {
+      "advance": [791, 866, 942],
+      "bottomRight": [[306, 340, 399], [995, 1084, 1171]]
+    },
+    "axle.2.rear.disengaged": {
+      "advance": [1625, 1840, 2232],
+      "bottomRight": [[1000, 1140, 1353], [524, 598, 716]]
+    },
+    "axle.2.rear.lock": {
+      "advance": [1625, 1840, 2232],
+      "bottomRight": [[1000, 1140, 1353], [566, 589, 716]]
+    },
+    "balloon": {
+      "advance": [1290, 1429, 1556],
+      "bottomRight": [[59, -8, 8], [604, 898, 941]]
+    },
+    "beats.fitpro.right": {
+      "advance": [1524, 1701, 1834],
+      "bottomRight": [[717, 822, 944], [794, 893, 939]]
+    },
+    "beats.headphones": {
+      "advance": [1904, 1979, 2106],
+      "bottomRight": [[807, 836, 830], [878, 927, 958]]
+    },
+    "beats.powerbeats.right": {
+      "advance": [1303, 1391, 1455],
+      "bottomRight": [[270, 299, 321], [505, 544, 560]]
+    },
+    "beats.solobuds.right": {
+      "advance": [1594, 1682, 1828],
+      "bottomRight": [[919, 987, 1086], [655, 693, 773]]
+    },
+    "beats.studiobuds.left": {
+      "advance": [1638, 1764, 1853],
+      "bottomRight": [[645, 723, 751], [630, 750, 782]]
+    },
+    "beats.studiobuds.right": {
+      "advance": [1638, 1764, 1853],
+      "bottomRight": [[851, 928, 987], [761, 851, 889]]
+    },
+    "beziercurve": {
+      "advance": [1935, 2169, 2353],
+      "bottomRight": [[381, 495, 574], [204, 253, 317]]
+    },
+    "beziercurve.asymmetric": {
+      "advance": [1764, 2043, 2321],
+      "bottomRight": [[254, 374, 473], [210, 321, 435]]
+    },
+    "beziercurve.curved.singlepoint": {
+      "advance": [1790, 1960, 2106],
+      "bottomRight": [[729, 727, 809], [-85, -50, -36]]
+    },
+    "beziercurve.disconnected": {
+      "advance": [2346, 2479, 2751],
+      "bottomRight": [[549, 666, 692], [202, 201, 334]]
+    },
+    "beziercurve.mirror": {
+      "advance": [2055, 2264, 2466],
+      "bottomRight": [[396, 455, 535], [221, 302, 355]]
+    },
+    "beziercurve.singlehandle": {
+      "advance": [1720, 1904, 2055],
+      "bottomRight": [[227, 307, 333], [221, 262, 355]]
+    },
+    "beziercurve.straight": {
+      "advance": [1720, 1904, 2062],
+      "bottomRight": [[171, 246, 260], [144, 157, 239]]
+    },
+    "beziercurve.straight.singlepoint": {
+      "advance": [1815, 1998, 2163],
+      "bottomRight": [[446, 559, 628], [194, 229, 311]]
+    },
+    "blood.pressure.cuff": {
+      "advance": [1528, 1606, 1688],
+      "bottomRight": [[497, 569, 600], [316, 311, 270]]
+    },
+    "button.vertical.right.press": {
+      "advance": [1752, 2125, 2568],
+      "bottomRight": [[557, 679, 878], [619, 728, 763]]
+    },
+    "cable.connector.horizontal": {
+      "advance": [2100, 2365, 2435],
+      "bottomRight": [[666, 797, 810], [646, 694, 779]]
+    },
+    "chart.bar.yaxis": {
+      "advance": [1809, 1960, 2081],
+      "bottomRight": [[710, 788, 848], [642, 678, 791]]
+    },
+    "checkmark": {
+      "advance": [1651, 1771, 1967],
+      "bottomRight": [[362, 461, 510], [585, 686, 691]]
+    },
+    "chevron.compact.down": {
+      "advance": [1695, 1815, 1935],
+      "bottomRight": [[745, 812, 858], [312, 407, 475]]
+    },
+    "chevron.compact.left": {
+      "advance": [696, 803, 1012],
+      "bottomRight": [[547, 629, 775], [763, 833, 901]]
+    },
+    "chevron.compact.left.chevron.compact.right": {
+      "advance": [1277, 1467, 1923],
+      "bottomRight": [[551, 753, 888], [857, 812, 1008]]
+    },
+    "chevron.compact.right": {
+      "advance": [696, 803, 1012],
+      "bottomRight": [[397, 488, 604], [520, 591, 643]]
+    },
+    "chevron.compact.up": {
+      "advance": [1695, 1815, 1935],
+      "bottomRight": [[763, 833, 901], [555, 629, 775]]
+    },
+    "chevron.compact.up.chevron.compact.right.chevron.compact.down.chevron.compact.left": {
+      "advance": [1967, 2093, 2308],
+      "bottomRight": [[1048, 1158, 1275], [486, 613, 631]]
+    },
+    "chevron.down": {
+      "advance": [1613, 1783, 1929],
+      "bottomRight": [[590, 695, 793], [346, 408, 442]]
+    },
+    "chevron.down.2": {
+      "advance": [1613, 1783, 1929],
+      "bottomRight": [[590, 695, 793], [700, 762, 805]]
+    },
+    "chevron.down.dotted.2": {
+      "advance": [1467, 1708, 1948],
+      "bottomRight": [[606, 701, 802], [643, 760, 789]]
+    },
+    "chevron.down.right.dotted.2": {
+      "advance": [1670, 1866, 2081],
+      "bottomRight": [[632, 757, 869], [1072, 1157, 1277]]
+    },
+    "chevron.left": {
+      "advance": [1094, 1183, 1353],
+      "bottomRight": [[640, 731, 818], [721, 816, 901]]
+    },
+    "chevron.left.chevron.right": {
+      "advance": [2144, 2302, 2662],
+      "bottomRight": [[1149, 1239, 1430], [347, 412, 472]]
+    },
+    "chevron.left.to.line": {
+      "advance": [1132, 1322, 1726],
+      "bottomRight": [[775, 891, 1121], [721, 816, 901]]
+    },
+    "chevron.right": {
+      "advance": [1094, 1183, 1353],
+      "bottomRight": [[711, 812, 882], [347, 412, 472]]
+    },
+    "chevron.right.2": {
+      "advance": [1802, 1885, 2062],
+      "bottomRight": [[1065, 1146, 1245], [347, 412, 472]]
+    },
+    "chevron.right.dotted.chevron.right": {
+      "advance": [1676, 1834, 2043],
+      "bottomRight": [[688, 841, 928], [628, 695, 716]]
+    },
+    "chevron.up.chevron.right.chevron.down.chevron.left": {
+      "advance": [2068, 2125, 2296],
+      "bottomRight": [[883, 984, 1086], [545, 630, 700]]
+    },
+    "chevron.up.right.2": {
+      "advance": [1802, 1929, 2119],
+      "bottomRight": [[719, 771, 865], [625, 750, 835]]
+    },
+    "chevron.up.right.dotted.2": {
+      "advance": [1670, 1866, 2081],
+      "bottomRight": [[539, 616, 719], [772, 875, 977]]
+    },
+    "circle.grid.2x1": {
+      "advance": [2138, 2353, 2669],
+      "bottomRight": [[1256, 1380, 1583], [405, 524, 540]]
+    },
+    "circle.grid.cross": {
+      "advance": [2093, 2119, 2157],
+      "bottomRight": [[707, 798, 799], [882, 907, 987]]
+    },
+    "cloud.bolt": {
+      "advance": [1967, 2011, 2150],
+      "bottomRight": [[900, 916, 888], [478, 452, 420]]
+    },
+    "cloud.sun.rain": {
+      "advance": [2245, 2302, 2498],
+      "bottomRight": [[631, 891, 572], [462, 245, 593]]
+    },
+    "control": {
+      "advance": [1613, 1783, 1929],
+      "bottomRight": [[983, 1098, 1201], [514, 569, 657]]
+    },
+    "dashed.line": {
+      "advance": [1429, 1562, 1670],
+      "bottomRight": [[313, 402, 353], [313, 402, 353]]
+    },
+    "decrease.indent": {
+      "advance": [2150, 2232, 2549],
+      "bottomRight": [[935, 882, 1041], [622, 675, 750]]
+    },
+    "decrease.quotelevel": {
+      "advance": [1081, 1246, 1436],
+      "bottomRight": [[468, 442, 527], [596, 742, 767]]
+    },
+    "degreesign.fahrenheit": {
+      "advance": [1777, 1935, 2150],
+      "bottomRight": [[300, 347, 474], [910, 971, 1022]]
+    },
+    "digitalcrown.horizontal.arrow.counterclockwise": {
+      "advance": [1872, 2005, 2169],
+      "bottomRight": [[958, 1043, 1143], [374, 453, 612]]
+    },
+    "directcurrent": {
+      "advance": [1834, 1979, 2258],
+      "bottomRight": [[1018, 1119, 1275], [494, 584, 723]]
+    },
+    "display.and.screwdriver": {
+      "advance": [2169, 2289, 2485],
+      "bottomRight": [[1093, 1140, 1186], [490, 513, 556]]
+    },
+    "divide": {
+      "advance": [1644, 1714, 1809],
+      "bottomRight": [[701, 701, 799], [433, 562, 602]]
+    },
+    "dot.crosshair": {
+      "advance": [2024, 2182, 2327],
+      "bottomRight": [[1090, 1280, 1369], [323, 352, 404]]
+    },
+    "dotted.line": {
+      "advance": [1486, 1511, 1606],
+      "bottomRight": [[172, 198, 216], [490, 550, 576]]
+    },
+    "dpad": {
+      "advance": [1979, 2138, 2315],
+      "bottomRight": [[682, 791, 837], [851, 932, 1030]]
+    },
+    "earbud.left": {
+      "advance": [1240, 1328, 1524],
+      "bottomRight": [[459, 504, 591], [646, 710, 826]]
+    },
+    "earbuds.in.ear.left": {
+      "advance": [1315, 1429, 1600],
+      "bottomRight": [[418, 466, 556], [600, 661, 791]]
+    },
+    "earbuds.stemless.left": {
+      "advance": [1379, 1461, 1606],
+      "bottomRight": [[858, 942, 972], [247, 277, 309]]
+    },
+    "earbuds.stemless.right": {
+      "advance": [1436, 1537, 1613],
+      "bottomRight": [[645, 706, 740], [546, 600, 652]]
+    },
+    "ellipsis": {
+      "advance": [1549, 1758, 1904],
+      "bottomRight": [[1017, 1209, 1316], [222, 232, 258]]
+    },
+    "equal": {
+      "advance": [1429, 1511, 1663],
+      "bottomRight": [[703, 762, 851], [636, 715, 884]]
+    },
+    "exclamationmark": {
+      "advance": [506, 632, 822],
+      "bottomRight": [[200, 142, 382], [1118, 1246, 1201]]
+    },
+    "exclamationmark.2": {
+      "advance": [1006, 1214, 1518],
+      "bottomRight": [[661, 748, 900], [931, 1065, 1072]]
+    },
+    "exclamationmark.questionmark": {
+      "advance": [1492, 1682, 2068],
+      "bottomRight": [[569, 762, 728], [499, 419, 643]]
+    },
+    "eyedropper": {
+      "advance": [1948, 2017, 2296],
+      "bottomRight": [[605, 625, 781], [381, 383, 549]]
+    },
+    "f.cursive": {
+      "advance": [1284, 1404, 1575],
+      "bottomRight": [[626, 699, 809], [341, 441, 468]]
+    },
+    "figure.cross.training": {
+      "advance": [1499, 1594, 1708],
+      "bottomRight": [[623, 679, 735], [879, 948, 1033]]
+    },
+    "figure.disc.sports": {
+      "advance": [2182, 2340, 2492],
+      "bottomRight": [[502, 566, 617], [418, 465, 524]]
+    },
+    "figure.highintensity.intervaltraining": {
+      "advance": [1474, 1575, 1682],
+      "bottomRight": [[354, 400, 474], [911, 978, 1114]]
+    },
+    "figure.kickboxing": {
+      "advance": [1809, 1929, 2074],
+      "bottomRight": [[494, 508, 599], [205, 262, 325]]
+    },
+    "figure.rugby": {
+      "advance": [2308, 2479, 2719],
+      "bottomRight": [[560, 617, 662], [762, 825, 991]]
+    },
+    "figure.seated.seatbelt.and.airbag.off": {
+      "advance": [2340, 2549, 2903],
+      "bottomRight": [[782, 841, 1033], [399, 497, 522]]
+    },
+    "figure.seated.seatbelt.left.drive.seats.1": {
+      "advance": [1815, 1929, 2232],
+      "bottomRight": [[475, 508, 645], [606, 724, 787]]
+    },
+    "figure.seated.side.left": {
+      "advance": [1815, 1923, 2169],
+      "bottomRight": [[710, 779, 890], [632, 675, 803]]
+    },
+    "figure.stand": {
+      "advance": [1043, 1151, 1277],
+      "bottomRight": [[508, 564, 653], [1024, 1090, 1206]]
+    },
+    "figure.teen": {
+      "advance": [980, 1075, 1195],
+      "bottomRight": [[568, 640, 718], [771, 833, 903]]
+    },
+    "figure.yoga": {
+      "advance": [1910, 2043, 2175],
+      "bottomRight": [[274, 345, 392], [643, 707, 781]]
+    },
+    "florinsign": {
+      "advance": [1486, 1600, 1726],
+      "bottomRight": [[727, 784, 864], [254, 264, 245]]
+    },
+    "fuelpump.thermometer": {
+      "advance": [2580, 2928, 2998],
+      "bottomRight": [[1219, 1389, 1410], [592, 623, 660]]
+    },
+    "greaterthan": {
+      "advance": [1398, 1499, 1676],
+      "bottomRight": [[705, 773, 881], [408, 454, 543]]
+    },
+    "greaterthanorequalto": {
+      "advance": [1366, 1366, 1511],
+      "bottomRight": [[855, 884, 1012], [397, 395, 471]]
+    },
+    "guidepoint.horizontal": {
+      "advance": [2530, 2587, 2890],
+      "bottomRight": [[1400, 1442, 1617], [313, 379, 453]]
+    },
+    "guidepoint.vertical": {
+      "advance": [835, 917, 1069],
+      "bottomRight": [[315, 366, 449], [1130, 1206, 1356]]
+    },
+    "guidepoint.vertical.arrowtriangle.forward": {
+      "advance": [1676, 1764, 1992],
+      "bottomRight": [[549, 585, 698], [568, 601, 712]]
+    },
+    "headphones.over.ear": {
+      "advance": [1923, 2017, 2163],
+      "bottomRight": [[853, 954, 976], [869, 968, 1014]]
+    },
+    "hourglass.tophalf.filled": {
+      "advance": [1284, 1334, 1429],
+      "bottomRight": [[532, 565, 622], [412, 434, 467]]
+    },
+    "hryvniasign": {
+      "advance": [1461, 1530, 1758],
+      "bottomRight": [[851, 911, 1061], [562, 596, 571]]
+    },
+    "hurricane": {
+      "advance": [1208, 1290, 1423],
+      "bottomRight": [[745, 809, 895], [372, 383, 473]]
+    },
+    "hydrogen": {
+      "advance": [1897, 2036, 2175],
+      "bottomRight": [[1146, 1245, 1357], [704, 715, 774]]
+    },
+    "icloud.dashed": {
+      "advance": [2119, 2264, 2428],
+      "bottomRight": [[1023, 1180, 1170], [905, 977, 1132]]
+    },
+    "increase.quotelevel": {
+      "advance": [1910, 2036, 2258],
+      "bottomRight": [[544, 599, 692], [783, 823, 853]]
+    },
+    "indianrupeesign": {
+      "advance": [1341, 1379, 1619],
+      "bottomRight": [[401, 360, 260], [737, 715, 585]]
+    },
+    "iphone.duo.and.arrow.top.and.arrow.right.inward": {
+      "advance": [1967, 2163, 2479],
+      "bottomRight": [[524, 615, 758], [791, 928, 1017]]
+    },
+    "italic": {
+      "advance": [1189, 1227, 1366],
+      "bottomRight": [[548, 578, 674], [349, 314, 333]]
+    },
+    "laurel.leading": {
+      "advance": [1088, 1107, 1183],
+      "bottomRight": [[706, 756, 803], [338, 307, 332]]
+    },
+    "laurel.leading.laurel.trailing": {
+      "advance": [2258, 2289, 2372],
+      "bottomRight": [[1090, 1156, 1187], [881, 953, 1039]]
+    },
+    "laurel.trailing": {
+      "advance": [1088, 1107, 1183],
+      "bottomRight": [[313, 332, 353], [1087, 1114, 1190]]
+    },
+    "left": {
+      "advance": [1075, 1138, 1246],
+      "bottomRight": [[601, 657, 743], [207, 161, 178]]
+    },
+    "lessthanorequalto": {
+      "advance": [1366, 1366, 1511],
+      "bottomRight": [[874, 904, 990], [266, 254, 364]]
+    },
+    "light.overhead.right": {
+      "advance": [1986, 2353, 2675],
+      "bottomRight": [[926, 1102, 1186], [626, 734, 826]]
+    },
+    "lightbulb": {
+      "advance": [1398, 1467, 1568],
+      "bottomRight": [[741, 794, 861], [409, 415, 484]]
+    },
+    "lightbulb.max": {
+      "advance": [2024, 2277, 2625],
+      "bottomRight": [[660, 795, 882], [558, 725, 790]]
+    },
+    "line.3.horizontal.decrease": {
+      "advance": [1954, 2005, 2119],
+      "bottomRight": [[759, 801, 860], [555, 634, 703]]
+    },
+    "line.diagonal": {
+      "advance": [1461, 1619, 1708],
+      "bottomRight": [[342, 434, 465], [305, 373, 422]]
+    },
+    "line.diagonal.trianglehead.up.right": {
+      "advance": [1486, 1632, 1764],
+      "bottomRight": [[575, 644, 704], [332, 382, 442]]
+    },
+    "line.diagonal.trianglehead.up.right.left.down": {
+      "advance": [1606, 1790, 1954],
+      "bottomRight": [[616, 708, 784], [268, 325, 377]]
+    },
+    "lines.measurement.horizontal.aligned.bottom": {
+      "advance": [1764, 2024, 2213],
+      "bottomRight": [[891, 1052, 1151], [448, 506, 630]]
+    },
+    "lines.measurement.vertical": {
+      "advance": [1701, 1828, 2131],
+      "bottomRight": [[801, 881, 1045], [419, 524, 673]]
+    },
+    "logo.dropbox": {
+      "advance": [2036, 2036, 2036],
+      "bottomRight": [[775, 768, 847], [650, 725, 747]]
+    },
+    "logo.reddit": {
+      "advance": [2024, 2024, 2024],
+      "bottomRight": [[823, 900, 903], [638, 730, 729]]
+    },
+    "logo.slack": {
+      "advance": [1866, 1866, 1866],
+      "bottomRight": [[919, 932, 944], [694, 690, 772]]
+    },
+    "logo.twitter": {
+      "advance": [2074, 2074, 2074],
+      "bottomRight": [[867, 865, 907], [488, 468, 493]]
+    },
+    "long.text.page.and.pencil": {
+      "advance": [1670, 1733, 1878],
+      "bottomRight": [[775, 962, 1073], [589, 561, 604]]
+    },
+    "manatsign": {
+      "advance": [1341, 1486, 1739],
+      "bottomRight": [[418, 620, 744], [970, 1137, 1171]]
+    },
+    "mappin": {
+      "advance": [1221, 1530, 1644],
+      "bottomRight": [[325, 468, 521], [940, 1048, 1138]]
+    },
+    "minus": {
+      "advance": [1644, 1714, 1809],
+      "bottomRight": [[738, 661, 842], [420, 563, 632]]
+    },
+    "minus.forwardslash.plus": {
+      "advance": [1809, 1904, 1992],
+      "bottomRight": [[700, 750, 771], [1014, 1036, 1042]]
+    },
+    "minus.plus.lines.measurement.horizontal.aligned.bottom": {
+      "advance": [1764, 2024, 2213],
+      "bottomRight": [[741, 890, 980], [803, 876, 990]]
+    },
+    "arrow.trianglehead.up.and.down.and.arrow.trianglehead.left.and.right.dashed": {
+      "advance": [2100, 2226, 2643],
+      "bottomRight": [[722, 850, 976], [610, 749, 856]]
+    },
+    "music.note": {
+      "advance": [1265, 1372, 1492],
+      "bottomRight": [[430, 472, 531], [686, 741, 770]]
+    },
+    "music.note.list": {
+      "advance": [1923, 2017, 2125],
+      "bottomRight": [[778, 830, 882], [592, 640, 663]]
+    },
+    "music.quarternote.3": {
+      "advance": [2150, 2226, 2340],
+      "bottomRight": [[1253, 1334, 1420], [674, 675, 736]]
+    },
+    "oval.portrait": {
+      "advance": [1600, 1739, 1878],
+      "bottomRight": [[593, 656, 737], [654, 714, 776]]
+    },
+    "parentheses": {
+      "advance": [1455, 1587, 1986],
+      "bottomRight": [[635, 590, 904], [1076, 1018, 1160]]
+    },
+    "pause": {
+      "advance": [961, 1062, 1372],
+      "bottomRight": [[653, 732, 901], [805, 863, 995]]
+    },
+    "pencil": {
+      "advance": [1613, 1625, 1929],
+      "bottomRight": [[437, 483, 488], [260, 321, 381]]
+    },
+    "pencil.and.scribble": {
+      "advance": [2334, 2485, 2776],
+      "bottomRight": [[781, 893, 1013], [193, 303, 269]]
+    },
+    "percent": {
+      "advance": [1701, 1853, 2308],
+      "bottomRight": [[762, 725, 1082], [1071, 993, 1145]]
+    },
+    "person.fill.turn.down": {
+      "advance": [1714, 1739, 1764],
+      "bottomRight": [[733, 747, 769], [477, 478, 498]]
+    },
+    "person.fill.turn.right": {
+      "advance": [1790, 1828, 1872],
+      "bottomRight": [[683, 700, 734], [658, 666, 726]]
+    },
+    "person.wave.2.inward": {
+      "advance": [1986, 2062, 2359],
+      "bottomRight": [[1100, 1143, 1168], [621, 719, 776]]
+    },
+    "pin": {
+      "advance": [1632, 1866, 1992],
+      "bottomRight": [[681, 777, 846], [411, 426, 489]]
+    },
+    "placeholdertext.fill": {
+      "advance": [1012, 1012, 1012],
+      "bottomRight": [[656, 667, 678], [848, 858, 867]]
+    },
+    "plus": {
+      "advance": [1644, 1714, 1815],
+      "bottomRight": [[869, 964, 1035], [345, 399, 434]]
+    },
+    "plusminus": {
+      "advance": [1366, 1366, 1511],
+      "bottomRight": [[799, 824, 904], [324, 326, 458]]
+    },
+    "point.3.connected.trianglepath.dotted": {
+      "advance": [2017, 2100, 2340],
+      "bottomRight": [[587, 673, 781], [687, 772, 844]]
+    },
+    "point.and.arrow.3.forward": {
+      "advance": [1587, 1834, 2074],
+      "bottomRight": [[881, 1031, 1157], [320, 426, 483]]
+    },
+    "point.topleft.down.to.point.bottomright.curvepath": {
+      "advance": [1720, 1796, 1992],
+      "bottomRight": [[939, 1006, 1114], [381, 480, 498]]
+    },
+    "pointer.arrow.ipad": {
+      "advance": [1296, 1417, 1625],
+      "bottomRight": [[524, 598, 706], [665, 755, 870]]
+    },
+    "pointer.arrow.ipad.and.square.on.square.dashed": {
+      "advance": [1986, 2081, 2302],
+      "bottomRight": [[1258, 1281, 1252], [699, 734, 803]]
+    },
+    "pointer.arrow.ipad.rays": {
+      "advance": [1954, 1998, 2251],
+      "bottomRight": [[939, 981, 1115], [618, 631, 714]]
+    },
+    "pointer.arrow.motionlines": {
+      "advance": [1714, 1979, 2175],
+      "bottomRight": [[397, 453, 551], [584, 732, 829]]
+    },
+    "pointer.arrow.motionlines.click": {
+      "advance": [1929, 2036, 2182],
+      "bottomRight": [[751, 768, 915], [771, 895, 963]]
+    },
+    "pointer.arrow.rays": {
+      "advance": [1954, 1998, 2258],
+      "bottomRight": [[789, 820, 935], [753, 766, 821]]
+    },
+    "power.dotted": {
+      "advance": [1739, 1853, 1948],
+      "bottomRight": [[735, 796, 899], [951, 971, 1078]]
+    },
+    "poweron": {
+      "advance": [443, 544, 753],
+      "bottomRight": [[402, 563, 628], [860, 803, 1019]]
+    },
+    "purchased": {
+      "advance": [1480, 1556, 1809],
+      "bottomRight": [[467, 513, 627], [623, 641, 711]]
+    },
+    "questionmark.key.filled": {
+      "advance": [2194, 2555, 2998],
+      "bottomRight": [[800, 1022, 1282], [536, 540, 570]]
+    },
+    "quote.opening": {
+      "advance": [2017, 2150, 2428],
+      "bottomRight": [[849, 921, 1076], [720, 851, 937]]
+    },
+    "quotelevel": {
+      "advance": [2131, 2353, 2618],
+      "bottomRight": [[635, 728, 839], [821, 863, 896]]
+    },
+    "arrow.trianglehead.left.and.right.dashed": {
+      "advance": [2100, 2226, 2372],
+      "bottomRight": [[1078, 1173, 1249], [376, 462, 496]]
+    },
+    "arrow.trianglehead.up.and.down.dashed": {
+      "advance": [911, 1037, 1088],
+      "bottomRight": [[638, 744, 796], [385, 426, 455]]
+    },
+    "ring.dashed": {
+      "advance": [1979, 2055, 2100],
+      "bottomRight": [[797, 921, 945], [442, 482, 516]]
+    },
+    "roller.shade.open": {
+      "advance": [1948, 2112, 2157],
+      "bottomRight": [[740, 823, 855], [-115, -159, -136]]
+    },
+    "roman.shade.open": {
+      "advance": [1948, 2087, 2258],
+      "bottomRight": [[628, 685, 803], [241, 224, 315]]
+    },
+    "scale.3d": {
+      "advance": [1960, 1979, 2093],
+      "bottomRight": [[1232, 1282, 1379], [434, 419, 449]]
+    },
+    "shadow": {
+      "advance": [1385, 1499, 1771],
+      "bottomRight": [[443, 508, 640], [1011, 1034, 1130]]
+    },
+    "skateboard": {
+      "advance": [1853, 2112, 2308],
+      "bottomRight": [[603, 727, 820], [453, 566, 648]]
+    },
+    "slider": {
+      "advance": [2062, 2100, 2188],
+      "bottomRight": [[593, 593, 641], [582, 612, 678]]
+    },
+    "snowboard": {
+      "advance": [2030, 2315, 2536],
+      "bottomRight": [[591, 699, 792], [423, 517, 599]]
+    },
+    "space": {
+      "advance": [2017, 2340, 2517],
+      "bottomRight": [[1148, 1417, 1410], [381, 345, 466]]
+    },
+    "space.vertical": {
+      "advance": [917, 1043, 1088],
+      "bottomRight": [[656, 764, 801], [949, 993, 1027]]
+    },
+    "spacer": {
+      "advance": [2062, 2106, 2188],
+      "bottomRight": [[1211, 1275, 1327], [377, 448, 484]]
+    },
+    "sparkle": {
+      "advance": [1872, 1872, 2074],
+      "bottomRight": [[721, 759, 903], [441, 396, 431]]
+    },
+    "sparkles.2.reversed": {
+      "advance": [1492, 1613, 1764],
+      "bottomRight": [[439, 525, 549], [600, 661, 741]]
+    },
+    "sparkles": {
+      "advance": [1739, 1796, 1916],
+      "bottomRight": [[766, 754, 870], [623, 620, 627]]
+    },
+    "spoon.serving": {
+      "advance": [974, 1018, 1138],
+      "bottomRight": [[511, 537, 633], [931, 959, 1063]]
+    },
+    "squareroot": {
+      "advance": [1480, 1916, 2049],
+      "bottomRight": [[314, 239, 324], [549, 588, 412]]
+    },
+    "stairs": {
+      "advance": [1840, 1929, 2068],
+      "bottomRight": [[371, 468, 518], [259, 347, 389]]
+    },
+    "stroke.line.diagonal": {
+      "advance": [1543, 1695, 1859],
+      "bottomRight": [[469, 537, 613], [226, 274, 326]]
+    },
+    "syringe": {
+      "advance": [2036, 2182, 2492],
+      "bottomRight": [[452, 579, 633], [508, 542, 673]]
+    },
+    "teletype.answer": {
+      "advance": [2561, 2643, 2770],
+      "bottomRight": [[724, 839, 893], [504, 523, 552]]
+    },
+    "tengesign": {
+      "advance": [1486, 1486, 1619],
+      "bottomRight": [[390, 370, 478], [889, 947, 1004]]
+    },
+    "text.line.3.summary": {
+      "advance": [1923, 2100, 2283],
+      "bottomRight": [[945, 1045, 1144], [969, 1055, 1147]]
+    },
+    "text.menu": {
+      "advance": [1821, 1897, 2131],
+      "bottomRight": [[858, 895, 1023], [424, 511, 585]]
+    },
+    "thermometer.low": {
+      "advance": [1151, 1233, 1442],
+      "bottomRight": [[778, 918, 1064], [550, 526, 571]]
+    },
+    "thermometer.snowflake": {
+      "advance": [1530, 1619, 1828],
+      "bottomRight": [[301, 317, 396], [885, 877, 936]]
+    },
+    "thermometer.sun": {
+      "advance": [1619, 1676, 1910],
+      "bottomRight": [[807, 849, 951], [627, 597, 646]]
+    },
+    "tornado": {
+      "advance": [1695, 1783, 1979],
+      "bottomRight": [[641, 642, 674], [589, 631, 697]]
+    },
+    "triangle.dashed": {
+      "advance": [1942, 1986, 2068],
+      "bottomRight": [[1082, 1068, 1053], [551, 515, 546]]
+    },
+    "iphone.tripod": {
+      "advance": [1170, 1221, 1265],
+      "bottomRight": [[388, 405, 422], [1039, 1087, 1134]]
+    },
+    "umbrella": {
+      "advance": [1885, 1986, 2074],
+      "bottomRight": [[873, 836, 899], [440, 539, 584]]
+    },
+    "vent.airflow.focused": {
+      "advance": [1979, 2106, 2270],
+      "bottomRight": [[852, 902, 995], [495, 520, 580]]
+    },
+    "viewfinder.and.person": {
+      "advance": [1853, 1954, 2055],
+      "bottomRight": [[1083, 1207, 1262], [220, 211, 204]]
+    },
+    "water.waves.and.arrow.trianglehead.up": {
+      "advance": [1998, 2068, 2226],
+      "bottomRight": [[410, 414, 525], [748, 777, 864]]
+    },
+    "wave.3.left": {
+      "advance": [1290, 1423, 1720],
+      "bottomRight": [[200, 271, 387], [1058, 1158, 1307]]
+    },
+    "waveform.and.person": {
+      "advance": [1828, 2074, 2302],
+      "bottomRight": [[1362, 1495, 1633], [355, 366, 397]]
+    },
+    "waveform.low": {
+      "advance": [1657, 1866, 2106],
+      "bottomRight": [[624, 717, 852], [576, 685, 710]]
+    },
+    "waveform.mid": {
+      "advance": [1657, 1866, 2106],
+      "bottomRight": [[905, 979, 1109], [293, 289, 275]]
+    },
+    "wifi.exclamationmark": {
+      "advance": [2024, 2131, 2163],
+      "bottomRight": [[918, 1018, 1073], [375, 397, 420]]
+    },
+    "wind": {
+      "advance": [1923, 1979, 2062],
+      "bottomRight": [[562, 524, 572], [818, 873, 960]]
+    },
+    "zzz": {
+      "advance": [1638, 1745, 1973],
+      "bottomRight": [[1005, 1075, 1199], [580, 697, 757]]
+    },
+    "circle.grid.2x1.right.filled": {
+      "advance": [2138, 2353, 2669],
+      "bottomRight": [[1013, 1219, 1369], [536, 605, 604]]
+    },
+    "circle.grid.cross.down.filled": {
+      "advance": [2093, 2119, 2157],
+      "bottomRight": [[707, 798, 799], [882, 827, 944]]
+    },
+    "circle.grid.cross.right.filled": {
+      "advance": [2093, 2119, 2157],
+      "bottomRight": [[856, 899, 928], [713, 746, 751]]
+    },
+    "dpad.down.filled": {
+      "advance": [1979, 2138, 2315],
+      "bottomRight": [[701, 771, 859], [757, 831, 923]]
+    },
+    "dpad.right.filled": {
+      "advance": [1979, 2138, 2315],
+      "bottomRight": [[757, 831, 923], [701, 771, 859]]
+    },
+    "eyedropper.full": {
+      "advance": [1948, 2017, 2296],
+      "bottomRight": [[643, 665, 738], [343, 342, 420]]
+    },
+    "hourglass.bottomhalf.filled": {
+      "advance": [1284, 1334, 1429],
+      "bottomRight": [[850, 908, 986], [375, 394, 424]]
+    },
+    "tropicalstorm": {
+      "advance": [1208, 1290, 1423],
+      "bottomRight": [[670, 768, 831], [541, 604, 708]]
+    },
+    "capsule.portrait.bottomhalf.filled": {
+      "advance": [1708, 1828, 1998],
+      "bottomRight": [[818, 861, 870], [773, 879, 931]]
+    },
+    "capsule.portrait.lefthalf.filled": {
+      "advance": [1708, 1828, 1998],
+      "bottomRight": [[612, 660, 741], [567, 576, 630]]
+    },
+    "capsule.portrait.righthalf.filled": {
+      "advance": [1708, 1828, 1998],
+      "bottomRight": [[818, 861, 870], [773, 879, 931]]
+    },
+    "capsule.portrait.tophalf.filled": {
+      "advance": [1708, 1828, 1998],
+      "bottomRight": [[612, 660, 741], [717, 738, 802]]
+    },
+    "inset.filled.oval.portrait": {
+      "advance": [1600, 1739, 1878],
+      "bottomRight": [[593, 697, 737], [710, 754, 840]]
+    },
+    "oval.portrait.bottomhalf.filled": {
+      "advance": [1600, 1739, 1878],
+      "bottomRight": [[649, 717, 844], [879, 956, 990]]
+    },
+    "oval.portrait.lefthalf.filled": {
+      "advance": [1600, 1739, 1878],
+      "bottomRight": [[499, 555, 629], [710, 775, 840]]
+    },
+    "oval.portrait.righthalf.filled": {
+      "advance": [1600, 1739, 1878],
+      "bottomRight": [[649, 717, 844], [879, 956, 990]]
+    },
+    "oval.portrait.tophalf.filled": {
+      "advance": [1600, 1739, 1878],
+      "bottomRight": [[574, 636, 715], [560, 613, 669]]
+    },
+    "point.topleft.down.to.point.bottomright.filled.curvepath": {
+      "advance": [1720, 1796, 1992],
+      "bottomRight": [[770, 804, 793], [1130, 1206, 1334]]
+    },
+    "pause.fill": {
+      "advance": [1214, 1383, 1619],
+      "bottomRight": [[761, 855, 1015], [580, 638, 737]]
+    },
+    "point.3.filled.connected.trianglepath.dotted": {
+      "advance": [2024, 2108, 2344],
+      "bottomRight": [[587, 653, 760], [668, 691, 780]]
+    }
+  },
+  "badgeAnchorGroups": {
+    "airpods.max": ["airpodsmax"],
+    "airpods.pro.left": ["airpodpro.left", "airpods.pro.gen3.left"],
+    "airpods.pro.right": ["airpodpro.right", "airpods.pro.gen3.right"],
+    "apple.logo": ["applelogo"],
+    "applepencil": ["applepencil.gen2"],
+    "arcade.stick.and.arrow.left.and.arrow.right.outward": ["arcade.stick.and.arrow.left.and.arrow.right"],
+    "arrow.down.left.and.arrow.up.right": ["arrow.down.backward.and.arrow.up.forward"],
+    "arrow.left": ["arrow.backward"],
+    "arrow.right": ["arrow.forward"],
+    "arrow.trianglehead.2.clockwise.rotate.90": ["arrow.2.circlepath", "arrow.triangle.2.circlepath"],
+    "arrow.up.left.and.arrow.down.right": ["arrow.up.backward.and.arrow.down.forward"],
+    "arrow.up.right.and.arrow.down.left": ["arrow.up.forward.and.arrow.down.backward"],
+    "arrow.up.to.line.compact": ["arrow.up.to.line.alt"],
+    "arrow.uturn.right": ["arrow.uturn.forward"],
+    "beats.fitpro.right": ["beats.fit.pro.right"],
+    "beats.studiobuds.left": ["beats.studiobud.left", "beats.studiobuds.plus.left", "beats.studiobudsplus.left"],
+    "beats.studiobuds.right": ["beats.studiobud.right", "beats.studiobuds.plus.right", "beats.studiobudsplus.right"],
+    "chevron.compact.left": ["chevron.compact.backward"],
+    "chevron.compact.right": ["chevron.compact.forward"],
+    "chevron.down.right.dotted.2": ["chevron.down.forward.dotted.2"],
+    "chevron.left": ["chevron.backward"],
+    "chevron.left.to.line": ["chevron.backward.to.line"],
+    "chevron.right": ["chevron.forward"],
+    "chevron.right.2": ["chevron.forward.2"],
+    "chevron.right.dotted.chevron.right": ["chevron.forward.dotted.chevron.forward"],
+    "chevron.up.right.2": ["chevron.up.forward.2"],
+    "chevron.up.right.dotted.2": ["chevron.up.forward.dotted.2"],
+    "circle.grid.2x1": ["circle.grid.2x1.fill", "circle.grid.2x1.left.filled"],
+    "circle.grid.cross": ["circle.grid.cross.fill", "circle.grid.cross.left.fill", "circle.grid.cross.left.filled", "circle.grid.cross.up.fill", "circle.grid.cross.up.filled"],
+    "control": ["chevron.up"],
+    "dpad": ["dpad.fill", "dpad.left.fill", "dpad.left.filled", "dpad.up.fill", "dpad.up.filled"],
+    "eyedropper": ["eyedropper.halffull"],
+    "figure.seated.side.left": ["figure.seated.side"],
+    "hourglass.tophalf.filled": ["hourglass.tophalf.fill"],
+    "lightbulb": ["lightbulb.fill", "lightbulb.led", "lightbulb.led.fill"],
+    "line.3.horizontal.decrease": ["line.horizontal.3.decrease"],
+    "line.diagonal.trianglehead.up.right": ["line.diagonal.arrow"],
+    "minus.forwardslash.plus": ["minus.slash.plus"],
+    "point.topleft.down.to.point.bottomright.curvepath": ["point.filled.topleft.down.curvedto.point.bottomright.up", "point.topleft.down.curvedto.point.bottomright.up", "point.topleft.filled.down.to.point.bottomright.curvepath"],
+    "pointer.arrow.motionlines": ["cursorarrow.motionlines"],
+    "pointer.arrow.motionlines.click": ["cursorarrow.motionlines.click"],
+    "pointer.arrow.rays": ["cursor.rays", "cursorarrow.rays"],
+    "thermometer.low": ["thermometer", "thermometer.high", "thermometer.medium"],
+    "water.waves.and.arrow.trianglehead.up": ["water.waves.and.arrow.up"],
+    "wave.3.left": ["radiowaves.left", "wave.3.backward"],
+    "waveform.and.person": ["waveform.and.person.filled"],
+    "circle.grid.cross.down.filled": ["circle.grid.cross.down.fill"],
+    "circle.grid.cross.right.filled": ["circle.grid.cross.right.fill"],
+    "dpad.down.filled": ["dpad.down.fill"],
+    "dpad.right.filled": ["dpad.right.fill"],
+    "hourglass.bottomhalf.filled": ["hourglass.bottomhalf.fill"],
+    "inset.filled.oval.portrait": ["oval.portrait.inset.filled"],
+    "point.topleft.down.to.point.bottomright.filled.curvepath": ["point.topleft.down.curvedto.point.filled.bottomright.up"],
+    "blood.pressure.cuff": ["blood.pressure.cuff.fill"],
+    "button.vertical.right.press": ["button.vertical.right.press.fill"],
+    "digitalcrown.horizontal.arrow.counterclockwise": ["digitalcrown.horizontal.arrow.counterclockwise.fill"],
+    "light.overhead.right": ["light.overhead.right.fill"],
+    "lightbulb.max": ["lightbulb.max.fill"],
+    "long.text.page.and.pencil": ["long.text.page.and.pencil.fill"],
+    "point.and.arrow.3.forward": ["point.and.arrow.3.forward.fill"],
+    "snowboard": ["snowboard.fill"],
+    "syringe": ["syringe.fill"]
+  },
+  "badgeSuffixes": {
+    "circlebadge.fill":              ["filled", ""],
+    "person.fill":                   ["person"],
+    "person.crop.circle.fill":       ["person.crop"],
+    "pencil":                        ["pencil"],
+    "sparkle":                       ["sparkle"],
+    "sparkles.2.reversed":           ["sparkles.2.reversed"],
+    "sparkles":                      ["sparkles"],
+    "sparkles.2":                    ["sparkles.2"],
+    "magnifyingglass":               ["magnifyingglass"],
+    "plus.circle.fill":              ["plus"],
+    "minus.circle.fill":             ["minus"],
+    "checkmark.circle.fill":         ["checkmark", "ckeckmark"],
+    "xmark.circle.fill":             ["xmark"],
+    "exclamationmark.circle.fill":   ["exclamationmark", "exclam"],
+    "questionmark.circle.fill":      ["questionmark"],
+    "questionmark.circle.fill.ar":   ["questionmark.ar"],
+    "ellipsis.circle.fill":          ["ellipsis"],
+    "clock.fill":                    ["clock"],
+    "exclamationmark.triangle.fill": ["trianglebadge.exclamationmark"],
+    "play.circle.fill":              ["play"],
+    "pause.circle.fill":             ["pause"],
+    "arrow.up.circle.fill":          ["arrow.up"],
+    "arrow.down.circle.fill":        ["arrow.down"],
+    "microphone.fill":               ["microphone", "mic"],
+    "record.fill":                   ["record"],
+    "gearshape.fill":                ["gearshape", "gear"],
+    "wifi":                          ["wifi"],
+    "eye.fill":                      ["eye"],
+    "location.fill":                 ["location"],
+    "waveform":                      ["waveform"],
+    "a.circle.fill":                 ["automatic", "a"],
+    "arrow.up.right.circle.fill":    ["arrow.up.right"],
+    "bolt.fill":                     ["bolt"],
+    "key.fill":                      ["key"],
+    "lock.fill":                     ["lock"],
+    "snowflake":                     ["snowflake"],
+    "airplane":                      ["airplane"],
+    "checkmark.seal.fill":           ["checkmark.seal"],
+    "checkmark.shield.fill":         ["shield.checkmark"],
+    "exclamationmark.shield.fill":   ["shield.exclamationmark"],
+    "camera.fill":                   ["camera"],
+    "video.fill":                    ["video"],
+    "chart.bar.fill":                ["chart.bar"],
+    "chevron.backward.circle.fill":  ["chevron.backward"],
+    "creditcard.fill":               ["creditcard"],
+    "gauge.with.needle.fill":        ["gauge.with.needle"],
+    "icloud.fill":                   ["icloud"],
+    "paintbrush.fill":               ["paintbrush"],
+    "scope":                         ["scope"],
+    "shield.lefthalf.filled":        ["shield.half.filled"],
+    "steeringwheel":                 ["steeringwheel"],
+    "clock.arrow.trianglehead.counterclockwise.rotate.90":["timemachine"],
+    "arrow.trianglehead.2.clockwise.rotate.90":["arrow.trianglehead.2.clockwise.rotate.90"],
+    "arrow.up.and.down.and.arrow.left.and.right":["arrow.up.and.down.and.arrow.left.and.right"],
+    "faceid":                        ["faceid"],
+    "touchid":                       ["touchid"],
+    "dot.radiowaves.up.forward":     ["dot.radiowaves.up.forward"]
+  },
+  "badges": {
+    "circlebadge.fill":              { "cutout": "dot", "color": "systemRedColor" },
+    "person.fill":                   "person",
+    "person.crop.circle.fill":       "disc",
+    "pencil":                        "diagonal",
+    "sparkle":                       "sparkle",
+    "sparkles.2.reversed":           "sparkles",
+    "sparkles":                      { "cutout": "sparklePair", "glyph": "sparkles.2", "mirror": true },
+    "sparkles.2":                    "sparklePair",
+    "magnifyingglass":               "lens",
+    "plus.circle.fill":              { "cutout": "disc", "glyph": "sfgiant.badge.plus.circle.fill" },
+    "minus.circle.fill":             { "cutout": "disc", "glyph": "sfgiant.badge.minus.circle.fill" },
+    "checkmark.circle.fill":         { "cutout": "disc", "glyph": "sfgiant.badge.checkmark.circle.fill" },
+    "xmark.circle.fill":             { "cutout": "disc", "glyph": "sfgiant.badge.xmark.circle.fill" },
+    "exclamationmark.circle.fill":   { "cutout": "disc", "glyph": "sfgiant.badge.exclamationmark.circle.fill" },
+    "questionmark.circle.fill":      "disc",
+    "questionmark.circle.fill.ar":   "disc",
+    "ellipsis.circle.fill":          { "cutout": "disc", "glyph": "sfgiant.badge.ellipsis.circle.fill" },
+    "clock.fill":                    { "cutout": "disc", "glyph": "sfgiant.badge.clock.fill" },
+    "exclamationmark.triangle.fill": "triangle",
+    "play.circle.fill":              { "cutout": "disc", "glyph": "sfgiant.badge.play.circle.fill" },
+    "pause.circle.fill":             { "cutout": "disc", "glyph": "sfgiant.badge.pause.circle.fill" },
+    "arrow.up.circle.fill":          { "cutout": "disc", "glyph": "sfgiant.badge.arrow.up.circle.fill" },
+    "arrow.down.circle.fill":        { "cutout": "disc", "glyph": "sfgiant.badge.arrow.down.circle.fill" },
+    "microphone.fill":               "microphone",
+    "record.fill":                   { "cutout": "disc", "glyph": "inset.filled.circle", "color": "systemRedColor", "heavier": 1 },
+    "gearshape.fill":                "disc",
+    "wifi":                          "wifi",
+    "eye.fill":                      "eye",
+    "location.fill":                 "location",
+    "waveform":                      "waveform",
+    "a.circle.fill":                 "disc",
+    "b.circle.fill":                 "disc",
+    "c.circle.fill":                 "disc",
+    "d.circle.fill":                 "disc",
+    "e.circle.fill":                 "disc",
+    "f.circle.fill":                 "disc",
+    "g.circle.fill":                 "disc",
+    "h.circle.fill":                 "disc",
+    "i.circle.fill":                 "disc",
+    "j.circle.fill":                 "disc",
+    "k.circle.fill":                 "disc",
+    "l.circle.fill":                 "disc",
+    "m.circle.fill":                 "disc",
+    "n.circle.fill":                 "disc",
+    "o.circle.fill":                 "disc",
+    "p.circle.fill":                 "disc",
+    "q.circle.fill":                 "disc",
+    "r.circle.fill":                 "disc",
+    "s.circle.fill":                 "disc",
+    "t.circle.fill":                 "disc",
+    "u.circle.fill":                 "disc",
+    "v.circle.fill":                 "disc",
+    "w.circle.fill":                 "disc",
+    "x.circle.fill":                 "disc",
+    "y.circle.fill":                 "disc",
+    "z.circle.fill":                 "disc",
+    "0.circle.fill":                 "disc",
+    "1.circle.fill":                 "disc",
+    "2.circle.fill":                 "disc",
+    "3.circle.fill":                 "disc",
+    "4.circle.fill":                 "disc",
+    "5.circle.fill":                 "disc",
+    "6.circle.fill":                 "disc",
+    "7.circle.fill":                 "disc",
+    "8.circle.fill":                 "disc",
+    "9.circle.fill":                 "disc",
+    "arrow.left.circle.fill":        { "cutout": "disc", "glyph": "sfgiant.badge.arrow.left.circle.fill" },
+    "arrow.right.circle.fill":       { "cutout": "disc", "glyph": "sfgiant.badge.arrow.right.circle.fill" },
+    "arrow.up.left.circle.fill":     { "cutout": "disc", "glyph": "sfgiant.badge.arrow.up.left.circle.fill" },
+    "arrow.up.right.circle.fill":    { "cutout": "disc", "glyph": "sfgiant.badge.arrow.up.right.circle.fill" },
+    "arrow.down.left.circle.fill":   { "cutout": "disc", "glyph": "sfgiant.badge.arrow.down.left.circle.fill" },
+    "arrow.down.right.circle.fill":  { "cutout": "disc", "glyph": "sfgiant.badge.arrow.down.right.circle.fill" },
+    "star.circle.fill":              { "cutout": "disc", "glyph": "sfgiant.badge.star.circle.fill" },
+    "moon.circle.fill":              { "cutout": "disc", "glyph": "sfgiant.badge.moon.circle.fill" },
+    "sun.max.circle.fill":           "disc",
+    "bolt.fill":                     "bolt",
+    "key.fill":                      "key",
+    "lock.fill":                     "lock",
+    "snowflake":                     "snowflake",
+    "airplane":                      "airplane",
+    "bell.fill":                     "bell",
+    "puzzlepiece.fill":              "puzzlepiece",
+    "seal.fill":                     "seal",
+    "checkmark.seal.fill":           "seal",
+    "shield.fill":                   "shield",
+    "checkmark.shield.fill":         "shield",
+    "exclamationmark.shield.fill":   "shield",
+    "xmark.shield.fill":             "shield",
+    "moon.fill":                     "moon",
+    "sun.max.fill":                  "sun",
+    "book.fill":                     "book",
+    "camera.fill":                   "camera",
+    "video.fill":                    "video",
+    "chart.bar.fill":                "bars",
+    "chevron.backward.circle.fill":  "disc",
+    "creditcard.fill":               "card",
+    "gauge.with.needle.fill":        "disc",
+    "icloud.fill":                   "cloud",
+    "paintbrush.fill":               "brush",
+    "scope":                         "disc",
+    "shield.lefthalf.filled":        "shield",
+    "steeringwheel":                 "disc",
+    "clock.arrow.trianglehead.counterclockwise.rotate.90":"history",
+    "arrow.trianglehead.2.clockwise.rotate.90":"cycle",
+    "arrow.up.and.down.and.arrow.left.and.right":"move",
+    "faceid":                        "face",
+    "touchid":                       "fingerprint",
+    "dot.radiowaves.up.forward":     "radiowaves"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "donut": {
+    "split": [
+      [
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "groups": [
+      0,
+      0
+    ],
+    "colors": [
+      "systemBrownColor",
+      "systemPinkColor"
+    ],
+    "roles": [
+      "secondary",
+      "primary"
+    ],
+    "peers": [
+      "birthday.cake",
+      "carrot"
+    ],
+    "why": "Split by color: pink frosting at primary over the brown dough at secondary. A creative choice for a subject with a typical look."
+  },
+  "donut.fill": {
+    "groups": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "colors": [
+      "systemBrownColor",
+      "systemPinkColor",
+      "tintColor",
+      "systemPinkColor"
+    ],
+    "roles": [
+      "secondary",
+      "primary",
+      "primary",
+      "primary"
+    ],
+    "peers": [
+      "birthday.cake.fill"
+    ],
+    "why": "Split by color, matching the outline. The hole is cut through the icing and its far wall is icing."
+  },
+  "fourleafclover": {
+    "groups": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "colors": [
+      "systemGreenColor",
+      "tintColor",
+      "tintColor",
+      "tintColor",
+      "tintColor"
+    ],
+    "roles": [
+      "primary",
+      "primary",
+      "primary",
+      "primary",
+      "primary"
+    ],
+    "why": "The green clover and the four transparent leaf openings move together.",
+    "peers": [
+      "leaf",
+      "camera.macro"
+    ]
+  },
+  "fourleafclover.fill": {
+    "groups": [
+      0
+    ],
+    "colors": [
+      "systemGreenColor"
+    ],
+    "roles": [
+      "primary"
+    ],
+    "why": "A plant, as Apple colors leaf.fill.",
+    "peers": [
+      "leaf.fill"
+    ]
+  },
+  "gem": {
+    "groups": [
+      0
+    ],
+    "colors": [
+      "systemCyanColor"
+    ],
+    "roles": [
+      "primary"
+    ],
+    "why": "A gem reads as a clear blue diamond. One hue, the facets stay holes.",
+    "peers": [
+      "suit.diamond",
+      "drop"
+    ]
+  },
+  "gem.fill": {
+    "groups": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "colors": [
+      "systemCyanColor",
+      "tintColor",
+      "tintColor",
+      "tintColor"
+    ],
+    "peers": [
+      "suit.diamond.fill"
+    ],
+    "why": "The facet cuts belong to the gem. One object moves as a whole. A clear blue diamond, matching the outline. The facet cuts belong to the gem."
+  },
+  "icecream.softserve": {
+    "groups": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "colors": [
+      "systemBrownColor",
+      "systemBrownColor",
+      "systemBrownColor",
+      "systemBrownColor",
+      "systemBrownColor"
+    ],
+    "roles": [
+      "secondary",
+      "primary",
+      "primary",
+      "primary",
+      "primary"
+    ],
+    "peers": [
+      "icecream.scoop",
+      "birthday.cake"
+    ],
+    "why": "Split by color: a chocolate swirl at primary on a waffle cone at secondary, both brown. The swirl is two rings, the lower tier in front, and each ring's opening is a clear layer."
+  },
+  "icecream.softserve.fill": {
+    "groups": [
+      0,
+      0
+    ],
+    "colors": [
+      "systemBrownColor",
+      "systemBrownColor"
+    ],
+    "roles": [
+      "secondary",
+      "primary"
+    ],
+    "peers": [
+      "icecream.scoop.fill"
+    ],
+    "why": "Matching the outline."
+  }
+}
