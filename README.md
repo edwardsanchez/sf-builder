@@ -1,21 +1,20 @@
 # SF Builder
 
-SF Builder draws custom SF Symbols with your coding agent. Describe the icon and it draws the
-three weights, checks them against Apple’s symbols and installs the result in your app. It works
-on its own or next to the [SF Giant](https://github.com/edwardsanchez/sf-giant) symbol library.
+Draw custom SF Symbols with Claude Code or Codex. SF Builder creates three weights,
+checks them against Apple’s symbols and installs the icon in your app.
+Use it on its own or with [SF Giant](https://sfgiant.app/docs/).
 
 ## Install
 
-Use an Apple silicon Mac with macOS 27 or later and full Xcode. Give this to Claude Code or Codex.
+[Get SF Builder](https://sfgiant.app/get/) with SF Giant.
+Use an Apple silicon Mac with macOS 27 or later and full Xcode.
 
-```text
-Install the SF Builder skill. Follow https://sfgiant.app/skill.md
-```
+Already have SF Giant? Click **View instructions** in your *Getting started with SF Giant* email.
 
-Describe an icon, such as “a crow in profile”. [Read the guide](https://sfgiant.app/docs/#sf-builder)
+Try “Draw a crow in profile.” [Read the guide](https://sfgiant.app/docs/#sf-builder)
 for skills and prompts or the [manual](guide/MANUAL.md#run) for commands.
 
-Free to use. What you draw is yours: [license](LICENSE.md).
+Free to use. What you draw is yours. [License](LICENSE.md)
 
 ## Support SF Builder
 
