@@ -1278,6 +1278,7 @@
 {"name":"aqi.low","sources":["system"],"terms":["air","air pollution","air quality index","aqi","index","low","pollution","quality","smog"]}
 {"name":"aqi.medium","sources":["system"],"terms":["air","air pollution","air quality index","aqi","average","index","medium","mid level","moderate","moderate air quality","pollution","quality","smog"]}
 {"name":"aqi.medium.gauge.open","sources":["system"],"terms":["air","air pollution","air quality index","aqi","average","dial","gauge","index","measurement","medium","meter","mid level","moderate","moderate air quality","open","pollution","quality","smog","speedometer"]}
+{"name":"aquarium","sources":["custom"],"terms":["animal","aquarium","aquatic","fish tank","fishkeeping","fishtank","goldfish","pet fish","pets","water"]}
 {"name":"arcade.stick","sources":["system"],"terms":["arcade","controller","fight stick","game","game controller","games","gaming","joystick","play","stick","video","video game"]}
 {"name":"arcade.stick.and.arrow.down","sources":["system"],"terms":["and","arcade","arrow","controller","direction","down","fight stick","game","game controller","games","gaming","joystick","navigation","play","stick","video","video game"]}
 {"name":"arcade.stick.and.arrow.left","sources":["system"],"terms":["and","arcade","arrow","back","controller","direction","fight stick","game","game controller","games","gaming","joystick","left","navigation","play","previous","stick","video","video game"]}
@@ -2015,6 +2016,8 @@
 {"name":"backward.fill","sources":["system"],"terms":["back","backward","fill","media","playback","player","previous","rewind"]}
 {"name":"backward.frame","sources":["system"],"terms":["back","backward","frame","frame back","media","playback","player","previous","previous frame","rewind","step back"]}
 {"name":"backward.frame.fill","sources":["system"],"terms":["back","backward","fill","frame","frame back","media","playback","player","previous","previous frame","rewind","step back"]}
+{"name":"bacterium","sources":["custom"],"terms":["bacillus","bacteria","bacterial","bacterial infection","bacterium","germ","germs","microbe","microbiology","microorganism"]}
+{"name":"bacterium.fill","sources":["custom"],"terms":["bacillus","bacteria","bacterial","bacterial infection","bacterium","fill","germ","germs","microbe","microbiology","microorganism"],"exampleOwner":"bacterium"}
 {"name":"badge.plus.radiowaves.forward","sources":["system"],"terms":["add","addition","badge","create","forward","increase","insert","media","new","next","playback","player","plus","plus sign","positive","radio","radiowaves","signal","transmit","waves"]}
 {"name":"badge.plus.radiowaves.right","sources":["system"],"terms":["add","addition","badge","create","direction","increase","insert","new","plus","plus sign","positive","radio","radiowaves","right","signal","transmit","waves"]}
 {"name":"bag","sources":["system"],"terms":["bag","buy","container","e-commerce","ecommerce","purchase","retail","shop","shopping","shopping bag","store"]}
@@ -2202,6 +2205,8 @@
 {"name":"bee.fill","sources":["custom"],"terms":["animal","animals","bee","bug","bumblebee","creature","creepy crawly","fill","fly","flying","flying insect","hornet","insect","pollinator","wasp","wildlife"]}
 {"name":"beer.mug","sources":["custom"],"terms":["alcohol","ale","bar","beer","beverage","brewery","cheers","coffee","coffee mug","cup","cuppa","drink","drinks","hot drink","lager","mug","pint","pub","tea"]}
 {"name":"beer.mug.fill","sources":["custom"],"terms":["alcohol","ale","bar","beer","beverage","brewery","cheers","coffee","coffee mug","cup","cuppa","drink","drinks","fill","hot drink","lager","mug","pint","pub","tea"]}
+{"name":"beetle","sources":["custom"],"terms":["animal","beetle","bug","coleoptera","elytra","insect","pronotum","scarab","wildlife","wing covers"]}
+{"name":"beetle.fill","sources":["custom"],"terms":["animal","beetle","bug","coleoptera","elytra","fill","insect","pronotum","scarab","wildlife","wing covers"]}
 {"name":"bell","sources":["system"],"terms":["alert","bell","chime","notification","notifications","ring","ringer"]}
 {"name":"bell.and.waveform","sources":["system"],"terms":["alert","amplitude","and","audio","audio levels","audio wave","bell","chime","frequency","notification","notifications","ring","ringer","signal","sound","sound wave","soundwave","voice","waveform"]}
 {"name":"bell.and.waveform.fill","sources":["system"],"terms":["alert","amplitude","and","audio","audio levels","audio wave","bell","chime","fill","frequency","notification","notifications","ring","ringer","signal","sound","sound wave","soundwave","voice","waveform"]}
@@ -3004,6 +3009,8 @@
 {"name":"cat.circle","sources":["system"],"terms":["animal","animals","cat","circle","creature","feline","geometry","kitten","kitty","pet","pets","round","shape","shapes","wildlife"]}
 {"name":"cat.circle.fill","sources":["system"],"terms":["animal","animals","cat","circle","creature","feline","fill","geometry","kitten","kitty","pet","pets","round","shape","shapes","wildlife"]}
 {"name":"cat.fill","sources":["system"],"terms":["animal","animals","cat","creature","feline","fill","kitten","kitty","pet","pets","wildlife"]}
+{"name":"caterpillar","sources":["custom"],"terms":["animal","animals","antennae","bug","butterfly larva","caterpillar","crawling","creature","creepy crawly","inchworm","insect","larva","larvae","moth larva","wildlife","🐛"]}
+{"name":"caterpillar.fill","sources":["custom"],"terms":["animal","animals","antennae","bug","butterfly larva","caterpillar","crawling","creature","creepy crawly","fill","inchworm","insect","larva","larvae","moth larva","wildlife","🐛"]}
 {"name":"cauldron","sources":["custom"],"terms":["boil","brew","cauldron","halloween","iron pot","potion","witch"]}
 {"name":"cauldron.fill","sources":["custom"],"terms":["boil","brew","cauldron","fill","halloween","iron pot","potion","witch"]}
 {"name":"cedisign","sources":["system"],"terms":["cedi","cedisign","currency","ghana","ghanaian cedi","ghs","money"]}
@@ -5031,7 +5038,7 @@
 {"name":"figure.equestrian.sports","sources":["system"],"terms":["activity","dressage","equestrian","figure","horse","horse riding","horseback","horseback riding","jockey","person","rider","show jumping","sport","sports"]}
 {"name":"figure.equestrian.sports.circle","sources":["system"],"terms":["activity","circle","dressage","equestrian","figure","geometry","horse","horse riding","horseback","horseback riding","jockey","person","rider","round","shape","shapes","show jumping","sport","sports"]}
 {"name":"figure.equestrian.sports.circle.fill","sources":["system"],"terms":["activity","circle","dressage","equestrian","figure","fill","geometry","horse","horse riding","horseback","horseback riding","jockey","person","rider","round","shape","shapes","show jumping","sport","sports"]}
-{"name":"figure.fairy.fill","sources":["custom"],"terms":["activity","faerie","fairy","fairy wings","fantasy","figure","fill","magic","person","pixie","wings"]}
+{"name":"figure.fairy","sources":["custom"],"terms":["activity","faerie","fairy","fairy wings","fantasy","figure","magic","person","pixie","wings"]}
 {"name":"figure.fall","sources":["system"],"terms":["accident","activity","fall","fall detection","falling","figure","person","slip","trip","tumble"]}
 {"name":"figure.fall.circle","sources":["system"],"terms":["accident","activity","circle","fall","fall detection","falling","figure","geometry","person","round","shape","shapes","slip","trip","tumble"]}
 {"name":"figure.fall.circle.fill","sources":["system"],"terms":["accident","activity","circle","fall","fall detection","falling","figure","fill","geometry","person","round","shape","shapes","slip","trip","tumble"]}
@@ -6011,6 +6018,8 @@
 {"name":"hat.jester.fill","sources":["custom"],"terms":["apparel","april fools","bells","carnival","clothes","clothing","comedy","costume","court jester","fashion","fill","fool's cap","hat","headwear","jester","jester hat","joker","outfit","prank","wear"]}
 {"name":"hat.police","sources":["custom"],"terms":["apparel","clothes","clothing","cop","fashion","hat","headwear","law enforcement","officer","outfit","peaked cap","police","police cap","police hat","public safety","security guard","uniform","wear"]}
 {"name":"hat.police.fill","sources":["custom"],"terms":["apparel","clothes","clothing","cop","fashion","fill","hat","headwear","law enforcement","officer","outfit","peaked cap","police","police cap","police hat","public safety","security guard","uniform","wear"]}
+{"name":"hat.propeller","sources":["custom"],"terms":["apparel","beanie","clothes","clothing","costume","fashion","hat","headwear","helicopter beanie","helicopter hat","novelty hat","outfit","propeller","propeller beanie","propeller cap","propeller hat","spinner hat","wear"]}
+{"name":"hat.propeller.fill","sources":["custom"],"terms":["apparel","beanie","clothes","clothing","costume","fashion","fill","hat","headwear","helicopter beanie","helicopter hat","novelty hat","outfit","propeller","propeller beanie","propeller cap","propeller hat","spinner hat","wear"]}
 {"name":"hat.santa","sources":["custom"],"terms":["apparel","christmas","clothes","clothing","fashion","hat","headwear","holiday","outfit","pom-pom","santa","santa claus","santa hat","wear"]}
 {"name":"hat.santa.fill","sources":["custom"],"terms":["apparel","christmas","clothes","clothing","fashion","fill","hat","headwear","holiday","outfit","pom-pom","santa","santa claus","santa hat","wear"]}
 {"name":"hat.widebrim","sources":["system"],"terms":["apparel","beach hat","clothes","clothing","fashion","floppy hat","gardening hat","hat","headwear","outfit","straw hat","summer hat","sun hat","sunhat","wear","wide brim","wide brimmed hat","widebrim"]}
@@ -6101,6 +6110,8 @@
 {"name":"helmet.football.fill","sources":["custom"],"terms":["american football","ball","bike helmet","clothing","cycling helmet","face guard","face mask","fill","football","football helmet","gridiron","hard hat","head protection","headgear","headwear","helmet","quarterback","safety","safety helmet","sport","sports","sports ball","tackle"]}
 {"name":"helmet.greek","sources":["custom"],"terms":["ancient greece","bike helmet","clothing","corinthian helmet","cycling helmet","gladiator","greek","greek helmet","hard hat","head protection","headwear","helmet","history","mythology","safety helmet","soldier","spartan","warrior"]}
 {"name":"helmet.greek.fill","sources":["custom"],"terms":["ancient greece","bike helmet","clothing","corinthian helmet","cycling helmet","fill","gladiator","greek","greek helmet","hard hat","head protection","headwear","helmet","history","mythology","safety helmet","soldier","spartan","warrior"]}
+{"name":"helmet.winged","sources":["custom"],"terms":["clothing","greek mythology","headwear","helmet","helmet with wings","hermes","mercury","messenger","roman mythology","winged","winged cap","winged hat","winged helmet"]}
+{"name":"helmet.winged.fill","sources":["custom"],"terms":["clothing","fill","greek mythology","headwear","helmet","helmet with wings","hermes","mercury","messenger","roman mythology","winged","winged cap","winged hat","winged helmet"]}
 {"name":"hexagon","sources":["system"],"terms":["geometric","geometry","hex","hexagon","polygon","shape","shapes","six sided"]}
 {"name":"hexagon.3","sources":["custom"],"terms":["3","cells","cluster","digit","geometric","geometry","hex","hexagon","honeycomb","number","polygon","shape","shapes","six sided"]}
 {"name":"hexagon.3.fill","sources":["custom"],"terms":["3","cells","cluster","digit","fill","geometric","geometry","hex","hexagon","honeycomb","number","polygon","shape","shapes","six sided"]}
@@ -7568,6 +7579,8 @@
 {"name":"microphone.dynamic.on.stand.circle","sources":["system"],"terms":["audio","broadcast","circle","dictation","dynamic","geometry","mic","mic stand","microphone","microphone stand","mike","on","podcast","public speaking","record","recording","round","shape","shapes","speech","stage microphone","stand","stand mic","studio mic","vocals","voice"]}
 {"name":"microphone.dynamic.on.stand.circle.fill","sources":["system"],"terms":["audio","broadcast","circle","dictation","dynamic","fill","geometry","mic","mic stand","microphone","microphone stand","mike","on","podcast","public speaking","record","recording","round","shape","shapes","speech","stage microphone","stand","stand mic","studio mic","vocals","voice"]}
 {"name":"microphone.fill","sources":["system"],"terms":["audio","dictation","fill","mic","microphone","mike","podcast","record","speech","voice"],"exampleOwner":"microphone"}
+{"name":"microphone.handheld","sources":["custom"],"terms":["audio","dictation","dynamic microphone","handheld","handheld mic","interview","karaoke","mic","microphone","mike","podcast","record","singing","speech","stage mic","vocals","voice"]}
+{"name":"microphone.handheld.fill","sources":["custom"],"terms":["audio","dictation","dynamic microphone","fill","handheld","handheld mic","interview","karaoke","mic","microphone","mike","podcast","record","singing","speech","stage mic","vocals","voice"]}
 {"name":"microphone.slash","sources":["system"],"terms":["audio","dictation","mic","microphone","mike","podcast","record","slash","speech","voice"]}
 {"name":"microphone.slash.circle","sources":["system"],"terms":["audio","circle","dictation","geometry","mic","microphone","mike","podcast","record","round","shape","shapes","slash","speech","voice"]}
 {"name":"microphone.slash.circle.fill","sources":["system"],"terms":["audio","circle","dictation","fill","geometry","mic","microphone","mike","podcast","record","round","shape","shapes","slash","speech","voice"]}
@@ -9329,6 +9342,8 @@
 {"name":"rublesign.ring.dashed","sources":["system"],"terms":["circle","currency","dashed","money","ring","rouble","ruble","rublesign","russia","russian"]}
 {"name":"rublesign.square","sources":["system"],"terms":["currency","geometry","money","rouble","ruble","rublesign","russia","russian","shape","shapes","square"]}
 {"name":"rublesign.square.fill","sources":["system"],"terms":["currency","fill","geometry","money","rouble","ruble","rublesign","russia","russian","shape","shapes","square"]}
+{"name":"rug","sources":["custom"],"terms":["area rug","carpet","floor covering","fringe","furnishings","home decor","mat","rug","tassels"]}
+{"name":"rug.fill","sources":["custom"],"terms":["area rug","carpet","fill","floor covering","fringe","furnishings","home decor","mat","rug","tassels"]}
 {"name":"rugbyball","sources":["system"],"terms":["ball","oval ball","rugby","rugby ball","rugbyball","sport","sports","sports ball"]}
 {"name":"rugbyball.circle","sources":["system"],"terms":["ball","circle","geometry","oval ball","round","rugby","rugby ball","rugbyball","shape","shapes","sport","sports","sports ball"]}
 {"name":"rugbyball.circle.fill","sources":["system"],"terms":["ball","circle","fill","geometry","oval ball","round","rugby","rugby ball","rugbyball","shape","shapes","sport","sports","sports ball"]}
@@ -9418,6 +9433,8 @@
 {"name":"screwdriver","sources":["system"],"terms":["diy","fix","maintenance","repair","screwdriver","tool","tools"]}
 {"name":"screwdriver.fill","sources":["system"],"terms":["diy","fill","fix","maintenance","repair","screwdriver","tool","tools"]}
 {"name":"scribble","sources":["system"],"terms":["doodle","draw","drawing","freehand","handwriting","scrawl","scribble","sketch","squiggle"]}
+{"name":"scribble.stickynote","sources":["custom"],"terms":["adhesive note","doodle","draw","drawing","folded corner","freehand","handwriting","handwritten sticky note","memo","peeled corner","pen stroke","post-it","quick memo","scrawl","scribble","sketch","squiggle","sticky note","stickynote"]}
+{"name":"scribble.stickynote.fill","sources":["custom"],"terms":["adhesive note","doodle","draw","drawing","fill","folded corner","freehand","handwriting","handwritten sticky note","memo","peeled corner","pen stroke","post-it","quick memo","scrawl","scribble","sketch","squiggle","sticky note","stickynote"],"exampleOwner":"scribble.stickynote"}
 {"name":"scribble.variable","sources":["system"],"terms":["doodle","draw","drawing","freehand","handwriting","scrawl","scribble","sketch","squiggle","variable"]}
 {"name":"scroll","sources":["system"],"terms":["ancient document","manuscript","paper","papyrus","parchment","scroll"]}
 {"name":"scroll.fill","sources":["system"],"terms":["ancient document","fill","manuscript","paper","papyrus","parchment","scroll"]}
@@ -9669,6 +9686,8 @@
 {"name":"smoke.fill","sources":["system"],"terms":["air quality","fill","fire","forecast","fumes","haze","smoke","weather","wildfire"]}
 {"name":"snail","sources":["custom"],"terms":["animal","animals","creature","escargot","gastropod","mollusc","mollusk","slow","slug","snail","wildlife"]}
 {"name":"snail.fill","sources":["custom"],"terms":["animal","animals","creature","escargot","fill","gastropod","mollusc","mollusk","slow","slug","snail","wildlife"]}
+{"name":"snake","sources":["custom"],"terms":["animal","animals","creature","reptile","serpent","snake","viper","wildlife"]}
+{"name":"snake.fill","sources":["custom"],"terms":["animal","animals","creature","fill","reptile","serpent","snake","viper","wildlife"],"exampleOwner":"snake"}
 {"name":"snow","sources":["system"],"terms":["blizzard","flurries","forecast","snow","snowfall","snowing","snowy","weather","winter"]}
 {"name":"snowboard","sources":["system"],"terms":["ice","skating","slopes","snowboard","snowboarding","sport","winter sport"]}
 {"name":"snowboard.fill","sources":["system"],"terms":["fill","ice","skating","slopes","snowboard","snowboarding","sport","winter sport"]}
@@ -10109,6 +10128,14 @@
 {"name":"stethoscope.circle.fill","sources":["system"],"terms":["checkup","circle","clinic","diagnosis","doctor","fill","geometry","gp","health","healthcare","hospital","medical","medicine","nurse","physician","round","shape","shapes","stethoscope"]}
 {"name":"stick.and.puck.hockey","sources":["custom"],"terms":["and","hockey","hockey blade","hockey stick","ice hockey","nhl","puck","rink","shoot the puck","sport","sports","stick","winter sport"]}
 {"name":"stick.and.puck.hockey.fill","sources":["custom"],"terms":["and","fill","hockey","hockey blade","hockey stick","ice hockey","nhl","puck","rink","shoot the puck","sport","sports","stick","winter sport"]}
+{"name":"stickynote","sources":["custom"],"terms":["adhesive note","folded corner","memo","peeled corner","post-it","sticky note","stickynote"]}
+{"name":"stickynote.curled","sources":["custom"],"terms":["adhesive note","curled","curled corner","curled sticky note","folded corner","memo","peeled corner","peeling paper","post-it","sticky note","stickynote"]}
+{"name":"stickynote.curled.fill","sources":["custom"],"terms":["adhesive note","curled","curled corner","curled sticky note","fill","folded corner","memo","peeled corner","peeling paper","post-it","sticky note","stickynote"],"exampleOwner":"stickynote.curled"}
+{"name":"stickynote.curled.scribble","sources":["custom"],"terms":["adhesive note","curled","curled corner","curled handwritten note","curled sticky note","doodle","draw","drawing","folded corner","freehand","handwriting","memo","peeled corner","peeling paper","pen stroke","post-it","quick memo","scrawl","scribble","sketch","squiggle","sticky note","stickynote"]}
+{"name":"stickynote.curled.scribble.fill","sources":["custom"],"terms":["adhesive note","curled","curled corner","curled handwritten note","curled sticky note","doodle","draw","drawing","fill","folded corner","freehand","handwriting","memo","peeled corner","peeling paper","pen stroke","post-it","quick memo","scrawl","scribble","sketch","squiggle","sticky note","stickynote"],"exampleOwner":"stickynote.curled.scribble"}
+{"name":"stickynote.curled.text","sources":["custom"],"terms":["adhesive note","curled","curled corner","curled sticky note","curled sticky note with text","folded corner","memo","peeled corner","peeling paper","post-it","sticky note","stickynote","text","two lines","typography","writing","written memo"]}
+{"name":"stickynote.curled.text.fill","sources":["custom"],"terms":["adhesive note","curled","curled corner","curled sticky note","curled sticky note with text","fill","folded corner","memo","peeled corner","peeling paper","post-it","sticky note","stickynote","text","two lines","typography","writing","written memo"],"exampleOwner":"stickynote.curled.text"}
+{"name":"stickynote.fill","sources":["custom"],"terms":["adhesive note","fill","folded corner","memo","peeled corner","post-it","sticky note","stickynote"],"exampleOwner":"stickynote"}
 {"name":"stocking.christmas","sources":["custom"],"terms":["christmas","christmas gifts","christmas sock","christmas stocking","hang stockings","holiday decoration","holiday stocking","santa claus","stocking","stocking stuffer","xmas"]}
 {"name":"stocking.christmas.fill","sources":["custom"],"terms":["christmas","christmas gifts","christmas sock","christmas stocking","fill","hang stockings","holiday decoration","holiday stocking","santa claus","stocking","stocking stuffer","xmas"]}
 {"name":"stop","sources":["system"],"terms":["halt","media","playback","player","stop","stop button"]}
@@ -10491,6 +10518,8 @@
 {"name":"text.rectangle.page.fill","sources":["system"],"terms":["document","fill","geometry","page","rectangle","rectangular","shape","shapes","sheet","text","typography","writing"]}
 {"name":"text.redaction","sources":["system"],"terms":["blackout","censor","hidden text","obscure","redact","redaction","sensitive","text","typography","writing"]}
 {"name":"text.square.filled","sources":["system"],"terms":["filled","geometry","shape","shapes","square","text","typography","writing"]}
+{"name":"text.stickynote","sources":["custom"],"terms":["adhesive note","folded corner","jotting","memo","peeled corner","post-it","post-it note","sticky note","sticky note with text","stickynote","text","typography","writing","written memo"]}
+{"name":"text.stickynote.fill","sources":["custom"],"terms":["adhesive note","fill","folded corner","jotting","memo","peeled corner","post-it","post-it note","sticky note","sticky note with text","stickynote","text","typography","writing","written memo"],"exampleOwner":"text.stickynote"}
 {"name":"text.viewfinder","sources":["system"],"terms":["camera","capture","extract text","focus frame","frame","framing","live text","ocr","reticle","scan","scan text","scanner","text","text detection","text recognition","typography","viewfinder","writing"]}
 {"name":"text.word.spacing","sources":["system"],"terms":["space between words","spacing","spacing between words","text","text spacing","type","typography","word","word gap","writing"]}
 {"name":"textbox","sources":["system"],"terms":["input field","text","text area","text field","text input","textbox","typography","writing"]}
@@ -10903,9 +10932,12 @@
 {"name":"tray.full","sources":["system"],"terms":["archive","document tray","documents","full","full inbox","in tray","inbox","letter tray","mail","office","paper tray","stationery","storage","tray"]}
 {"name":"tray.full.fill","sources":["system"],"terms":["archive","document tray","documents","fill","full","full inbox","in tray","inbox","letter tray","mail","office","paper tray","stationery","storage","tray"]}
 {"name":"tree","sources":["system"],"terms":["deciduous","environment","forest","garden","gardening","hiking","landscape","nature","outdoors","park","plant","plants","sustainability","tree","woodland","woods"]}
+{"name":"tree.cherry.blossom","sources":["custom"],"terms":["bloom","blossom","blossoming tree","cherry","cherry blossom","cherry tree","deciduous","environment","flower","flowering","flowering season","flowering tree","flowers","forest","full bloom","garden","gardening","hanami","hiking","landscape","nature","outdoors","park","petals","plant","plants","sakura","sakura tree","spring","spring blossoms","springtime","sustainability","tree","tree in bloom","woodland","woods"]}
 {"name":"tree.circle","sources":["system"],"terms":["circle","deciduous","environment","forest","garden","gardening","geometry","hiking","landscape","nature","outdoors","park","plant","plants","round","shape","shapes","sustainability","tree","woodland","woods"]}
 {"name":"tree.circle.fill","sources":["system"],"terms":["circle","deciduous","environment","fill","forest","garden","gardening","geometry","hiking","landscape","nature","outdoors","park","plant","plants","round","shape","shapes","sustainability","tree","woodland","woods"]}
+{"name":"tree.fall","sources":["custom"],"terms":["autumn","autumn tree","change of seasons","deciduous","environment","fall","fall foliage","falling leaves","forest","garden","gardening","hiking","landscape","leaves falling","nature","outdoors","park","plant","plants","sustainability","three falling leaves","tree","woodland","woods"]}
 {"name":"tree.fill","sources":["system"],"terms":["deciduous","environment","fill","forest","garden","gardening","hiking","landscape","nature","outdoors","park","plant","plants","sustainability","tree","woodland","woods"]}
+{"name":"tree.leafless","sources":["custom"],"terms":["bare branches","bare tree","dead tree","deciduous","dormant tree","dry tree","environment","forest","garden","gardening","hiking","landscape","leafless","nature","outdoors","park","plant","plants","sustainability","tree","winter tree","without leaves","woodland","woods"]}
 {"name":"trex","sources":["custom"],"terms":["T-Rex","animal","dinosaur","fossil","jurassic","paleontology","prehistoric","trex","tyrannosaurus rex","wildlife"]}
 {"name":"trex.bones","sources":["custom"],"terms":["T-Rex","animal","bones","dinosaur","dinosaur skeleton","extinct","fossil","natural history exhibit","palaeontology","paleontology","prehistoric animal","t rex skeleton","trex","tyrannosaurus rex"]}
 {"name":"trex.bones.fill","sources":["custom"],"terms":["T-Rex","animal","bones","dinosaur","dinosaur skeleton","extinct","fill","fossil","natural history exhibit","palaeontology","paleontology","prehistoric animal","t rex skeleton","trex","tyrannosaurus rex"],"exampleOwner":"trex.bones"}
@@ -11147,6 +11179,8 @@
 {"name":"viewfinder.trianglebadge.exclamationmark","sources":["system"],"terms":["alert","attention","camera","capture","caution","error","exclamation mark","exclamation point","exclamationmark","focus frame","frame","framing","important","notice","problem","reticle","scan","scanner","trianglebadge","viewfinder","warning"]}
 {"name":"violin","sources":["custom"],"terms":["bow","classical music","fiddle","musical instrument","orchestra","strings","violin"]}
 {"name":"violin.fill","sources":["custom"],"terms":["bow","classical music","fiddle","fill","musical instrument","orchestra","strings","violin"]}
+{"name":"virus","sources":["custom"],"terms":["coronavirus","covid","germ","germs","microbe","pathogen","viral","viral infection","virology","virus","viruses"]}
+{"name":"virus.fill","sources":["custom"],"terms":["coronavirus","covid","fill","germ","germs","microbe","pathogen","viral","viral infection","virology","virus","viruses"],"exampleOwner":"virus"}
 {"name":"vision.pro","sources":["system"],"terms":["apple vision pro","ar","ar headset","augmented reality","device","devices","electronics","gadget","goggles","hardware","headset","mixed reality","pro","spatial computing","virtual reality","vision","vr","vr headset","xr"]}
 {"name":"vision.pro.and.arrow.forward","sources":["system"],"terms":["and","apple vision pro","ar","ar headset","arrow","augmented reality","device","devices","direction","electronics","forward","gadget","goggles","hardware","headset","media","mixed reality","navigation","next","playback","player","pro","spatial computing","virtual reality","vision","vr","vr headset","xr"]}
 {"name":"vision.pro.and.arrow.forward.fill","sources":["system"],"terms":["and","apple vision pro","ar","ar headset","arrow","augmented reality","device","devices","direction","electronics","fill","forward","gadget","goggles","hardware","headset","media","mixed reality","navigation","next","playback","player","pro","spatial computing","virtual reality","vision","vr","vr headset","xr"]}

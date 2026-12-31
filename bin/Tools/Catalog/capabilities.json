@@ -2,7 +2,8 @@
   "renamed": {
     "arrow.left.and.right.dashed": "arrow.trianglehead.left.and.right.dashed",
     "arrow.up.and.down.dashed": "arrow.trianglehead.up.and.down.dashed",
-    "arrow.up.and.down.and.arrow.left.and.right.dashed": "arrow.trianglehead.up.and.down.and.arrow.trianglehead.left.and.right.dashed"
+    "arrow.up.and.down.and.arrow.left.and.right.dashed": "arrow.trianglehead.up.and.down.and.arrow.trianglehead.left.and.right.dashed",
+    "figure.fairy.fill": "figure.fairy"
   },
   "letteredOutlines": {
     "scalemass.kilograms": "kg",
@@ -308,8 +309,8 @@
     "disc":        { "regular": [749, 807, 858], "large": [936, 1009, 1073] },
     "dot":         { "regular": [475, 565, 533], "large": [594, 706, 666] },
     "diagonal":    { "regular": [620, 676, 732], "large": [775, 845, 915] },
-    "lens":        { "regular": [605, 667, 724], "large": [756, 834, 905] },
-    "microphone":  { "regular": [586, 638, 696], "large": [733, 798, 870] },
+    "lens":        { "regular": [864, 878, 884], "large": [1080, 1098, 1105] },
+    "microphone":  { "regular": [900, 904, 932], "large": [1125, 1130, 1165] },
     "triangle":    { "regular": [836, 889, 943], "large": [1045, 1111, 1179] },
     "wifi":        { "regular": [827, 920, 991], "large": [1034, 1150, 1239] },
     "eye":         { "regular": [974, 1053, 965], "large": [1218, 1316, 1206] },
